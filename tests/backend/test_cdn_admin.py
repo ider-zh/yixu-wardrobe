@@ -11,6 +11,7 @@ def test_content_admin_routes_exact_host_auth_csrf_and_write_scope(tmp_path):
     with TestClient(app, base_url="https://admin.localhost") as client:
         assert client.get("/api/admin/content/overview").status_code == 401
         assert client.get("/api/admin/content/models").status_code == 401
+        assert client.get("/api/admin/content/cdn/jobs").status_code == 401
         bootstrap = client.get("/api/admin/bootstrap").json()
         headers = {"Origin": "https://admin.localhost", "X-CSRF-Token": bootstrap["csrf_token"]}
         credentials = json.loads((tmp_path / "initial-admin.json").read_text())
@@ -22,11 +23,27 @@ def test_content_admin_routes_exact_host_auth_csrf_and_write_scope(tmp_path):
         assert overview.json()["cdn"]["config"]["configured"] is False
         assert "archive_path" not in overview.text
         assert client.get("/api/admin/content/models").json() == {"models": []}
+        assert client.get("/api/admin/content/cdn/jobs?status=queued").json() == {
+            "jobs": [],
+            "total": 0,
+            "offset": 0,
+            "limit": 25,
+            "has_more": False,
+        }
+        assert client.get("/api/admin/content/cdn/jobs?limit=101").status_code == 422
+        assert client.get("/api/admin/content/cdn/jobs?status=invalid").status_code == 422
         retry = "/api/admin/content/cdn/jobs/1/retry"
         verify = "/api/admin/content/cdn/jobs/1/verify"
         migrate = "/api/admin/content/cdn/migrate"
-        for route in [retry, verify, migrate]:
-            body = {"asset_ids": ["private-selfie"]} if route == migrate else None
+        prefix = "/api/admin/content/cdn/"
+        for route, body in [
+            (retry, None),
+            (verify, None),
+            (migrate, {"asset_ids": ["private-selfie"]}),
+            (prefix + "upload", {"enabled": False}),
+            (prefix + "retry", {}),
+            (prefix + "probe", {}),
+        ]:
             assert client.post(route, json=body).status_code == 403
             assert (
                 client.post(

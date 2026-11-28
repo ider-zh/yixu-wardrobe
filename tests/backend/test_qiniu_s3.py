@@ -133,3 +133,16 @@ def test_s3_head_recovers_a_lost_reply_and_rejects_conflicting_metadata():
     with pytest.raises(CdnFailure):
         writer.upload(record, payload)
     assert client.image_writes == 1
+
+
+@pytest.mark.parametrize(
+    "error", [None, s3_error(403), EndpointConnectionError(endpoint_url="https://example.invalid")]
+)
+def test_bucket_probe_uses_only_head_bucket_and_redacts_errors(error):
+    class ProbeClient:
+        def head_bucket(self, *, Bucket):
+            assert Bucket == "yixu"
+            if error:
+                raise error
+
+    assert adapter(ProbeClient()).probe_bucket() is (error is None)

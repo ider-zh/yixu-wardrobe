@@ -99,18 +99,73 @@
         <button id="load-more-results" class="outline load-more" type="button" hidden>继续加载结果 ↓</button>
       </section>
       <section id="content" class="panel" aria-labelledby="content-title">
-        <div class="section-heading"><div><p class="eyebrow">PUBLIC CONTENT DELIVERY</p><h2 id="content-title">资源与 CDN 同步</h2></div><button id="refresh-content" class="outline" type="button">刷新同步状态 ↻</button></div>
-        <p class="muted">查看内容版本、网站发布和公开图片的同步状态。未配置或尚未验证 CDN 时，网站继续使用项目图片。</p>
-        <p id="content-status" role="status">尚未读取资源状态。</p><p id="publication-status" role="status">尚未核对网站发布状态。</p><p id="cdn-status" class="provider-status" role="status">尚未读取 CDN 配置。</p><p id="cdn-progress" class="muted">尚无同步进度。</p>
-        <div class="cdn-actions" data-cdn-qiniu hidden>
-          <button id="verify-cdn" class="outline" type="button">校验待处理图片</button>
-          <button id="toggle-cdn-distribution" class="outline" type="button" aria-describedby="cdn-status">启用 CDN 分发</button>
+        <div class="section-heading"><h2 id="content-title">资源与 CDN</h2><button id="refresh-content" class="outline" type="button">刷新同步状态 ↻</button></div>
+        <div class="cdn-publication">
+          <p id="content-status" role="status">尚未读取资源状态。</p>
+          <p id="publication-status" class="muted" role="status">尚未核对网站发布状态。</p>
         </div>
-        <dl id="cdn-metrics" class="metrics">
-          <div><dt>待同步</dt><dd data-cdn-metric="queued">—</dd></div><div><dt>上传中</dt><dd data-cdn-metric="uploading">—</dd></div>
-          <div data-cdn-qiniu hidden><dt>等待共享对象</dt><dd data-cdn-metric="waiting">—</dd></div><div data-cdn-qiniu hidden><dt>待校验</dt><dd data-cdn-metric="uploaded">—</dd></div><div data-cdn-qiniu hidden><dt>校验队列</dt><dd data-cdn-verification-metric>—</dd></div>
-          <div><dt>已验证</dt><dd data-cdn-metric="verified">—</dd></div><div><dt>失败</dt><dd data-cdn-metric="failed">—</dd></div><div><dt>待人工核对</dt><dd data-cdn-metric="unknown">—</dd></div><div><dt>未配置</dt><dd data-cdn-metric="unconfigured">—</dd></div>
-        </dl>
+        <section class="cdn-console" aria-labelledby="cdn-bucket-title">
+          <h3 id="cdn-bucket-title">七牛 Bucket 管理</h3>
+          <p id="cdn-status" class="provider-status" role="status">尚未读取 Bucket 配置。</p>
+          <dl id="cdn-target" class="cdn-target" hidden>
+            <div><dt>Bucket</dt><dd data-cdn-target="bucket">—</dd></div>
+            <div><dt>存储区域</dt><dd data-cdn-target="region">—</dd></div>
+            <div><dt>对象前缀</dt><dd data-cdn-target="prefix">—</dd></div>
+            <div><dt>CDN 域名</dt><dd data-cdn-target="cdn_host">—</dd></div>
+          </dl>
+          <div class="cdn-controls">
+            <div class="cdn-control">
+              <h4>Bucket 连接</h4>
+              <p id="cdn-probe-status" class="muted" role="status">尚未检测。</p>
+              <button id="probe-cdn-bucket" class="outline" type="button" aria-describedby="cdn-probe-status" disabled>检测 Bucket 连接</button>
+            </div>
+            <div class="cdn-control">
+              <h4>Bucket 同步</h4>
+              <p id="cdn-upload-status" class="muted" role="status">尚未读取同步状态。</p>
+              <button id="toggle-cdn-upload" class="outline" type="button" aria-describedby="cdn-upload-status" disabled>启用自动上传</button>
+            </div>
+            <div class="cdn-control">
+              <h4>CDN 校验与分发</h4>
+              <p id="cdn-distribution-status" class="muted" role="status">尚未读取分发状态。</p>
+              <div class="cdn-actions">
+                <button id="verify-cdn" class="outline" type="button" disabled>校验待处理图片</button>
+                <button id="toggle-cdn-distribution" class="outline" type="button" aria-describedby="cdn-distribution-status" disabled>启用 CDN 分发</button>
+              </div>
+            </div>
+          </div>
+          <div id="cdn-bucket-progress" class="cdn-bucket-progress" hidden>
+            <p id="cdn-upload-progress">尚无同步进度。</p>
+            <progress id="cdn-upload-meter" aria-label="Bucket 同步进度" max="1" value="0"></progress>
+          </div>
+          <p id="cdn-progress" class="muted">尚无校验进度。</p>
+          <dl id="cdn-metrics" class="metrics">
+            <div><dt>待同步</dt><dd data-cdn-metric="queued">—</dd></div><div><dt>上传中</dt><dd data-cdn-metric="uploading">—</dd></div>
+            <div data-cdn-qiniu hidden><dt>等待共享对象</dt><dd data-cdn-metric="waiting">—</dd></div><div data-cdn-qiniu hidden><dt>待校验</dt><dd data-cdn-metric="uploaded">—</dd></div><div data-cdn-qiniu hidden><dt>校验队列</dt><dd data-cdn-verification-metric>—</dd></div>
+            <div><dt>已验证</dt><dd data-cdn-metric="verified">—</dd></div><div><dt>失败</dt><dd data-cdn-metric="failed">—</dd></div><div><dt>待人工核对</dt><dd data-cdn-metric="unknown">—</dd></div><div><dt>未配置</dt><dd data-cdn-metric="unconfigured">—</dd></div>
+          </dl>
+          <div class="cdn-job-toolbar">
+            <h4 id="cdn-jobs-heading" tabindex="-1">同步任务</h4>
+            <div id="cdn-job-tools" class="cdn-job-tools" hidden>
+              <label for="cdn-status-filter">任务状态</label>
+              <select id="cdn-status-filter" aria-controls="cdn-jobs">
+                <option value="all">全部状态</option><option value="stored">已入桶</option><option value="queued">待同步</option><option value="uploading">上传中</option>
+                <option value="waiting">等待共享对象</option><option value="uploaded">待校验</option>
+                <option value="verify_queued">校验排队中</option><option value="verifying">校验中</option><option value="verified">已验证</option>
+                <option value="failed">失败</option><option value="unknown">待人工核对</option><option value="unconfigured">未配置</option>
+              </select>
+              <button id="retry-cdn-failed" class="outline" type="button" disabled>重试失败任务</button>
+            </div>
+          </div>
+          <p id="cdn-jobs-status" class="field-hint" role="status"></p>
+          <ul id="cdn-jobs" class="job-list"></ul>
+          <div id="cdn-jobs-pagination" class="cdn-jobs-pagination" hidden>
+            <p id="cdn-jobs-range" class="muted" aria-live="polite"></p>
+            <div class="cdn-actions">
+              <button id="cdn-jobs-prev" class="outline" type="button" aria-controls="cdn-jobs" disabled>上一页</button>
+              <button id="cdn-jobs-next" class="outline" type="button" aria-controls="cdn-jobs" disabled>下一页</button>
+            </div>
+          </div>
+        </section>
         <section class="delivery-panel" aria-labelledby="delivery-title">
           <h3 id="delivery-title">穿搭交付核对</h3>
           <form id="delivery-form" class="delivery-form">
@@ -120,7 +175,6 @@
           <p id="delivery-status" class="muted" role="status">输入穿搭编号查询公开资源。</p>
           <div id="delivery-result" hidden></div>
         </section>
-        <p class="field-hint">仅明确失败的当前图床任务可重试；交付结果未知时不会自动重传。图床密钥与用户照片不会显示或进入公共同步。</p><ul id="cdn-jobs" class="job-list"></ul>
       </section>
       <section id="models" class="panel" aria-labelledby="models-title">
         <div class="section-heading"><div><p class="eyebrow">SYSTEM MODELS</p><h2 id="models-title">系统模特预览</h2></div><button id="refresh-models" class="outline" type="button">刷新模特 ↻</button></div>

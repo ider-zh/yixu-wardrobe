@@ -47,6 +47,28 @@ STATUSES = (
 CDN_MEDIA_DIRECTORIES = ("images-v2", "assets/looks", "assets/model-bases")
 QINIU_MEDIA_DIRECTORIES = (*CDN_MEDIA_DIRECTORIES, "assets/products")
 MAX_IMAGE_BYTES = 32 * 1024 * 1024
+JOB_FIELDS = (
+    "id",
+    "provider_id",
+    "asset_id",
+    "sha256",
+    "bytes",
+    "revision",
+    "status",
+    "attempts",
+    "error",
+    "updated",
+    "remote_id",
+    "file",
+    "source_url",
+)
+ACTIVE_JOBS = """FROM jobs j JOIN active_assets a
+                 ON a.asset_id=j.asset_id AND a.sha256=j.sha256
+                 WHERE (? IS NULL OR j.provider_id=?)"""
+STORED_JOB = "j.remote_id IS NOT NULL AND j.remote_url IS NOT NULL"
+FAILED_CURRENT_JOB = """provider_id=? AND status='failed'
+                        AND EXISTS (SELECT 1 FROM active_assets a
+                                    WHERE a.asset_id=jobs.asset_id AND a.sha256=jobs.sha256)"""
 
 
 class CdnFailure(Exception):
@@ -236,6 +258,7 @@ def qiniu_config(config):
         "timeout_seconds",
         "writer",
         "conditional_writes",
+        "upload_enabled",
         "provider_id",
         "allowed_hosts",
     }
@@ -260,11 +283,13 @@ def qiniu_config(config):
     timeout = int(config.get("timeout_seconds", 20))
     writer = config.get("writer", False)
     conditional = config.get("conditional_writes", False)
+    upload_enabled = config.get("upload_enabled", True)
     access_key, secret_key = (config.get(field) for field in ("access_key", "secret_key"))
     if not (
         1 <= timeout <= 60
         and type(writer) is bool
         and type(conditional) is bool
+        and type(upload_enabled) is bool
         and all(
             isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9_+/=-]{1,256}", value)
             for value in (access_key, secret_key)
@@ -287,6 +312,7 @@ def qiniu_config(config):
         "timeout_seconds": timeout,
         "writer": writer,
         "conditional_writes": conditional,
+        "upload_enabled": upload_enabled,
         "access_key": access_key,
         "secret_key": secret_key,
     }
@@ -378,6 +404,16 @@ class CdnService:
     def _manual_provider(config):
         return config and config.get("adapter") == "qiniu-s3"
 
+    @staticmethod
+    def _upload_setting_key(config):
+        return f"cdn_upload:{config['provider_id']}"
+
+    def _upload_enabled(self, db, config):
+        row = db.execute(
+            "SELECT value FROM metadata WHERE key=?", (self._upload_setting_key(config),)
+        ).fetchone()
+        return row["value"] == "enabled" if row else config["upload_enabled"]
+
     def configure(self, config):
         """Write-only private configuration; no connectivity request is made here."""
         if config is None:
@@ -433,17 +469,23 @@ class CdnService:
         config = self._config()
         if self._manual_provider(config):
             with self.connect() as db:
+                db.execute("BEGIN")
                 enabled = db.execute(
                     "SELECT 1 FROM metadata WHERE key='cdn_distribution' AND value=?",
                     (config["provider_id"],),
                 ).fetchone()
+                upload_enabled = self._upload_enabled(db, config)
             return {
                 "configured": True,
                 "provider_id": config["provider_id"],
                 "adapter": "qiniu-s3",
                 "credential_configured": True,
                 "cdn_host": config["allowed_hosts"][0],
+                "bucket": config["bucket"],
+                "region": config["region"],
+                "prefix": config["prefix"],
                 "writer": config["writer"],
+                "upload_enabled": upload_enabled,
                 "distribution_enabled": bool(enabled),
                 "message": "S3 sync is automatic; CDN verification and activation are manual",
             }
@@ -452,6 +494,7 @@ class CdnService:
             "provider_id": config["provider_id"] if config else None,
             "adapter": "generic-http-put" if config else None,
             "credential_configured": bool(config and config["token"]),
+            "upload_enabled": bool(config),
             "capabilities": HttpUploadAdapter.capabilities,
             "message": "Configured; remote availability is verified per image"
             if config
@@ -600,64 +643,122 @@ class CdnService:
     def overview(self):
         config = self.config_status()
         provider_id = config["provider_id"] if config["adapter"] == "qiniu-s3" else None
+        params = (provider_id, provider_id)
         with self.connect() as db:
-            jobs = db.execute(
-                """SELECT j.* FROM jobs j JOIN active_assets a
-                   ON a.asset_id=j.asset_id AND a.sha256=j.sha256
-                   WHERE ? IS NULL OR j.provider_id=? ORDER BY j.updated DESC,j.id DESC""",
-                (provider_id, provider_id),
+            db.execute("BEGIN")
+            groups = db.execute(
+                f"""SELECT j.status, count(*) AS count, sum(j.bytes) AS bytes,
+                           sum({STORED_JOB}) AS uploaded,
+                           max(j.verified) AS last_success
+                    {ACTIVE_JOBS} GROUP BY j.status""",
+                params,
             ).fetchall()
+            jobs = db.execute(
+                f"SELECT j.* {ACTIVE_JOBS} ORDER BY j.updated DESC,j.id DESC LIMIT 100",
+                params,
+            ).fetchall()
+            retryable = (
+                db.execute(
+                    f"SELECT count(*) FROM jobs WHERE {FAILED_CURRENT_JOB}",
+                    (config["provider_id"],),
+                ).fetchone()[0]
+                if config["provider_id"]
+                else 0
+            )
             revision = db.execute("SELECT value FROM metadata WHERE key='revision'").fetchone()
-        counts = {status: sum(r["status"] == status for r in jobs) for status in STATUSES}
+        counts = dict.fromkeys(STATUSES, 0)
+        counts.update((row["status"], row["count"]) for row in groups)
+        total = sum(counts.values())
         return {
             "config": config,
             "revision": revision[0] if revision else None,
             "counts": counts,
-            "total": len(jobs),
+            "total": total,
+            "uploaded": sum(row["uploaded"] for row in groups),
+            "retryable": retryable,
             "verifiable": counts["uploaded"] + counts["unknown"] if provider_id else 0,
-            "bytes": sum(r["bytes"] for r in jobs),
-            "verified_bytes": sum(r["bytes"] for r in jobs if r["status"] == "verified"),
-            "progress": counts["verified"] / len(jobs) if jobs else None,
-            "last_success": max((r["verified"] for r in jobs if r["verified"]), default=None),
-            "jobs": [
-                {
-                    key: r[key]
-                    for key in (
-                        "id",
-                        "provider_id",
-                        "asset_id",
-                        "sha256",
-                        "bytes",
-                        "revision",
-                        "status",
-                        "attempts",
-                        "error",
-                        "updated",
-                        "remote_id",
-                    )
-                }
-                for r in jobs[:100]
-            ],
+            "bytes": sum(row["bytes"] for row in groups),
+            "verified_bytes": sum(row["bytes"] for row in groups if row["status"] == "verified"),
+            "progress": counts["verified"] / total if total else None,
+            "last_success": max(
+                (row["last_success"] for row in groups if row["last_success"] is not None),
+                default=None,
+            ),
+            "jobs": [{key: row[key] for key in JOB_FIELDS} for row in jobs],
+        }
+
+    def list_jobs(self, offset, limit, status):
+        if status not in ("all", "stored", *STATUSES):
+            raise ValueError("Unknown CDN job status")
+        config = self._config()
+        provider_id = config["provider_id"] if self._manual_provider(config) else None
+        where = ACTIVE_JOBS
+        params = [provider_id, provider_id]
+        if status == "stored":
+            where += f" AND {STORED_JOB}"
+        elif status != "all":
+            where += " AND j.status=?"
+            params.append(status)
+        with self.connect() as db:
+            db.execute("BEGIN")
+            total = db.execute(f"SELECT count(*) {where}", params).fetchone()[0]
+            rows = db.execute(
+                f"SELECT j.* {where} ORDER BY j.id DESC LIMIT ? OFFSET ?",
+                (*params, limit, offset),
+            ).fetchall()
+        return {
+            "jobs": [{key: row[key] for key in JOB_FIELDS} for row in rows],
+            "total": total,
+            "offset": offset,
+            "limit": limit,
+            "has_more": offset + len(rows) < total,
         }
 
     def retry(self, job_id):
         config = self._config()
+        if not config:
+            raise ValueError("Configure a provider before retrying jobs")
         with self.connect() as db:
-            row = db.execute("SELECT * FROM jobs WHERE id=?", (job_id,)).fetchone()
-            if (
-                not row
-                or row["status"] != "failed"
-                or not config
-                or row["provider_id"] != config["provider_id"]
-            ):
+            queued = db.execute(
+                f"""UPDATE jobs SET status='queued',error='',updated=?
+                    WHERE id=? AND {FAILED_CURRENT_JOB}""",
+                (time.time(), job_id, config["provider_id"]),
+            ).rowcount
+            if not queued:
                 raise ValueError(
-                    "Only definitive failures for the current provider can be retried; unknown uploads require manual review"
+                    "Only active, definitive failures for the current provider can be retried"
                 )
-            db.execute(
-                "UPDATE jobs SET status='queued',error='',updated=? WHERE id=?",
-                (time.time(), job_id),
-            )
         return {"queued": True}
+
+    def retry_failed(self):
+        config = self._config()
+        if not self._manual_provider(config):
+            raise ValueError("Configure Qiniu before requesting bulk retry")
+        with self.connect() as db:
+            queued = db.execute(
+                f"""UPDATE jobs SET status='queued',error='',updated=?
+                    WHERE {FAILED_CURRENT_JOB}""",
+                (time.time(), config["provider_id"]),
+            ).rowcount
+        return {"queued": queued}
+
+    def set_upload(self, enabled):
+        config = self._config()
+        if not self._manual_provider(config):
+            raise ValueError("Configure Qiniu before changing uploads")
+        with self.connect() as db:
+            db.execute(
+                "INSERT OR REPLACE INTO metadata VALUES (?,?)",
+                (self._upload_setting_key(config), "enabled" if enabled else "paused"),
+            )
+        return {"enabled": enabled}
+
+    def probe_bucket(self, adapter=None):
+        config = self._config()
+        if not self._manual_provider(config):
+            raise ValueError("Configure Qiniu before checking the Bucket")
+        adapter = adapter or self._adapter(config)
+        return {"reachable": adapter.probe_bucket()}
 
     def queue_verification(self):
         config = self._config()
@@ -797,15 +898,17 @@ class CdnService:
         manual = self._manual_provider(config)
         with self.lock, self.connect() as db:
             db.execute("BEGIN IMMEDIATE")
+            upload_enabled = not manual or self._upload_enabled(db, config)
             row = db.execute(
                 """SELECT j.* FROM jobs j JOIN active_assets a
                    ON a.asset_id=j.asset_id AND a.sha256=j.sha256
                    WHERE provider_id=? AND (
-                     j.status IN ('queued','verify_queued') OR (j.status='waiting' AND j.updated<?)
+                     j.status='verify_queued' OR
+                     (? AND (j.status='queued' OR (j.status='waiting' AND j.updated<?)))
                    )
                    ORDER BY CASE j.status WHEN 'verify_queued' THEN 0 WHEN 'queued' THEN 1
                                           ELSE 2 END, j.id LIMIT 1""",
-                (config["provider_id"], time.time() - 300),
+                (config["provider_id"], upload_enabled, time.time() - 300),
             ).fetchone()
             if not row:
                 return False

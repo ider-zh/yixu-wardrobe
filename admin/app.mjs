@@ -10,7 +10,10 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
   let deliverySequence = 0;
   let deliveryPending = Promise.resolve();
   let deliveryController = null;
-  let cdnDistributionEnabled = null;
+  let cdnSummary = null;
+  let cdnJobsPage = null;
+  let cdnFilter = 'all';
+  const cdnPageSize = 25;
   const resultIds = new Set();
   const resultFilter = $('#result-verdict-filter');
   const runtimeFields = { model: '#provider-model', api_base: '#provider-api-base', proxy_url: '#provider-proxy', size: '#provider-size', quality: '#provider-quality', provider_timeout_seconds: '#provider-timeout' };
@@ -29,7 +32,7 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
     busy = true;
     $('#error').hidden = true;
     $('#notice').textContent = '正在处理，请稍候…';
-    const controls = [...document.querySelectorAll('button:not([data-visitor-page]), #result-verdict-filter')];
+    const controls = [...document.querySelectorAll('button:not([data-visitor-page]), #result-verdict-filter, #cdn-status-filter')];
     controls.forEach(button => { button.disabled = true; });
     $('#main').setAttribute('aria-busy', 'true');
     pending = (async () => {
@@ -50,6 +53,7 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
         controls.forEach(button => { button.disabled = false; });
         $('#login-form button').disabled = !csrf;
         $('#site-theme-save').disabled = !savedSiteTheme;
+        renderCdnControls();
         $('#main').setAttribute('aria-busy', 'false');
       }
     })();
@@ -104,17 +108,12 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
     clearVisitorGeo();
     $('#results-grid').replaceChildren();
     $('#models-grid').replaceChildren();
-    $('#cdn-jobs').replaceChildren();
     resetDelivery();
     $('#delivery-look').value = '';
     $('#content-status').textContent = '尚未读取资源状态。';
     $('#publication-status').textContent = '尚未核对网站发布状态。';
-    $('#cdn-status').textContent = '尚未读取 CDN 配置。';
-    $('#cdn-progress').textContent = '尚无同步进度。';
-    setCdnControls(null);
+    clearCdn('尚未读取 Bucket 配置。');
     $('#models-status').textContent = '尚未读取模特。';
-    document.querySelectorAll('[data-cdn-metric]').forEach(element => { element.textContent = '—'; });
-    $('[data-cdn-verification-metric]').textContent = '—';
     $('#results-empty').hidden = true;
     $('#load-more-results').hidden = true;
     resultOffset = 0;
@@ -629,13 +628,186 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
       }
     })();
   });
-  function setCdnControls(enabled) {
-    cdnDistributionEnabled = enabled;
-    document.querySelectorAll('[data-cdn-qiniu]').forEach(element => { element.hidden = enabled === null; });
-    $('#toggle-cdn-distribution').textContent = enabled ? '暂停 CDN 分发' : '启用 CDN 分发';
+  const hasQiniu = () => cdnSummary?.config.configured && cdnSummary.config.adapter === 'qiniu-s3';
+  const cdnSize = value => `${(Number(value || 0) / 1048576).toFixed(2)} MiB`;
+  function renderCdnControls() {
+    const configured = hasQiniu();
+    const config = cdnSummary?.config;
+    const uploadEnabled = Boolean(config?.upload_enabled);
+    const distributionEnabled = Boolean(config?.distribution_enabled);
+    const syncAction = config?.writer === false ? '自动复用' : '自动上传';
+    const ready = configured && !busy;
+    $('#probe-cdn-bucket').disabled = !ready;
+    $('#toggle-cdn-upload').disabled = !ready;
+    $('#toggle-cdn-upload').textContent = uploadEnabled ? `暂停${syncAction}` : `启用${syncAction}`;
+    $('#verify-cdn').disabled = !ready || !cdnSummary.verifiable;
+    $('#toggle-cdn-distribution').disabled = !ready || (!distributionEnabled && !cdnSummary.counts.verified);
+    $('#toggle-cdn-distribution').textContent = distributionEnabled ? '暂停 CDN 分发' : '启用 CDN 分发';
+    $('#retry-cdn-failed').disabled = !ready || !cdnSummary.retryable;
+    $('#retry-cdn-failed').textContent = cdnSummary?.retryable ? `重试 ${cdnSummary.retryable} 项失败任务` : '重试失败任务';
+    $('#cdn-status-filter').disabled = !ready;
+    $('#cdn-jobs-prev').disabled = !ready || !cdnJobsPage?.offset;
+    $('#cdn-jobs-next').disabled = !ready || !cdnJobsPage?.has_more;
   }
+  function clearCdn(status) {
+    cdnSummary = null;
+    cdnJobsPage = null;
+    cdnFilter = 'all';
+    setFieldValue($('#cdn-status-filter'), cdnFilter);
+    $('#cdn-status').textContent = status;
+    $('#cdn-upload-status').textContent = '同步状态不可用。';
+    $('#cdn-distribution-status').textContent = '分发状态不可用。';
+    $('#cdn-probe-status').textContent = '尚未检测。';
+    $('#cdn-progress').textContent = '尚无校验进度。';
+    $('#cdn-jobs-status').textContent = '';
+    $('#cdn-jobs-range').textContent = '';
+    $('#cdn-jobs').replaceChildren();
+    for (const id of ['#cdn-target', '#cdn-bucket-progress', '#cdn-job-tools', '#cdn-jobs-pagination']) $(id).hidden = true;
+    document.querySelectorAll('[data-cdn-qiniu]').forEach(element => { element.hidden = true; });
+    document.querySelectorAll('[data-cdn-metric], [data-cdn-verification-metric], [data-cdn-target]').forEach(element => { element.textContent = '—'; });
+    renderCdnControls();
+  }
+  function renderCdnSummary(cdn) {
+    if (cdnSummary?.config.provider_id !== cdn.config.provider_id) $('#cdn-probe-status').textContent = '尚未检测。';
+    cdnSummary = cdn;
+    const config = cdn.config;
+    const isQiniu = hasQiniu();
+    $('#cdn-target').hidden = !isQiniu;
+    $('#cdn-job-tools').hidden = !isQiniu;
+    document.querySelectorAll('[data-cdn-qiniu]').forEach(element => { element.hidden = !isQiniu; });
+    if (isQiniu) {
+      $('#cdn-status').textContent = config.writer === false ? '七牛 S3 已配置。此环境复用共享 Bucket 中的图片。' : '七牛 S3 已配置。此环境可写入共享 Bucket。';
+      document.querySelectorAll('[data-cdn-target]').forEach(element => {
+        const field = element.dataset.cdnTarget;
+        element.textContent = config[field] ? config[field] + (field === 'prefix' ? '/' : '') : '—';
+      });
+      const mode = config.writer === false ? '自动复用' : '自动上传';
+      $('#cdn-upload-status').textContent = config.upload_enabled ? `${mode}已启用。公开图片进入同步队列。` : `${mode}已暂停，已有任务保留。`;
+      $('#cdn-distribution-status').textContent = config.distribution_enabled
+        ? '分发已启用，已验证的图片使用 CDN。'
+        : cdn.counts.verified ? '分发已暂停，网站使用项目原图。' : '网站使用项目原图。校验至少一张图片后可启用 CDN。';
+    } else {
+      $('#cdn-status').textContent = config.configured ? '当前使用通用 HTTP 图床。' : '当前服务器尚未配置七牛 S3，请在服务端设置 Bucket 与凭据。网站使用项目原图。';
+      $('#cdn-probe-status').textContent = '配置七牛 S3 后可检测连接。';
+      $('#cdn-upload-status').textContent = '配置七牛 S3 后可管理同步。';
+      $('#cdn-distribution-status').textContent = config.configured ? '通用图床在图片经验证后分发。' : '配置七牛 S3 后可校验并启用 CDN。';
+    }
+    document.querySelectorAll('[data-cdn-metric]').forEach(element => { element.textContent = String(cdn.counts[element.dataset.cdnMetric] ?? 0); });
+    $('[data-cdn-verification-metric]').textContent = String((cdn.counts.verify_queued ?? 0) + (cdn.counts.verifying ?? 0));
+    $('#cdn-bucket-progress').hidden = !isQiniu || !cdn.total;
+    if (isQiniu && cdn.total) {
+      const uploaded = cdn.uploaded ?? ['uploaded', 'verify_queued', 'verifying', 'verified'].reduce((sum, status) => sum + (cdn.counts[status] ?? 0), 0);
+      $('#cdn-upload-progress').textContent = `Bucket 已确认 ${uploaded} / ${cdn.total} 张`;
+      $('#cdn-upload-meter').setAttribute('max', String(cdn.total));
+      $('#cdn-upload-meter').setAttribute('value', String(uploaded));
+    }
+    $('#cdn-progress').textContent = cdn.total ? `已验证 ${cdn.counts.verified} / ${cdn.total} 张（${Math.round(cdn.counts.verified / cdn.total * 100)}%） · ${cdnSize(cdn.verified_bytes)} / ${cdnSize(cdn.bytes)}${cdn.last_success ? ` · 最近成功：${timeText(cdn.last_success * 1000)}` : ''}` : '暂无公开图片同步任务。';
+    renderCdnControls();
+  }
+  function renderCdnJobs(jobs) {
+    const isQiniu = hasQiniu();
+    $('#cdn-jobs').replaceChildren(...jobs.map(job => {
+      const item = node('li');
+      const status = Object.hasOwn(cdnStatusNames, job.status) ? cdnStatusNames[job.status] : '未知状态';
+      item.append(node('strong', job.asset_id), node('span', status, 'status-chip'), node('p', `尝试 ${job.attempts} 次 · ${cdnSize(job.bytes)}${Number.isFinite(job.updated) ? ` · 更新于 ${timeText(job.updated * 1000)}` : ''}`, 'muted'));
+      if (!isQiniu && job.revision) item.append(node('p', `版本 ${job.revision}`, 'muted'));
+      if (isQiniu && job.file) item.append(node('p', `源文件 ${job.file}`, 'muted'));
+      if (isQiniu && job.remote_id) item.append(node('p', `对象键 ${job.remote_id}`, 'muted'));
+      if (job.error) item.append(node('p', job.error, 'job-error'));
+      if (job.status === 'failed' && job.provider_id === cdnSummary.config.provider_id) {
+        const retry = node('button', '重试同步', 'outline');
+        retry.type = 'button';
+        retry.dataset.cdnRetry = String(job.id);
+        retry.addEventListener('click', () => run(async () => {
+          await request(`/content/cdn/jobs/${encodeURIComponent(job.id)}/retry`, { method: 'POST' });
+          await loadContent();
+          $('#notice').textContent = '失败资源已重新排队。';
+        }));
+        item.append(retry);
+      }
+      if (!isQiniu && job.status === 'unknown' && job.remote_id && job.provider_id === cdnSummary.config.provider_id) {
+        const verify = node('button', '仅核对远端文件', 'outline');
+        verify.type = 'button';
+        verify.dataset.cdnVerify = String(job.id);
+        verify.addEventListener('click', () => run(async () => {
+          const result = await request(`/content/cdn/jobs/${encodeURIComponent(job.id)}/verify`, { method: 'POST' });
+          await loadContent();
+          $('#notice').textContent = result.verified ? '远端文件已验证；没有重新上传。' : '远端文件仍未通过校验；没有重新上传，请继续人工核对。';
+        }));
+        item.append(verify);
+      }
+      return item;
+    }));
+    if (!jobs.length) $('#cdn-jobs').append(node('li', isQiniu && cdnFilter !== 'all' ? '此状态暂无任务。' : '暂无同步任务。', 'muted'));
+  }
+  async function loadCdnJobs(offset, status) {
+    $('#cdn-jobs-status').textContent = '正在读取同步任务…';
+    try {
+      const fetchPage = start => request(`/content/cdn/jobs?offset=${start}&limit=${cdnPageSize}&status=${encodeURIComponent(status)}`);
+      let page = await fetchPage(offset);
+      if (offset > 0 && !page.jobs.length) page = await fetchPage(0);
+      cdnFilter = status;
+      cdnJobsPage = page;
+      setFieldValue($('#cdn-status-filter'), status);
+      renderCdnJobs(page.jobs);
+      $('#cdn-jobs-status').textContent = '';
+      $('#cdn-jobs-pagination').hidden = !page.total;
+      $('#cdn-jobs-range').textContent = page.jobs.length ? `第 ${page.offset + 1}–${page.offset + page.jobs.length} 项，共 ${page.total} 项` : '';
+      renderCdnControls();
+    } catch (error) {
+      setFieldValue($('#cdn-status-filter'), cdnFilter);
+      $('#cdn-jobs-status').textContent = cdnJobsPage ? '任务列表刷新失败，仍显示上次读取的结果。' : '任务列表读取失败，请重新刷新。';
+      throw error;
+    }
+  }
+  $('#cdn-status-filter').addEventListener('change', event => {
+    const status = event.target.value;
+    if (!hasQiniu() || (!['all', 'stored'].includes(status) && !Object.hasOwn(cdnStatusNames, status))) return;
+    run(async () => { await loadCdnJobs(0, status); $('#notice').textContent = '同步任务已按状态筛选。'; });
+  });
+  for (const [selector, direction] of [['#cdn-jobs-prev', -1], ['#cdn-jobs-next', 1]]) {
+    $(selector).addEventListener('click', () => {
+      if (!hasQiniu() || !cdnJobsPage || $(selector).disabled) return;
+      run(async () => {
+        await loadCdnJobs(cdnJobsPage.offset + direction * cdnPageSize, cdnFilter);
+        $('#cdn-jobs-heading').focus();
+        $('#notice').textContent = '同步任务页面已更新。';
+      });
+    });
+  }
+  $('#probe-cdn-bucket').addEventListener('click', () => {
+    if (!hasQiniu()) return;
+    run(async () => {
+      $('#cdn-probe-status').textContent = '正在检测 Bucket 连接…';
+      try {
+        const { reachable } = await request('/content/cdn/probe', { method: 'POST', body: {} });
+        $('#cdn-probe-status').textContent = reachable ? `Bucket 可访问 · ${timeText(Date.now())}` : '无法访问 Bucket，请检查服务器凭据、权限和网络。';
+        $('#notice').textContent = 'Bucket 检测已完成。';
+      } catch (error) {
+        $('#cdn-probe-status').textContent = '未能完成检测，请重试。';
+        throw error;
+      }
+    });
+  });
+  $('#toggle-cdn-upload').addEventListener('click', () => {
+    if (!hasQiniu()) return;
+    const enabled = !cdnSummary.config.upload_enabled;
+    run(async () => {
+      await request('/content/cdn/upload', { method: 'POST', body: { enabled } });
+      await loadContent();
+      $('#notice').textContent = cdnSummary.config.upload_enabled ? 'Bucket 同步已启用。' : 'Bucket 同步已暂停。';
+    });
+  });
+  $('#retry-cdn-failed').addEventListener('click', () => {
+    if (!hasQiniu() || !cdnSummary.retryable) return;
+    run(async () => {
+      const { queued } = await request('/content/cdn/retry', { method: 'POST', body: {} });
+      await loadContent();
+      $('#notice').textContent = queued ? `已重新排队 ${queued} 项失败任务。` : '当前没有可重试的失败任务。';
+    });
+  });
   $('#verify-cdn').addEventListener('click', () => {
-    if (cdnDistributionEnabled === null) return;
+    if (!hasQiniu() || !cdnSummary.verifiable) return;
     run(async () => {
       const { queued } = await request('/content/cdn/verify', { method: 'POST', body: {} });
       await loadContent();
@@ -643,8 +815,8 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
     });
   });
   $('#toggle-cdn-distribution').addEventListener('click', () => {
-    if (cdnDistributionEnabled === null) return;
-    const enabled = !cdnDistributionEnabled;
+    if (!hasQiniu()) return;
+    const enabled = !cdnSummary.config.distribution_enabled;
     run(async () => {
       try {
         await request('/content/cdn/distribution', { method: 'POST', body: { enabled } });
@@ -653,72 +825,37 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
         throw error;
       }
       await loadContent();
-      $('#notice').textContent = cdnDistributionEnabled ? '已启用 CDN 分发，已验证图片可使用 CDN。' : 'CDN 分发已暂停，网站使用项目图片。';
+      $('#notice').textContent = cdnSummary.config.distribution_enabled ? '已启用 CDN 分发，已验证图片可使用 CDN。' : 'CDN 分发已暂停，网站使用项目图片。';
     });
   });
   async function loadContent() {
+    let data;
     try {
-      const data = await request('/content/overview');
-      $('#content-status').textContent = data.content_ready ? `活动版本：${data.revision || '未提供'} · ${data.look_count} 套穿搭 · ${data.model_count} 位模特` : '公开内容尚未就绪；原有内容服务继续独立运行。';
-      if (data.import_error) $('#content-status').append(node('span', ` · 内容接收异常：${data.import_error}`));
-      const publication = data.publication;
-      const featured = data.home?.featured_look_id;
-      const featureText = featured ? `首页主推：${featured}${data.featured_title ? `「${data.featured_title}」` : ''}` : '尚无首页主推';
-      $('#publication-status').textContent = publication?.status === 'verified'
-        ? `${featureText} · 网站交付已验证：${timeText(publication.verified_at)}。已核对当时的 API、静态快照及主推图片；CDN 状态独立显示。`
-        : `${featureText} · 网站交付尚未验证。服务端导入成功不代表首页与图片已对外可用，需通过交付命令验收。`;
-
-      const cdn = data.cdn;
-      const isQiniu = cdn.config.configured && cdn.config.adapter === 'qiniu-s3';
-      const enabled = isQiniu && typeof cdn.config.distribution_enabled === 'boolean' ? cdn.config.distribution_enabled : null;
-      setCdnControls(enabled);
-      if (enabled !== null) {
-        const host = cdn.config.cdn_host ? `（${cdn.config.cdn_host}）` : '';
-        const distribution = enabled ? 'CDN 分发已启用。' : 'CDN 分发已暂停，网站使用项目图片。';
-        const syncMode = cdn.config.writer === false ? '此环境复用共享对象，校验由管理员触发。' : '公开图片自动上传，校验由管理员触发。';
-        $('#cdn-status').textContent = `七牛云 S3${host} · ${distribution}${syncMode}`;
-      } else {
-        $('#cdn-status').textContent = cdn.config.configured ? `已配置图床接口（${cdn.config.adapter}），图片逐张校验后使用 CDN。` : 'CDN 未配置，网站使用项目图片。';
-      }
-      document.querySelectorAll('[data-cdn-metric]').forEach(element => { element.textContent = String(cdn.counts[element.dataset.cdnMetric] ?? 0); });
-      $('[data-cdn-verification-metric]').textContent = String((cdn.counts.verify_queued ?? 0) + (cdn.counts.verifying ?? 0));
-      const size = value => `${(Number(value || 0) / 1048576).toFixed(2)} MiB`;
-      $('#cdn-progress').textContent = cdn.total ? `已验证 ${cdn.counts.verified} / ${cdn.total} 张（${Math.round(cdn.counts.verified / cdn.total * 100)}%） · ${size(cdn.verified_bytes)} / ${size(cdn.bytes)}${cdn.last_success ? ` · 最近成功：${timeText(cdn.last_success * 1000)}` : ''}` : '暂无公开图片同步任务；不显示估计进度。';
-      $('#cdn-jobs').replaceChildren(...cdn.jobs.map(job => {
-        const item = node('li');
-        item.append(node('strong', job.asset_id), node('span', cdnStatusNames[job.status] || job.status, 'status-chip'), node('p', `版本 ${job.revision} · 尝试 ${job.attempts} 次 · ${size(job.bytes)}`, 'muted'));
-        if (job.error) item.append(node('p', job.error, 'job-error'));
-        if (job.status === 'failed' && job.provider_id === cdn.config.provider_id) {
-          const retry = node('button', '重试同步', 'outline');
-          retry.type = 'button';
-          retry.dataset.cdnRetry = String(job.id);
-          retry.addEventListener('click', () => run(async () => {
-            await request(`/content/cdn/jobs/${encodeURIComponent(job.id)}/retry`, { method: 'POST' });
-            await loadContent();
-            $('#notice').textContent = '失败资源已重新排队；项目图片仍可使用。';
-          }));
-          item.append(retry);
-        }
-        if (!isQiniu && job.status === 'unknown' && job.remote_id && job.provider_id === cdn.config.provider_id) {
-          const verify = node('button', '仅核对远端文件', 'outline');
-          verify.type = 'button';
-          verify.dataset.cdnVerify = String(job.id);
-          verify.addEventListener('click', () => run(async () => {
-            const result = await request(`/content/cdn/jobs/${encodeURIComponent(job.id)}/verify`, { method: 'POST' });
-            await loadContent();
-            $('#notice').textContent = result.verified ? '远端文件已验证；没有重新上传。' : '远端文件仍未通过校验；没有重新上传，请继续人工核对。';
-          }));
-          item.append(verify);
-        }
-        return item;
-      }));
-      if (!cdn.jobs.length) $('#cdn-jobs').append(node('li', '暂无同步任务', 'muted'));
+      data = await request('/content/overview');
     } catch (error) {
       $('#content-status').textContent = '资源状态读取失败，请单独刷新；其他工作台模块可继续使用。';
       $('#publication-status').textContent = '网站发布状态未能核对，请重试。';
-      $('#cdn-status').textContent = 'CDN 状态未能读取，请刷新。';
-      setCdnControls(null);
+      clearCdn('Bucket 状态未能读取，请刷新。');
       throw error;
+    }
+    $('#content-status').textContent = data.content_ready ? `活动版本：${data.revision || '未提供'} · ${data.look_count} 套穿搭 · ${data.model_count} 位模特` : '公开内容尚未就绪；原有内容服务继续独立运行。';
+    if (data.import_error) $('#content-status').append(node('span', ` · 内容接收异常：${data.import_error}`));
+    const publication = data.publication;
+    const featured = data.home?.featured_look_id;
+    const featureText = featured ? `首页主推：${featured}${data.featured_title ? `「${data.featured_title}」` : ''}` : '尚无首页主推';
+    $('#publication-status').textContent = publication?.status === 'verified'
+      ? `${featureText} · 网站交付已验证：${timeText(publication.verified_at)}。`
+      : `${featureText} · 网站交付尚未验证。`;
+    if (cdnSummary && cdnSummary.config.provider_id !== data.cdn.config.provider_id) clearCdn('正在读取 Bucket 配置。');
+    renderCdnSummary(data.cdn);
+    if (hasQiniu()) await loadCdnJobs(cdnJobsPage?.offset ?? 0, cdnFilter);
+    else {
+      cdnJobsPage = null;
+      cdnFilter = 'all';
+      setFieldValue($('#cdn-status-filter'), cdnFilter);
+      $('#cdn-jobs-status').textContent = '';
+      $('#cdn-jobs-pagination').hidden = true;
+      renderCdnJobs(data.cdn.jobs);
     }
   }
   async function loadModels() {

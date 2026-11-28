@@ -786,6 +786,135 @@ test('public content observation uses real progress, safe models, scoped retry a
   assert.equal(h.document.querySelector('[data-cdn-metric="verified"]').textContent, '—');
 });
 
+test('Bucket controls explain an unconfigured server without contacting the provider', async () => {
+  const h = await harness(sessionRoutes());
+  await login(h);
+  const status = h.document.querySelector('#cdn-status');
+  assert.ok(!status.closest('[hidden]'), 'configuration status remains visible');
+  assert.match(status.textContent, /未配置/);
+  for (const selector of ['#toggle-cdn-upload', '#probe-cdn-bucket', '#retry-cdn-failed', '#toggle-cdn-distribution']) {
+    const button = h.document.querySelector(selector);
+    assert.ok(button.disabled || button.closest('[hidden]'), `${selector} unavailable without server configuration`);
+  }
+  assert.equal(h.requests.some(request => request.url.includes('/content/cdn/')), false);
+});
+
+test('Bucket management separates upload and delivery controls and paginates current jobs', async () => {
+  const routes = sessionRoutes();
+  const api = '/api/admin/content/cdn';
+  const config = {
+    configured: true, provider_id: 'fixture-qiniu', adapter: 'qiniu-s3', writer: true,
+    bucket: 'fixture-public-bucket', region: 'cn-east-1', prefix: 'image',
+    cdn_host: 'fixture-cdn.example', upload_enabled: true, distribution_enabled: true,
+  };
+  const jobs = Array.from({ length: 27 }, (_, index) => {
+    const asset_id = `fixture-look-${100 + index}`;
+    const status = ['failed', 'unknown', 'uploaded', 'unknown'][index] || 'verified';
+    return {
+      id: index + 1, asset_id, provider_id: config.provider_id, status, revision: 'fixture-revision',
+      bytes: 1048576, attempts: 1, updated: 1800000000, file: `assets/looks/${asset_id}.webp`,
+      source_url: `/api/content/assets/${asset_id}`,
+      remote_id: index > 1 ? `image/looks/${asset_id}.webp` : null,
+      error: index === 0 ? '<script>fixture error</script>' : '',
+    };
+  });
+  routes['GET /api/admin/content/overview'] = () => {
+    const overview = emptyContent();
+    const counts = Object.fromEntries(['queued', 'failed', 'unknown', 'uploaded', 'verified'].map(status =>
+      [status, jobs.filter(job => job.status === status).length]));
+    Object.assign(overview.cdn, {
+      config, counts, total: jobs.length, uploaded: jobs.filter(job => job.remote_id).length, retryable: counts.failed,
+      verifiable: counts.uploaded + counts.unknown, bytes: jobs.length * 1048576,
+      verified_bytes: counts.verified * 1048576, last_success: 1800000000,
+    });
+    return json(overview);
+  };
+  for (const [offset, status] of [[0, 'all'], [25, 'all'], [0, 'stored'], [0, 'failed']]) {
+    routes[`GET ${api}/jobs?offset=${offset}&limit=25&status=${status}`] = () => {
+      const matching = status === 'all' ? jobs : jobs.filter(job =>
+        status === 'stored' ? job.remote_id : job.status === status);
+      return json({ jobs: matching.slice(offset, offset + 25), total: matching.length,
+        offset, limit: 25, has_more: offset + 25 < matching.length });
+    };
+  }
+  routes[`POST ${api}/upload`] = request => {
+    assert.equal(typeof request.body.enabled, 'boolean');
+    config.upload_enabled = request.body.enabled;
+    return json({ enabled: config.upload_enabled });
+  };
+  let reachable = true;
+  routes[`POST ${api}/probe`] = () => json({ reachable });
+  routes[`POST ${api}/retry`] = () => {
+    jobs[0].status = 'queued';
+    return json({ queued: 1 });
+  };
+  const h = await harness(routes);
+  const select = selector => h.document.querySelector(selector);
+  const mutations = () => h.requests.filter(request => request.method === 'POST' && request.url.startsWith(api));
+  await login(h);
+  assert.match(select('#cdn-target').textContent, /fixture-public-bucket/);
+  assert.match(select('#cdn-target').textContent, /cn-east-1/);
+  assert.match(select('#cdn-target').textContent, /image/);
+  assert.equal(mutations().length, 0, 'viewing the dashboard does not probe or mutate the Bucket');
+  assert.equal(select('#cdn-jobs').querySelectorAll('li').length, 25);
+  assert.ok(select('#cdn-jobs').textContent.includes(jobs[0].asset_id));
+  assert.equal(select('#cdn-jobs script'), null);
+  assert.equal(select('#cdn-jobs-prev').disabled, true);
+  assert.equal(select('#cdn-jobs-next').disabled, false);
+  await h.fire('#cdn-jobs-next', 'click');
+  assert.match(h.requests.at(-1).url, /offset=25&limit=25&status=all$/);
+  assert.equal(select('#cdn-jobs').querySelectorAll('li').length, 2);
+  assert.ok(select('#cdn-jobs').textContent.includes(jobs[26].asset_id));
+  assert.equal(select('#cdn-jobs-next').disabled, true);
+  assert.equal(select('#cdn-jobs-prev').disabled, false);
+
+  const pickStatus = value => {
+    const filter = select('#cdn-status-filter');
+    [...filter.options].forEach(option => { option.selected = false; });
+    [...filter.options].find(option => option.value === value).selected = true;
+    return h.fire('#cdn-status-filter', 'change');
+  };
+  await pickStatus('stored');
+  assert.match(h.requests.at(-1).url, /offset=0&limit=25&status=stored$/);
+  assert.ok(select('#cdn-jobs').textContent.includes(jobs[2].asset_id), 'stored images awaiting CDN verification are listed');
+  assert.ok(select('#cdn-jobs').textContent.includes(jobs[3].asset_id), 'stored images with unknown CDN verification are listed');
+  assert.ok(!select('#cdn-jobs').textContent.includes(jobs[0].asset_id));
+  await pickStatus('failed');
+  assert.match(h.requests.at(-1).url, /offset=0&limit=25&status=failed$/);
+  assert.ok(select('#cdn-jobs').textContent.includes(jobs[0].asset_id));
+  assert.ok(!select('#cdn-jobs').textContent.includes(jobs[1].asset_id));
+
+  const distribution = select('#toggle-cdn-distribution').textContent;
+  const runningLabel = select('#toggle-cdn-upload').textContent;
+  await h.fire('#toggle-cdn-upload', 'click');
+  assert.equal(config.upload_enabled, false);
+  assert.notEqual(select('#toggle-cdn-upload').textContent, runningLabel);
+  assert.equal(select('#toggle-cdn-distribution').textContent, distribution);
+  await h.fire('#toggle-cdn-upload', 'click');
+  assert.equal(config.upload_enabled, true);
+  assert.equal(select('#toggle-cdn-upload').textContent, runningLabel);
+  await h.fire('#probe-cdn-bucket', 'click');
+  assert.match(select('#cdn-probe-status').textContent, /Bucket 可访问/);
+  reachable = false;
+  await h.fire('#probe-cdn-bucket', 'click');
+  assert.match(select('#cdn-probe-status').textContent, /无法访问 Bucket/);
+  await h.fire('#retry-cdn-failed', 'click');
+  assert.equal(select('#retry-cdn-failed').disabled, true);
+  assert.ok(!select('#cdn-jobs').textContent.includes(jobs[0].asset_id));
+  assert.equal(jobs[1].status, 'unknown', 'bulk retry excludes unknown delivery');
+  assert.deepEqual(mutations().map(({url, body}) => [url.slice(api.length), body]), [
+    ['/upload', { enabled: false }], ['/upload', { enabled: true }], ['/probe', {}], ['/probe', {}], ['/retry', {}],
+  ]);
+  for (const request of mutations()) {
+    assert.equal(request.credentials, 'same-origin');
+    assert.equal(request.headers['X-CSRF-Token'], 'fixture-authenticated');
+  }
+
+  await h.fire('#logout', 'click');
+  assert.equal(select('#cdn-jobs').children.length, 0);
+  assert.ok(!select('#cdn-target').textContent.includes(config.bucket));
+});
+
 test('new content failures remain independent from analytics, results and provider settings', async () => {
   const routes = sessionRoutes();
   routes['GET /api/admin/content/overview'] = () => json({ detail: 'content observation unavailable' }, 503);

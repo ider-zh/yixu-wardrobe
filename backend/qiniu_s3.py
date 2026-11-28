@@ -61,6 +61,14 @@ class QiniuS3Adapter(HttpUploadAdapter):
         except BotoCoreError:
             raise DeliveryUnknown("S3 object lookup could not be confirmed") from None
 
+    def probe_bucket(self):
+        """Check the configured Bucket without reading or modifying objects."""
+        try:
+            self.client.head_bucket(Bucket=self.bucket)
+        except (BotoCoreError, ClientError):
+            return False
+        return True
+
     def _put(self, key, body, mime, metadata):
         options = {"IfNoneMatch": "*"} if self.config.get("conditional_writes", False) else {}
         try:

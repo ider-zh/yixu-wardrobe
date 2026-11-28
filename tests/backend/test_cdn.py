@@ -434,3 +434,78 @@ def test_qiniu_admin_check_recovers_missing_receipt_without_uploading_again(tmp_
     assert service.run_once(adapter)
     assert service.overview()["counts"]["verified"] == 1
     assert adapter.uploads == [asset["asset_id"]]
+
+
+def test_qiniu_pause_survives_restart_and_leaves_verification_available(tmp_path):
+    service = CdnService(tmp_path)
+    config = qiniu_config(service, writer=True, upload_enabled=False)
+    first = record(tmp_path)
+    second = record(tmp_path, "look-102-v2", "blue")
+    service.enqueue([first, second], "revision")
+    adapter = Adapter()
+    assert not config["upload_enabled"]
+    assert not service.run_once(adapter)
+    assert service.set_upload(True) == {"enabled": True}
+    assert service.run_once(adapter)
+    assert service.set_upload(False) == {"enabled": False}
+
+    service = CdnService(tmp_path)
+    assert not service.config_status()["upload_enabled"]
+    assert not service.run_once(adapter)
+    assert service.queue_verification() == {"queued": 1}
+    assert service.run_once(adapter)
+    assert service.set_distribution(True) == {"enabled": True}
+    assert service.resolve(first["asset_id"], first["source_url"]) == adapter.url
+    assert not service.run_once(adapter)
+    assert adapter.uploads == [first["asset_id"]]
+    assert service.overview()["uploaded"] == 1
+
+    assert service.set_upload(True) == {"enabled": True}
+    assert service.run_once(adapter)
+    assert adapter.uploads == [first["asset_id"], second["asset_id"]]
+    assert service.config_status()["distribution_enabled"]
+    assert service.overview()["uploaded"] == 2
+    assert {job["status"] for job in service.list_jobs(0, 10, "stored")["jobs"]} == {
+        "uploaded",
+        "verified",
+    }
+
+
+def test_qiniu_jobs_filter_and_bulk_retry_apply_only_to_active_failures(tmp_path):
+    service = CdnService(tmp_path)
+    qiniu_config(service, writer=True)
+    failed = record(tmp_path, "look-101-v2")
+    unknown = record(tmp_path, "look-102-v2")
+    retired = record(tmp_path, "look-103-v2")
+    service.enqueue([failed, unknown, retired], "original")
+    assert service.run_once(Adapter("reject"))
+    assert service.run_once(Adapter("timeout"))
+    assert service.run_once(Adapter("reject"))
+    added = record(tmp_path, "look-104-v2")
+    service.enqueue([failed, unknown, added], "revised")
+
+    first = service.list_jobs(0, 1, "all")
+    second = service.list_jobs(1, 1, "all")
+    assert first["jobs"][0]["asset_id"] == added["asset_id"]
+    assert second["jobs"][0]["asset_id"] == unknown["asset_id"]
+    assert first["total"] == 3 and first["has_more"]
+    assert second["offset"] == 1 and second["limit"] == 1
+    last = service.list_jobs(2, 1, "all")
+    assert last["jobs"][0]["file"] == failed["file"]
+    assert not last["has_more"]
+    page = service.list_jobs(0, 10, "failed")
+    assert page["total"] == service.overview()["retryable"] == 1
+    assert page["jobs"][0]["asset_id"] == failed["asset_id"]
+    assert "archive_path" not in json.dumps(page)
+
+    assert service.retry_failed() == {"queued": 1}
+    assert service.retry_failed() == {"queued": 0}
+    assert service.list_jobs(0, 10, "unknown")["total"] == 1
+    assert service.list_jobs(0, 10, "failed")["total"] == 0
+    with service.connect() as db:
+        assert (
+            db.execute(
+                "SELECT status FROM jobs WHERE asset_id=?", (retired["asset_id"],)
+            ).fetchone()["status"]
+            == "failed"
+        )

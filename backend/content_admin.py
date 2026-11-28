@@ -1,6 +1,6 @@
 """Authenticated observations for Git-delivered public content; no content CRUD."""
 
-from fastapi import APIRouter, HTTPException, Request
+from fastapi import APIRouter, HTTPException, Query, Request
 from fastapi.responses import Response
 from pydantic import BaseModel, ConfigDict, Field, StrictBool
 
@@ -10,7 +10,7 @@ class Migration(BaseModel):
     asset_ids: list[str] = Field(min_length=1, max_length=1000)
 
 
-class Distribution(BaseModel):
+class Enabled(BaseModel):
     model_config = ConfigDict(extra="forbid")
     enabled: StrictBool
 
@@ -88,6 +88,45 @@ def create_content_admin_router(service, content, admin):
                 "cdn_retry:Only definitive failures for the current provider can be retried; unknown uploads require manual review",
             ) from None
 
+    @router.get("/cdn/jobs")
+    def cdn_jobs(
+        request: Request,
+        offset: int = Query(default=0, ge=0, le=2147483647),
+        limit: int = Query(default=25, ge=1, le=100),
+        status: str = Query(default="all", max_length=20),
+    ):
+        admin.session(request, required=True)
+        try:
+            return service.list_jobs(offset, limit, status)
+        except ValueError:
+            raise HTTPException(422, "cdn_status:Invalid job status") from None
+
+    @router.post("/cdn/upload")
+    def cdn_upload(request: Request, data: Enabled):
+        admin.session(request, required=True, mutate=True)
+        try:
+            return service.set_upload(data.enabled)
+        except ValueError:
+            raise HTTPException(409, "cdn_upload:Configure Qiniu before changing uploads") from None
+
+    @router.post("/cdn/retry")
+    def retry_failed(request: Request):
+        admin.session(request, required=True, mutate=True)
+        try:
+            return service.retry_failed()
+        except ValueError:
+            raise HTTPException(409, "cdn_retry:Configure Qiniu before bulk retry") from None
+
+    @router.post("/cdn/probe")
+    def probe_bucket(request: Request):
+        admin.session(request, required=True, mutate=True)
+        try:
+            return service.probe_bucket()
+        except ValueError:
+            raise HTTPException(
+                409, "cdn_probe:Configure Qiniu before checking the Bucket"
+            ) from None
+
     @router.post("/cdn/verify")
     def verify_pending(request: Request):
         admin.session(request, required=True, mutate=True)
@@ -97,7 +136,7 @@ def create_content_admin_router(service, content, admin):
             raise HTTPException(409, "cdn_verify:Configure Qiniu before verification") from None
 
     @router.post("/cdn/distribution")
-    def distribution(request: Request, data: Distribution):
+    def distribution(request: Request, data: Enabled):
         admin.session(request, required=True, mutate=True)
         try:
             return service.set_distribution(data.enabled)
