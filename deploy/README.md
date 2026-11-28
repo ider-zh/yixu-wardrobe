@@ -21,6 +21,8 @@ python3 deploy/render.py \
 - 部署前使用 `nginx -t` 和 `systemd-analyze verify` 检查模板，保留上一个应用版本供回退，受控停止 Worker 再切换应用代码。私有自拍输入不纳入备份。
 - 切换后验证两站可信 HTTPS、证书匹配及续期、官网目录与静态快照版本一致、主推源图哈希、管理鉴权、成品所有权、API/代理回环监听和真实检测器。实际生成和成本验证需要明确授权和同意后的输入。
 
+正式环境的七牛凭据装入相应 API 的 `YIXU_DATA_DIR/cdn-config.json`，由正式服务账户持有，权限为 0600。正式环境与开发环境共用 Bucket 和对象前缀，使用各自的凭据和分发开关。经授权发布并检查后台校验结果后，再手动启用正式站 CDN 分发。见[七牛同步和分发流程](../docs/content-publishing-plan.md#七牛-s3-同步与-cdn-分发)。
+
 ## 授权环境的本地交付
 
 [release.mjs](../scripts/release.mjs) 针对已部署且授权的本地安装。要求干净、已提交的工作区，静态服务器使用该工作区的 `public/`，指定 API 使用同一内容清单和私有状态目录。

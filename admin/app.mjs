@@ -10,6 +10,7 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
   let deliverySequence = 0;
   let deliveryPending = Promise.resolve();
   let deliveryController = null;
+  let cdnDistributionEnabled = null;
   const resultIds = new Set();
   const resultFilter = $('#result-verdict-filter');
   const runtimeFields = { model: '#provider-model', api_base: '#provider-api-base', proxy_url: '#provider-proxy', size: '#provider-size', quality: '#provider-quality', provider_timeout_seconds: '#provider-timeout' };
@@ -110,8 +111,10 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
     $('#publication-status').textContent = '尚未核对网站发布状态。';
     $('#cdn-status').textContent = '尚未读取 CDN 配置。';
     $('#cdn-progress').textContent = '尚无同步进度。';
+    setCdnControls(null);
     $('#models-status').textContent = '尚未读取模特。';
     document.querySelectorAll('[data-cdn-metric]').forEach(element => { element.textContent = '—'; });
+    $('[data-cdn-verification-metric]').textContent = '—';
     $('#results-empty').hidden = true;
     $('#load-more-results').hidden = true;
     resultOffset = 0;
@@ -504,7 +507,7 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
     $('#notice').textContent = '概览已更新。';
   }
   $('#refresh-overview').addEventListener('click', () => run(loadOverview));
-  const cdnStatusNames = { queued: '待同步', uploading: '上传中', verified: '已验证', failed: '失败', unknown: '待人工核对', unconfigured: '未配置' };
+  const cdnStatusNames = { queued: '待同步', uploading: '上传中', waiting: '等待共享对象', uploaded: '待校验', verify_queued: '校验排队中', verifying: '校验中', verified: '已验证', failed: '失败', unknown: '待人工核对', unconfigured: '未配置' };
   const deliveryRoles = new Map([
     ['current_photo', '当前写真'], ['editorial_photo', '穿搭特辑写真'], ['previous_photo', '上一版写真'],
     ['product_main', '单品主图'], ['product_gallery', '单品附图'],
@@ -626,6 +629,33 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
       }
     })();
   });
+  function setCdnControls(enabled) {
+    cdnDistributionEnabled = enabled;
+    document.querySelectorAll('[data-cdn-qiniu]').forEach(element => { element.hidden = enabled === null; });
+    $('#toggle-cdn-distribution').textContent = enabled ? '暂停 CDN 分发' : '启用 CDN 分发';
+  }
+  $('#verify-cdn').addEventListener('click', () => {
+    if (cdnDistributionEnabled === null) return;
+    run(async () => {
+      const { queued } = await request('/content/cdn/verify', { method: 'POST', body: {} });
+      await loadContent();
+      $('#notice').textContent = queued ? `已安排校验 ${queued} 张图片。请刷新同步状态查看结果。` : '当前没有待校验的图片。';
+    });
+  });
+  $('#toggle-cdn-distribution').addEventListener('click', () => {
+    if (cdnDistributionEnabled === null) return;
+    const enabled = !cdnDistributionEnabled;
+    run(async () => {
+      try {
+        await request('/content/cdn/distribution', { method: 'POST', body: { enabled } });
+      } catch (error) {
+        if (enabled && error.httpStatus === 409) throw new Error('启用前请确认七牛云已配置，并校验至少一张当前图片。');
+        throw error;
+      }
+      await loadContent();
+      $('#notice').textContent = cdnDistributionEnabled ? '已启用 CDN 分发，已验证图片可使用 CDN。' : 'CDN 分发已暂停，网站使用项目图片。';
+    });
+  });
   async function loadContent() {
     try {
       const data = await request('/content/overview');
@@ -639,8 +669,19 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
         : `${featureText} · 网站交付尚未验证。服务端导入成功不代表首页与图片已对外可用，需通过交付命令验收。`;
 
       const cdn = data.cdn;
-      $('#cdn-status').textContent = cdn.config.configured ? `已配置图床接口（${cdn.config.adapter}）；图片逐张校验后使用 CDN。` : 'CDN 未配置；未同步图片继续使用项目图片 URL。';
+      const isQiniu = cdn.config.configured && cdn.config.adapter === 'qiniu-s3';
+      const enabled = isQiniu && typeof cdn.config.distribution_enabled === 'boolean' ? cdn.config.distribution_enabled : null;
+      setCdnControls(enabled);
+      if (enabled !== null) {
+        const host = cdn.config.cdn_host ? `（${cdn.config.cdn_host}）` : '';
+        const distribution = enabled ? 'CDN 分发已启用。' : 'CDN 分发已暂停，网站使用项目图片。';
+        const syncMode = cdn.config.writer === false ? '此环境复用共享对象，校验由管理员触发。' : '公开图片自动上传，校验由管理员触发。';
+        $('#cdn-status').textContent = `七牛云 S3${host} · ${distribution}${syncMode}`;
+      } else {
+        $('#cdn-status').textContent = cdn.config.configured ? `已配置图床接口（${cdn.config.adapter}），图片逐张校验后使用 CDN。` : 'CDN 未配置，网站使用项目图片。';
+      }
       document.querySelectorAll('[data-cdn-metric]').forEach(element => { element.textContent = String(cdn.counts[element.dataset.cdnMetric] ?? 0); });
+      $('[data-cdn-verification-metric]').textContent = String((cdn.counts.verify_queued ?? 0) + (cdn.counts.verifying ?? 0));
       const size = value => `${(Number(value || 0) / 1048576).toFixed(2)} MiB`;
       $('#cdn-progress').textContent = cdn.total ? `已验证 ${cdn.counts.verified} / ${cdn.total} 张（${Math.round(cdn.counts.verified / cdn.total * 100)}%） · ${size(cdn.verified_bytes)} / ${size(cdn.bytes)}${cdn.last_success ? ` · 最近成功：${timeText(cdn.last_success * 1000)}` : ''}` : '暂无公开图片同步任务；不显示估计进度。';
       $('#cdn-jobs').replaceChildren(...cdn.jobs.map(job => {
@@ -658,7 +699,7 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
           }));
           item.append(retry);
         }
-        if (job.status === 'unknown' && job.remote_id && job.provider_id === cdn.config.provider_id) {
+        if (!isQiniu && job.status === 'unknown' && job.remote_id && job.provider_id === cdn.config.provider_id) {
           const verify = node('button', '仅核对远端文件', 'outline');
           verify.type = 'button';
           verify.dataset.cdnVerify = String(job.id);
@@ -675,6 +716,8 @@ export function createAdminApp({ document, fetch, confirm, applySiteTheme = them
     } catch (error) {
       $('#content-status').textContent = '资源状态读取失败，请单独刷新；其他工作台模块可继续使用。';
       $('#publication-status').textContent = '网站发布状态未能核对，请重试。';
+      $('#cdn-status').textContent = 'CDN 状态未能读取，请刷新。';
+      setCdnControls(null);
       throw error;
     }
   }

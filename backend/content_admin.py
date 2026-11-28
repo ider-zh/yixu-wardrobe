@@ -2,12 +2,17 @@
 
 from fastapi import APIRouter, HTTPException, Request
 from fastapi.responses import Response
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, StrictBool
 
 
 class Migration(BaseModel):
     model_config = ConfigDict(extra="forbid")
     asset_ids: list[str] = Field(min_length=1, max_length=1000)
+
+
+class Distribution(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    enabled: StrictBool
 
 
 def create_content_admin_router(service, content, admin):
@@ -81,6 +86,24 @@ def create_content_admin_router(service, content, admin):
             raise HTTPException(
                 409,
                 "cdn_retry:Only definitive failures for the current provider can be retried; unknown uploads require manual review",
+            ) from None
+
+    @router.post("/cdn/verify")
+    def verify_pending(request: Request):
+        admin.session(request, required=True, mutate=True)
+        try:
+            return service.queue_verification()
+        except ValueError:
+            raise HTTPException(409, "cdn_verify:Configure Qiniu before verification") from None
+
+    @router.post("/cdn/distribution")
+    def distribution(request: Request, data: Distribution):
+        admin.session(request, required=True, mutate=True)
+        try:
+            return service.set_distribution(data.enabled)
+        except ValueError:
+            raise HTTPException(
+                409, "cdn_distribution:Configure Qiniu and verify an active image before enabling"
             ) from None
 
     @router.post("/cdn/jobs/{job_id}/verify")

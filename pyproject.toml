@@ -12,6 +12,7 @@ dependencies = [
     "opencv-python-headless",
     "argon2-cffi",
     "maxminddb>=3.3.0,<4",
+    "boto3>=1.36,<2",
 ]
 
 [dependency-groups]

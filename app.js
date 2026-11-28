@@ -781,7 +781,8 @@ function openDetail(id,preserveNavigation=false,{view=0,routed=false,hydrating=f
   $('detail-scene').textContent='写真场景 / '+l.scene;
   $('detail-photo-frame').classList.toggle('pending',!versionOf(l).ready);
   if(versionOf(l).ready)setImage($('detail-image'),versionOf(l));else clearPhoto($('detail-image'));
-  $('original-link').href=imageURL(versionOf(l));$('download-link').href=publicSource(versionOf(l).download_url,true)||publicSource(versionOf(l).source_url||versionOf(l).image);$('download-link').download='LOOK-'+number(id)+'-v2-'+l.title+'.webp';
+  const source=publicSource(versionOf(l).source_url||versionOf(l).image);
+  $('original-link').href=source;$('download-link').href=publicSource(versionOf(l).download_url,true)||source;$('download-link').download='LOOK-'+number(id)+'-v2-'+l.title+'.webp';
   $('original-link').hidden=!versionOf(l).ready;$('download-link').hidden=!versionOf(l).ready;
   const version=versionOf(l);
   $('view-selector').innerHTML=version.shots.map((shot,index)=>{

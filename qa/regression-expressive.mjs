@@ -185,7 +185,7 @@ check('model, region, latest batch and newest ordering use live data',()=>{
   a.resetFilters();node('latest-only').events.change[0]({target:{checked:true}});assert.deepEqual(Array.from(a.getFiltered(),l=>l.id),[102]);
   a.resetFilters();a.state.sort='latest';a.refreshFilters();assert.deepEqual(Array.from(a.getFiltered().slice(0,2),l=>l.id),[102,101]);
   a.state.favoritesOnly=true;a.refreshFilters();assert.ok(a.getFiltered().some(l=>l.id===101));
-  a.resetFilters();a.openDetail(102);assert.equal(node('detail-image').src,'https://cdn.example/102.webp');assert.equal(node('download-link').href,'/api/content/assets/look-102/download');
+  a.resetFilters();a.openDetail(102);assert.equal(node('detail-image').src,'https://cdn.example/102.webp');assert.equal(node('original-link').href,'/api/content/assets/look-102');assert.equal(node('download-link').href,'/api/content/assets/look-102/download');
 });
 check('CDN images fall back once to allowlisted public sources and surface final errors',()=>{
   const image=node('image-fixture');a.setImage(image,a.byId.get(102).versions.v2);a.imageFailed({target:image});assert.equal(image.src,'/api/content/assets/look-102');assert.equal(image.dataset.fallback,'true');

@@ -27,6 +27,8 @@ YIXU_ADMIN_PASSWORD_MIN_LENGTH=8
 
 管理员首次凭据只写入开发私有目录的 `initial-admin.json`。开发试穿默认关闭。经授权启用时，在私有 `deploy.json` 设置布尔值 `generation_enabled: true`，安装独立 Worker，并配置开发私有的 `runtime.json`、YuNet 模型和 `YIXU_FACE_MODEL`。按授权范围配置模型连接；开发库、账号及照片独立使用。公开离线地域库可单独安装到开发环境。私有 `deploy.json` 的可选 `download_proxy` 只接受显式 `http://127.0.0.1:<port>`，用于控制器下载与核验请求。
 
+七牛凭据由开发 API 从 `/var/lib/yixu-wardrobe-dev/cdn-config.json` 读取。配置由 `yixu-dev` 持有，权限为 0600，随私有状态跨版本保留。首次接入可由开发环境负责写入共享 Bucket。在同源 `/admin/` 核验已上传的图片，再决定是否启用 CDN 分发。见[七牛同步和分发流程](../docs/content-publishing-plan.md#七牛-s3-同步与-cdn-分发)。
+
 ## 网络与证书
 
 ```text

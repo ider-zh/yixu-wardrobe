@@ -342,3 +342,90 @@ def test_public_archive_symlink_escape_never_uploads_private_data(tmp_path):
     with pytest.raises(ValueError):
         service.enqueue([asset], "revision")
     assert service.overview()["total"] == 0
+
+
+def qiniu_config(service, **overrides):
+    return service.configure({
+        "adapter": "qiniu-s3",
+        "bucket": "wardrobe-test",
+        "region": "cn-east-1",
+        "endpoint_url": "https://wardrobe-test.s3.cn-east-1.qiniucs.com",
+        "cdn_base_url": "https://cdn.example.com",
+        "access_key": "fixture-access",
+        "secret_key": "fixture-secret",
+        **overrides,
+    })
+
+
+def test_qiniu_backfills_products_and_only_reads_cdn_after_admin_action(tmp_path):
+    service = CdnService(tmp_path)
+    look = record(tmp_path)
+    product = record(tmp_path, "product-01", "blue", "assets/products/product-01.webp")
+    private = {**product, "asset_id": "private-upload", "visibility": "private"}
+    service.enqueue([look, product, private], "revision")
+    identity = qiniu_config(service, writer=True)["provider_id"]
+    service = CdnService(tmp_path)
+    service.enqueue([look, product, private], "revision")
+
+    class ManualAdapter(Adapter):
+        def __init__(self):
+            super().__init__()
+            self.reads = []
+
+        def read(self, url, max_bytes):
+            self.reads.append(url)
+            return super().read(url, max_bytes)
+
+    adapter = ManualAdapter()
+    assert service.run_once(adapter)
+    assert adapter.reads == []
+    assert service.resolve(look["asset_id"], look["source_url"]) == look["source_url"]
+    with pytest.raises(ValueError):
+        service.set_distribution(True)
+    assert service.queue_verification() == {"queued": 1}
+    assert service.queue_verification() == {"queued": 0}
+    assert service.run_once(adapter)
+    assert adapter.reads == [adapter.url]
+    assert service.resolve(look["asset_id"], look["source_url"]) == look["source_url"]
+    assert service.set_distribution(True) == {"enabled": True}
+    assert service.resolve(look["asset_id"], look["source_url"]) == adapter.url
+    assert qiniu_config(service, secret_key="fixture-rotated", timeout_seconds=3)["provider_id"] == identity
+    assert service.overview()["config"]["distribution_enabled"]
+    assert service.run_once(adapter)
+    assert service.overview()["counts"]["uploaded"] == 1
+    assert service.overview()["total"] == 2
+    assert not service.run_once(adapter)
+    assert adapter.reads == [adapter.url]
+    assert service.resolve(product["asset_id"], product["source_url"]) == product["source_url"]
+    assert service.queue_verification() == {"queued": 1}
+    assert service.run_once(adapter)
+    assert service.resolve(product["asset_id"], product["source_url"]) == adapter.url
+    assert service.set_distribution(False) == {"enabled": False}
+    assert service.resolve(look["asset_id"], look["source_url"]) == look["source_url"]
+    assert service.overview()["counts"]["verified"] == 2
+
+
+def test_qiniu_admin_check_recovers_missing_receipt_without_uploading_again(tmp_path):
+    service = CdnService(tmp_path)
+    qiniu_config(service, writer=True)
+    asset = record(tmp_path)
+    service.enqueue([asset], "revision")
+
+    class LostResponse(Adapter):
+        def lookup(self, row):
+            return UploadResult("semantic-name.webp", self.url)
+
+    adapter = LostResponse("timeout")
+    assert service.run_once(adapter)
+    assert service.overview()["verifiable"] == 1
+    assert not service.run_once(adapter)
+    assert service.queue_verification() == {"queued": 1}
+    adapter.behavior = "mime"
+    assert service.run_once(adapter)
+    assert service.overview()["counts"]["unknown"] == 1
+    assert not service.run_once(adapter)
+    assert service.queue_verification() == {"queued": 1}
+    adapter.behavior = "success"
+    assert service.run_once(adapter)
+    assert service.overview()["counts"]["verified"] == 1
+    assert adapter.uploads == [asset["asset_id"]]

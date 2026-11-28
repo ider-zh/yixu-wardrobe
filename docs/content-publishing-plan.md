@@ -29,7 +29,35 @@
 ## API、资源回源与交付
 
 - [backend/content.py](../backend/content.py) 暴露 `/api/content/` 下的 `catalog`、`home`、`looks`、`models`、`products`、`batches`、`assets/{asset_id}` 和独立下载入口。穿搭和模特穿搭列表支持分页，穿搭及单品也支持按 ID 查询。
-- [backend/cdn.py](../backend/cdn.py) 与 [backend/cdn_worker.py](../backend/cdn_worker.py) 持久化同步任务，验证远端资源后逐图提供 CDN 地址。`source_url` 始终指向项目资源；[app.js](../app.js) 在 CDN 加载失败时单次回源，项目图也不可用时展示缺图状态。[backend/content_admin.py](../backend/content_admin.py) 提供鉴权的内容版本、模特预览、同步查看、重试、核对和迁移操作。用户私有数据独立存放。
+- [backend/cdn.py](../backend/cdn.py) 与 [backend/cdn_worker.py](../backend/cdn_worker.py) 持久化同步任务。`source_url` 始终指向项目资源；[app.js](../app.js) 在 CDN 加载失败时单次回源，项目图也不可用时展示缺图状态。[backend/content_admin.py](../backend/content_admin.py) 提供鉴权的内容版本、模特预览、同步查看、重试、核对和迁移操作。用户私有数据独立存放。
 - 通用 CDN 接入由服务端私有配置指定 `upload_url`、`allowed_hosts`、`token` 和 `timeout_seconds`。上传以 HTTPS PUT 发送原始 WebP，带 `X-Asset-ID`、`X-Content-SHA256` 及可选 Bearer 凭据，响应含 `id` 和 `url`。核验拒绝重定向及重压缩结果。结果不明时可按已有远端标识重新核验，既有可用副本保留至迁移副本核验成功。
 - [scripts/release.mjs](../scripts/release.mjs) 支持显式交付和授权本地观察器。开发站由 [deploy/dev-release.py](../deploy/dev-release.py) 接收 CI 通过的 `dev` 提交。发布核验看静态包、API 与图片的实际结果，回执与 CDN 状态分开查看。执行命令见[部署说明](../deploy/README.md)和[开发站说明](../deploy/dev-README.md)。
 - 清单和版本回归见 [qa/regression-content.mjs](../qa/regression-content.mjs) 与 [tests/backend/test_content.py](../tests/backend/test_content.py)，资源回源见 [tests/backend/test_cdn.py](../tests/backend/test_cdn.py)。
+
+## 七牛 S3 同步与 CDN 分发
+
+开发与正式环境共用七牛华东一区的 `yixu` Bucket 和 `image/` 前缀。API 通过七牛 S3 HTTPS 服务管理图片，浏览器通过 `https://yixu-media.8882088.xyz` 访问通过校验的公共副本。自动同步处理活动清单上的公开写真、模特静态图、单品主图和附图。原生动图、用户上传、试穿结果和私有参考继续通过各自的既有路径交付。
+
+图片对象使用 `image/<类别>/<asset_id>--r<版本标识>.webp` 形式的语义化键，SHA-256 保存在 S3 对象的 `sha256` metadata 中。同一字节内容通过 `image/_index/` 的共享索引复用首次登记的图片对象，页面仍各自使用清单中的名称。图片修订上传为独立对象，保留已发布图片和链接。
+
+在 API 服务的私有状态目录放置 `YIXU_DATA_DIR/cdn-config.json`，以服务账户为所有者，权限为 0600。以下示例中的两处占位符由服务器侧私有配置替换。开发和正式环境使用各自的凭据及本地任务数据库。
+
+```json
+{
+  "adapter": "qiniu-s3",
+  "bucket": "yixu",
+  "region": "cn-east-1",
+  "endpoint_url": "https://s3.cn-east-1.qiniucs.com",
+  "cdn_base_url": "https://yixu-media.8882088.xyz",
+  "prefix": "image",
+  "access_key": "<服务器侧 Access Key>",
+  "secret_key": "<服务器侧 Secret Key>",
+  "timeout_seconds": 20,
+  "writer": false,
+  "conditional_writes": false
+}
+```
+
+1. 原子安装私有配置后重启相应 API，检查后台的 CDN 配置和任务计数。启用写入的环境会自动补齐活动清单，后续发布自动排入新增和修订。共享 Bucket 初期只在一个环境设置 `writer: true`，另一个环境等待并复用对象。凭据需能读取对象 metadata 并区分对象缺失和权限错误。写入环境还需具备对象写入权限。启用双写前，先在七牛实测同一键的并发 `If-None-Match: *` 请求只有一个成功，且内容可核验，再在两个环境启用 `conditional_writes`。
+2. 七牛加速域名的域名解析与证书就绪后，从真实访问网络验证 HTTPS 和图片。随后在后台手动发起已上传图片的校验。校验读取 CDN 实际图片，检查 WebP 格式、尺寸、字节数及 SHA-256。校验失败时保留同源交付，问题排除后可再次手动发起。
+3. 核对校验结果后，在后台启用 CDN 分发。公开 API 仅返回符合当前版本且通过校验的 CDN 地址，并保留 `source_url`。新同步图片也需要管理员发起校验后才启用。需要全站切回项目图时，在后台暂停 CDN 分发，保留上传和校验记录。分别核对后台状态、公开 API 地址和浏览器回源。

@@ -32,8 +32,12 @@ from PIL import Image
 
 from .files import atomic_write
 
-STATUSES = ("queued", "uploading", "verified", "failed", "unknown", "unconfigured")
+STATUSES = (
+    "queued", "uploading", "waiting", "uploaded", "verify_queued", "verifying",
+    "verified", "failed", "unknown", "unconfigured",
+)
 CDN_MEDIA_DIRECTORIES = ("images-v2", "assets/looks", "assets/model-bases")
+QINIU_MEDIA_DIRECTORIES = (*CDN_MEDIA_DIRECTORIES, "assets/products")
 MAX_IMAGE_BYTES = 32 * 1024 * 1024
 
 
@@ -43,6 +47,10 @@ class CdnFailure(Exception):
 
 class DeliveryUnknown(Exception):
     """The provider may have accepted the upload; automatic replay is unsafe."""
+
+
+class CdnDeferred(Exception):
+    """A reuse-only environment is waiting for a shared object."""
 
 
 @dataclass(frozen=True)
@@ -207,6 +215,52 @@ def validate_image(payload, record, mime="image/webp"):
         image.load()
 
 
+def qiniu_config(config):
+    allowed = {
+        "adapter", "bucket", "region", "endpoint_url", "cdn_base_url", "prefix",
+        "access_key", "secret_key", "timeout_seconds", "writer", "conditional_writes",
+        "provider_id", "allowed_hosts",
+    }
+    if set(config) - allowed:
+        raise ValueError("Unsupported S3 CDN configuration field")
+    bucket = str(config.get("bucket", ""))
+    region = str(config.get("region", ""))
+    prefix = str(config.get("prefix", "image"))
+    if not (
+        re.fullmatch(r"[a-z0-9][a-z0-9-]{1,61}[a-z0-9]", bucket)
+        and re.fullmatch(r"[a-z]{2}(?:-[a-z]+)+-[1-9][0-9]*", region)
+        and re.fullmatch(r"[a-zA-Z0-9_-]+(?:/[a-zA-Z0-9_-]+)*", prefix)
+    ):
+        raise ValueError("Invalid S3 bucket, region, or object prefix")
+    regional = f"s3.{region}.qiniucs.com"
+    endpoint = checked_url(str(config.get("endpoint_url", "")), [regional, f"{bucket}.{regional}"])
+    cdn_url = str(config.get("cdn_base_url", ""))
+    host = urlsplit(cdn_url).hostname or ""
+    cdn = checked_url(cdn_url, [host])
+    if endpoint.path not in ("", "/") or cdn.path not in ("", "/"):
+        raise ValueError("S3 and CDN endpoints must be HTTPS origins")
+    timeout = int(config.get("timeout_seconds", 20))
+    writer = config.get("writer", False)
+    conditional = config.get("conditional_writes", False)
+    access_key, secret_key = (config.get(field) for field in ("access_key", "secret_key"))
+    if not (
+        1 <= timeout <= 60 and type(writer) is bool and type(conditional) is bool
+        and all(isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9_+/=-]{1,256}", value)
+                for value in (access_key, secret_key))
+    ):
+        raise ValueError("Invalid S3 credentials or connection settings")
+    target = {
+        "adapter": "qiniu-s3", "bucket": bucket, "region": region, "prefix": prefix,
+        "endpoint_url": f"https://{regional}", "cdn_base_url": f"https://{host}",
+    }
+    identity = hashlib.sha256(json.dumps(target, sort_keys=True).encode()).hexdigest()[:24]
+    return {
+        **target, "provider_id": identity, "allowed_hosts": [host], "timeout_seconds": timeout,
+        "writer": writer, "conditional_writes": conditional,
+        "access_key": access_key, "secret_key": secret_key,
+    }
+
+
 class CdnService:
     def __init__(self, data_dir):
         self.root = Path(data_dir)
@@ -259,6 +313,7 @@ class CdnService:
                 "UPDATE jobs SET status='unknown',error='Previous upload did not finish locally; manual review required',updated=? WHERE status='uploading'",
                 (time.time(),),
             )
+            db.execute("UPDATE jobs SET status='verify_queued' WHERE status='verifying'")
 
     @contextmanager
     def connect(self):
@@ -272,12 +327,41 @@ class CdnService:
 
     def _config(self):
         path = self.root / "cdn-config.json"
-        return json.loads(path.read_text()) if path.exists() else None
+        try:
+            config = json.loads(path.read_text())
+        except FileNotFoundError:
+            return None
+        if config.get("adapter") == "qiniu-s3":
+            return qiniu_config(config)
+        return config
+
+    @staticmethod
+    def _adapter(config):
+        if config.get("adapter") == "qiniu-s3":
+            from .qiniu_s3 import QiniuS3Adapter
+
+            return QiniuS3Adapter(config)
+        return HttpUploadAdapter(config)
+
+    @staticmethod
+    def _manual_provider(config):
+        return config and config.get("adapter") == "qiniu-s3"
 
     def configure(self, config):
         """Write-only private configuration; no connectivity request is made here."""
         if config is None:
             (self.root / "cdn-config.json").unlink(missing_ok=True)
+            with self.connect() as db:
+                db.execute("DELETE FROM metadata WHERE key='cdn_distribution'")
+            return self.config_status()
+        if self._manual_provider(config):
+            normalized_s3 = qiniu_config(config)
+            atomic_write(self.root / "cdn-config.json", json.dumps(normalized_s3).encode())
+            with self.connect() as db:
+                db.execute(
+                    "INSERT OR REPLACE INTO metadata VALUES ('cdn_manual_provider',?)",
+                    (normalized_s3["provider_id"],),
+                )
             return self.config_status()
         allowed = {"upload_url", "allowed_hosts", "token", "timeout_seconds"}
         if set(config) - allowed:
@@ -305,6 +389,7 @@ class CdnService:
         normalized["provider_id"] = identity
         atomic_write(self.root / "cdn-config.json", json.dumps(normalized).encode())
         with self.connect() as db:
+            db.execute("DELETE FROM metadata WHERE key IN ('cdn_manual_provider','cdn_distribution')")
             db.execute(
                 "UPDATE jobs SET provider_id=?,status='queued',updated=? WHERE provider_id='unconfigured'",
                 (identity, time.time()),
@@ -313,6 +398,19 @@ class CdnService:
 
     def config_status(self):
         config = self._config()
+        if self._manual_provider(config):
+            with self.connect() as db:
+                enabled = db.execute(
+                    "SELECT 1 FROM metadata WHERE key='cdn_distribution' AND value=?",
+                    (config["provider_id"],),
+                ).fetchone()
+            return {
+                "configured": True, "provider_id": config["provider_id"],
+                "adapter": "qiniu-s3", "credential_configured": True,
+                "cdn_host": config["allowed_hosts"][0], "writer": config["writer"],
+                "distribution_enabled": bool(enabled),
+                "message": "S3 sync is automatic; CDN verification and activation are manual",
+            }
         return {
             "configured": bool(config),
             "provider_id": config["provider_id"] if config else None,
@@ -327,6 +425,8 @@ class CdnService:
     def enqueue(self, records, revision):
         config = self._config()
         provider_id = config["provider_id"] if config else "unconfigured"
+        manual = self._manual_provider(config)
+        directories = QINIU_MEDIA_DIRECTORIES if manual else CDN_MEDIA_DIRECTORIES
         now = time.time()
         # Only verified manifest records passed explicitly by the content service enter the queue.
         eligible = []
@@ -334,7 +434,7 @@ class CdnService:
             file = PurePosixPath(str(record.get("file", "")))
             if record.get("visibility") != "public":
                 continue
-            if not any(file.is_relative_to(prefix) for prefix in CDN_MEDIA_DIRECTORIES):
+            if not any(file.is_relative_to(prefix) for prefix in directories):
                 continue
             if file.suffix != ".webp" or file.is_absolute() or ".." in file.parts:
                 raise ValueError("Unsafe public asset path")
@@ -352,6 +452,14 @@ class CdnService:
             eligible.append(record)
         with self.lock, self.connect() as db:
             db.execute("BEGIN IMMEDIATE")
+            if manual:
+                db.execute(
+                    "INSERT OR REPLACE INTO metadata VALUES ('cdn_manual_provider',?)", (provider_id,)
+                )
+            elif config:
+                db.execute("DELETE FROM metadata WHERE key IN ('cdn_manual_provider','cdn_distribution')")
+            else:
+                db.execute("DELETE FROM metadata WHERE key='cdn_distribution'")
             db.execute("DELETE FROM active_assets")
             for record in eligible:
                 required = (
@@ -372,14 +480,15 @@ class CdnService:
                     "INSERT INTO active_assets VALUES (?,?)", (record["asset_id"], record["sha256"])
                 )
                 # Preserve previous provider selection on repeat content import/config changes.
-                exists = db.execute(
-                    "SELECT 1 FROM jobs WHERE asset_id=? AND sha256=?",
-                    (record["asset_id"], record["sha256"]),
-                ).fetchone()
-                if exists:
-                    continue
+                if not manual:
+                    exists = db.execute(
+                        "SELECT 1 FROM jobs WHERE asset_id=? AND sha256=?",
+                        (record["asset_id"], record["sha256"]),
+                    ).fetchone()
+                    if exists:
+                        continue
                 db.execute(
-                    "INSERT INTO jobs (provider_id,asset_id,sha256,bytes,width,height,file,archive_path,source_url,revision,status,created,updated) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    "INSERT OR IGNORE INTO jobs (provider_id,asset_id,sha256,bytes,width,height,file,archive_path,source_url,revision,status,created,updated) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
                     (
                         provider_id,
                         *(record[key] for key in required[:6]),
@@ -397,12 +506,22 @@ class CdnService:
     def resolve(self, asset_id, source_url):
         with self.connect() as db:
             row = db.execute(
-                "SELECT j.remote_url FROM jobs j JOIN active_assets a ON a.asset_id=j.asset_id AND a.sha256=j.sha256 WHERE j.asset_id=? AND j.status='verified' ORDER BY j.verified DESC,j.id DESC LIMIT 1",
+                """SELECT j.remote_url FROM jobs j
+                   JOIN active_assets a ON a.asset_id=j.asset_id AND a.sha256=j.sha256
+                   LEFT JOIN metadata m ON m.key='cdn_manual_provider'
+                   LEFT JOIN metadata d ON d.key='cdn_distribution'
+                   WHERE j.asset_id=? AND j.status='verified'
+                     AND (m.value IS NULL OR (m.value=d.value AND j.provider_id=m.value))
+                   ORDER BY j.verified DESC,j.id DESC LIMIT 1""",
                 (asset_id,),
             ).fetchone()
         return row["remote_url"] if row else source_url
 
     def asset_delivery_status(self, assets):
+        config = self._config()
+        manual = self._manual_provider(config)
+        directories = QINIU_MEDIA_DIRECTORIES if manual else CDN_MEDIA_DIRECTORIES
+        provider_id = config["provider_id"] if manual else None
         with self.connect() as db:
             for asset in assets:
                 key = (asset["asset_id"], asset["sha256"])
@@ -410,8 +529,9 @@ class CdnService:
                 using_cdn = chosen_url != asset["source_url"]
                 latest = db.execute(
                     """SELECT id,status,updated FROM jobs WHERE asset_id=? AND sha256=?
+                       AND (? IS NULL OR provider_id=?)
                        ORDER BY updated DESC,id DESC LIMIT 1""",
-                    key,
+                    (*key, provider_id, provider_id),
                 ).fetchone()
                 verified = (
                     db.execute(
@@ -425,7 +545,7 @@ class CdnService:
                 )
                 eligible = any(
                     PurePosixPath(asset["file"]).is_relative_to(path)
-                    for path in CDN_MEDIA_DIRECTORIES
+                    for path in directories
                 )
                 asset["delivery"] = "cdn" if using_cdn else "source"
                 asset["cdn"] = {
@@ -440,17 +560,23 @@ class CdnService:
                 }
 
     def overview(self):
+        config = self.config_status()
+        provider_id = config["provider_id"] if config["adapter"] == "qiniu-s3" else None
         with self.connect() as db:
             jobs = db.execute(
-                "SELECT j.* FROM jobs j JOIN active_assets a ON a.asset_id=j.asset_id AND a.sha256=j.sha256 ORDER BY j.updated DESC,j.id DESC"
+                """SELECT j.* FROM jobs j JOIN active_assets a
+                   ON a.asset_id=j.asset_id AND a.sha256=j.sha256
+                   WHERE ? IS NULL OR j.provider_id=? ORDER BY j.updated DESC,j.id DESC""",
+                (provider_id, provider_id),
             ).fetchall()
             revision = db.execute("SELECT value FROM metadata WHERE key='revision'").fetchone()
         counts = {status: sum(r["status"] == status for r in jobs) for status in STATUSES}
         return {
-            "config": self.config_status(),
+            "config": config,
             "revision": revision[0] if revision else None,
             "counts": counts,
             "total": len(jobs),
+            "verifiable": counts["uploaded"] + counts["unknown"] if provider_id else 0,
             "bytes": sum(r["bytes"] for r in jobs),
             "verified_bytes": sum(r["bytes"] for r in jobs if r["status"] == "verified"),
             "progress": counts["verified"] / len(jobs) if jobs else None,
@@ -494,6 +620,43 @@ class CdnService:
                 (time.time(), job_id),
             )
         return {"queued": True}
+
+    def queue_verification(self):
+        config = self._config()
+        if not self._manual_provider(config):
+            raise ValueError("Configure Qiniu before requesting verification")
+        with self.connect() as db:
+            queued = db.execute(
+                """UPDATE jobs SET status='verify_queued',error='',updated=?
+                   WHERE provider_id=? AND status IN ('uploaded','unknown')
+                     AND EXISTS (SELECT 1 FROM active_assets AS a
+                                 WHERE a.asset_id=jobs.asset_id AND a.sha256=jobs.sha256)""",
+                (time.time(), config["provider_id"]),
+            ).rowcount
+        return {"queued": queued}
+
+    def set_distribution(self, enabled):
+        config = self._config()
+        if not self._manual_provider(config):
+            raise ValueError("Configure Qiniu before changing CDN distribution")
+        provider_id = config["provider_id"]
+        with self.connect() as db:
+            db.execute("BEGIN IMMEDIATE")
+            if enabled:
+                ready = db.execute(
+                    """SELECT 1 FROM jobs AS j JOIN active_assets AS a
+                       ON a.asset_id=j.asset_id AND a.sha256=j.sha256
+                       WHERE j.provider_id=? AND j.status='verified' LIMIT 1""",
+                    (provider_id,),
+                ).fetchone()
+                if not ready:
+                    raise ValueError("Verify a current image before enabling CDN distribution")
+                db.execute(
+                    "INSERT OR REPLACE INTO metadata VALUES ('cdn_distribution',?)", (provider_id,)
+                )
+            else:
+                db.execute("DELETE FROM metadata WHERE key='cdn_distribution'")
+        return {"enabled": enabled}
 
     def migrate(self, asset_ids):
         """Explicitly enqueue active public assets on the current provider.
@@ -557,12 +720,13 @@ class CdnService:
             or row["status"] != "unknown"
             or not row["remote_url"]
             or not config
+            or self._manual_provider(config)
             or row["provider_id"] != config["provider_id"]
         ):
             raise ValueError(
                 "Only a recorded unknown object for the current provider can be verified"
             )
-        adapter = adapter or HttpUploadAdapter(config)
+        adapter = adapter or self._adapter(config)
         try:
             checked_url(row["remote_url"], config["allowed_hosts"])
             mime, payload = adapter.read(row["remote_url"], min(row["bytes"], MAX_IMAGE_BYTES))
@@ -592,22 +756,31 @@ class CdnService:
         config = self._config()
         if not config:
             return False
+        manual = self._manual_provider(config)
         with self.lock, self.connect() as db:
             db.execute("BEGIN IMMEDIATE")
             row = db.execute(
-                "SELECT j.* FROM jobs j JOIN active_assets a ON a.asset_id=j.asset_id AND a.sha256=j.sha256 WHERE j.status='queued' AND provider_id=? ORDER BY j.id LIMIT 1",
-                (config["provider_id"],),
+                """SELECT j.* FROM jobs j JOIN active_assets a
+                   ON a.asset_id=j.asset_id AND a.sha256=j.sha256
+                   WHERE provider_id=? AND (
+                     j.status IN ('queued','verify_queued') OR (j.status='waiting' AND j.updated<?)
+                   )
+                   ORDER BY CASE j.status WHEN 'verify_queued' THEN 0 WHEN 'queued' THEN 1
+                                          ELSE 2 END, j.id LIMIT 1""",
+                (config["provider_id"], time.time() - 300),
             ).fetchone()
             if not row:
                 return False
             record = dict(row)
+            verify = record["status"] == "verify_queued"
             db.execute(
-                "UPDATE jobs SET status='uploading',attempts=attempts+1,updated=? WHERE id=?",
-                (time.time(), record["id"]),
+                "UPDATE jobs SET status=?,attempts=attempts+?,updated=? WHERE id=?",
+                ("verifying" if verify else "uploading", int(not verify), time.time(), record["id"]),
             )
-        adapter = adapter or HttpUploadAdapter(config)
+        if verify:
+            self._verify_job(record, config, adapter)
+            return True
         uploaded = False
-        remote = None
         try:
             try:
                 path = Path(record["archive_path"])
@@ -622,17 +795,28 @@ class CdnService:
                 validate_image(payload, record)
             except (OSError, ValueError, Image.DecompressionBombError):
                 raise CdnFailure("Local public archive failed integrity validation") from None
+            adapter = adapter or self._adapter(config)
             remote = adapter.upload(record, payload)
             uploaded = True
             checked_url(remote.url, config["allowed_hosts"])
             # Persist object identity before the separate verification request.
             with self.connect() as db:
                 db.execute(
-                    "UPDATE jobs SET remote_id=?,remote_url=? WHERE id=?",
-                    (remote.remote_id, remote.url, record["id"]),
+                    "UPDATE jobs SET remote_id=?,remote_url=?,status=?,error='',updated=? WHERE id=?",
+                    (remote.remote_id, remote.url, "uploaded" if manual else "uploading",
+                     time.time(), record["id"]),
                 )
+            if manual:
+                return True
             mime, body = adapter.read(remote.url, min(record["bytes"], MAX_IMAGE_BYTES))
             validate_image(body, record, mime)
+        except CdnDeferred:
+            with self.connect() as db:
+                db.execute(
+                    "UPDATE jobs SET status='waiting',error='',updated=? WHERE id=?",
+                    (time.time(), record["id"]),
+                )
+            return True
         except Exception as error:  # noqa: BLE001 - provider boundary: redact all failures and never replay uncertain delivery
             status = "failed" if isinstance(error, CdnFailure) and not uploaded else "unknown"
             # Never persist provider exception text, payload or credential-bearing URLs.
@@ -654,3 +838,30 @@ class CdnService:
                 (now, now, record["id"]),
             )
         return True
+
+    def _verify_job(self, record, config, adapter):
+        status, error = "verified", ""
+        remote_id, remote_url = record["remote_id"], record["remote_url"]
+        try:
+            adapter = adapter or self._adapter(config)
+            if not remote_url:
+                remote = adapter.lookup(record)
+                if not remote:
+                    status, error = "failed", "Shared S3 image was not found; synchronization can be retried"
+                else:
+                    remote_id, remote_url = remote.remote_id, remote.url
+            if remote_url:
+                checked_url(remote_url, config["allowed_hosts"])
+                mime, body = adapter.read(remote_url, min(record["bytes"], MAX_IMAGE_BYTES))
+                validate_image(body, record, mime)
+        except Exception:  # noqa: BLE001 - keep provider details and credentials private
+            status = "unknown"
+            error = "CDN verification failed; request another check when it is reachable"
+        now = time.time()
+        with self.connect() as db:
+            db.execute(
+                """UPDATE jobs SET status=?,error=?,remote_id=?,remote_url=?,updated=?,verified=?
+                   WHERE id=? AND status='verifying'""",
+                (status, error, remote_id, remote_url, now,
+                 now if status == "verified" else None, record["id"]),
+            )
