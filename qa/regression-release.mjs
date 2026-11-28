@@ -174,7 +174,8 @@ test('admin separates imported content, publication proof and CDN availability',
     assert.match(document.querySelector('#content-status').textContent, /101 套穿搭/);
     assert.match(document.querySelector('#publication-status').textContent, /首页主推：101「秋日散步」/);
     assert.match(document.querySelector('#publication-status').textContent, verified ? /网站交付已验证/ : /网站交付尚未验证/);
-    assert.match(document.querySelector('#cdn-status').textContent, /CDN 未配置/);
+    assert.match(document.querySelector('#cdn-status').textContent, /尚未配置七牛 S3/);
+    assert.equal(document.querySelector('#toggle-cdn-distribution').disabled, true);
   }
 });
 
