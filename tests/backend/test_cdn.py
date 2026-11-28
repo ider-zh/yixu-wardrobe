@@ -345,16 +345,18 @@ def test_public_archive_symlink_escape_never_uploads_private_data(tmp_path):
 
 
 def qiniu_config(service, **overrides):
-    return service.configure({
-        "adapter": "qiniu-s3",
-        "bucket": "wardrobe-test",
-        "region": "cn-east-1",
-        "endpoint_url": "https://wardrobe-test.s3.cn-east-1.qiniucs.com",
-        "cdn_base_url": "https://cdn.example.com",
-        "access_key": "fixture-access",
-        "secret_key": "fixture-secret",
-        **overrides,
-    })
+    return service.configure(
+        {
+            "adapter": "qiniu-s3",
+            "bucket": "wardrobe-test",
+            "region": "cn-east-1",
+            "endpoint_url": "https://wardrobe-test.s3.cn-east-1.qiniucs.com",
+            "cdn_base_url": "https://cdn.example.com",
+            "access_key": "fixture-access",
+            "secret_key": "fixture-secret",
+            **overrides,
+        }
+    )
 
 
 def test_qiniu_backfills_products_and_only_reads_cdn_after_admin_action(tmp_path):
@@ -389,7 +391,10 @@ def test_qiniu_backfills_products_and_only_reads_cdn_after_admin_action(tmp_path
     assert service.resolve(look["asset_id"], look["source_url"]) == look["source_url"]
     assert service.set_distribution(True) == {"enabled": True}
     assert service.resolve(look["asset_id"], look["source_url"]) == adapter.url
-    assert qiniu_config(service, secret_key="fixture-rotated", timeout_seconds=3)["provider_id"] == identity
+    assert (
+        qiniu_config(service, secret_key="fixture-rotated", timeout_seconds=3)["provider_id"]
+        == identity
+    )
     assert service.overview()["config"]["distribution_enabled"]
     assert service.run_once(adapter)
     assert service.overview()["counts"]["uploaded"] == 1

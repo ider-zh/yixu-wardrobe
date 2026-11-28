@@ -33,8 +33,16 @@ from PIL import Image
 from .files import atomic_write
 
 STATUSES = (
-    "queued", "uploading", "waiting", "uploaded", "verify_queued", "verifying",
-    "verified", "failed", "unknown", "unconfigured",
+    "queued",
+    "uploading",
+    "waiting",
+    "uploaded",
+    "verify_queued",
+    "verifying",
+    "verified",
+    "failed",
+    "unknown",
+    "unconfigured",
 )
 CDN_MEDIA_DIRECTORIES = ("images-v2", "assets/looks", "assets/model-bases")
 QINIU_MEDIA_DIRECTORIES = (*CDN_MEDIA_DIRECTORIES, "assets/products")
@@ -217,9 +225,19 @@ def validate_image(payload, record, mime="image/webp"):
 
 def qiniu_config(config):
     allowed = {
-        "adapter", "bucket", "region", "endpoint_url", "cdn_base_url", "prefix",
-        "access_key", "secret_key", "timeout_seconds", "writer", "conditional_writes",
-        "provider_id", "allowed_hosts",
+        "adapter",
+        "bucket",
+        "region",
+        "endpoint_url",
+        "cdn_base_url",
+        "prefix",
+        "access_key",
+        "secret_key",
+        "timeout_seconds",
+        "writer",
+        "conditional_writes",
+        "provider_id",
+        "allowed_hosts",
     }
     if set(config) - allowed:
         raise ValueError("Unsupported S3 CDN configuration field")
@@ -244,20 +262,33 @@ def qiniu_config(config):
     conditional = config.get("conditional_writes", False)
     access_key, secret_key = (config.get(field) for field in ("access_key", "secret_key"))
     if not (
-        1 <= timeout <= 60 and type(writer) is bool and type(conditional) is bool
-        and all(isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9_+/=-]{1,256}", value)
-                for value in (access_key, secret_key))
+        1 <= timeout <= 60
+        and type(writer) is bool
+        and type(conditional) is bool
+        and all(
+            isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9_+/=-]{1,256}", value)
+            for value in (access_key, secret_key)
+        )
     ):
         raise ValueError("Invalid S3 credentials or connection settings")
     target = {
-        "adapter": "qiniu-s3", "bucket": bucket, "region": region, "prefix": prefix,
-        "endpoint_url": f"https://{regional}", "cdn_base_url": f"https://{host}",
+        "adapter": "qiniu-s3",
+        "bucket": bucket,
+        "region": region,
+        "prefix": prefix,
+        "endpoint_url": f"https://{regional}",
+        "cdn_base_url": f"https://{host}",
     }
     identity = hashlib.sha256(json.dumps(target, sort_keys=True).encode()).hexdigest()[:24]
     return {
-        **target, "provider_id": identity, "allowed_hosts": [host], "timeout_seconds": timeout,
-        "writer": writer, "conditional_writes": conditional,
-        "access_key": access_key, "secret_key": secret_key,
+        **target,
+        "provider_id": identity,
+        "allowed_hosts": [host],
+        "timeout_seconds": timeout,
+        "writer": writer,
+        "conditional_writes": conditional,
+        "access_key": access_key,
+        "secret_key": secret_key,
     }
 
 
@@ -389,7 +420,9 @@ class CdnService:
         normalized["provider_id"] = identity
         atomic_write(self.root / "cdn-config.json", json.dumps(normalized).encode())
         with self.connect() as db:
-            db.execute("DELETE FROM metadata WHERE key IN ('cdn_manual_provider','cdn_distribution')")
+            db.execute(
+                "DELETE FROM metadata WHERE key IN ('cdn_manual_provider','cdn_distribution')"
+            )
             db.execute(
                 "UPDATE jobs SET provider_id=?,status='queued',updated=? WHERE provider_id='unconfigured'",
                 (identity, time.time()),
@@ -405,9 +438,12 @@ class CdnService:
                     (config["provider_id"],),
                 ).fetchone()
             return {
-                "configured": True, "provider_id": config["provider_id"],
-                "adapter": "qiniu-s3", "credential_configured": True,
-                "cdn_host": config["allowed_hosts"][0], "writer": config["writer"],
+                "configured": True,
+                "provider_id": config["provider_id"],
+                "adapter": "qiniu-s3",
+                "credential_configured": True,
+                "cdn_host": config["allowed_hosts"][0],
+                "writer": config["writer"],
                 "distribution_enabled": bool(enabled),
                 "message": "S3 sync is automatic; CDN verification and activation are manual",
             }
@@ -454,10 +490,13 @@ class CdnService:
             db.execute("BEGIN IMMEDIATE")
             if manual:
                 db.execute(
-                    "INSERT OR REPLACE INTO metadata VALUES ('cdn_manual_provider',?)", (provider_id,)
+                    "INSERT OR REPLACE INTO metadata VALUES ('cdn_manual_provider',?)",
+                    (provider_id,),
                 )
             elif config:
-                db.execute("DELETE FROM metadata WHERE key IN ('cdn_manual_provider','cdn_distribution')")
+                db.execute(
+                    "DELETE FROM metadata WHERE key IN ('cdn_manual_provider','cdn_distribution')"
+                )
             else:
                 db.execute("DELETE FROM metadata WHERE key='cdn_distribution'")
             db.execute("DELETE FROM active_assets")
@@ -544,8 +583,7 @@ class CdnService:
                     else None
                 )
                 eligible = any(
-                    PurePosixPath(asset["file"]).is_relative_to(path)
-                    for path in directories
+                    PurePosixPath(asset["file"]).is_relative_to(path) for path in directories
                 )
                 asset["delivery"] = "cdn" if using_cdn else "source"
                 asset["cdn"] = {
@@ -775,7 +813,12 @@ class CdnService:
             verify = record["status"] == "verify_queued"
             db.execute(
                 "UPDATE jobs SET status=?,attempts=attempts+?,updated=? WHERE id=?",
-                ("verifying" if verify else "uploading", int(not verify), time.time(), record["id"]),
+                (
+                    "verifying" if verify else "uploading",
+                    int(not verify),
+                    time.time(),
+                    record["id"],
+                ),
             )
         if verify:
             self._verify_job(record, config, adapter)
@@ -803,8 +846,13 @@ class CdnService:
             with self.connect() as db:
                 db.execute(
                     "UPDATE jobs SET remote_id=?,remote_url=?,status=?,error='',updated=? WHERE id=?",
-                    (remote.remote_id, remote.url, "uploaded" if manual else "uploading",
-                     time.time(), record["id"]),
+                    (
+                        remote.remote_id,
+                        remote.url,
+                        "uploaded" if manual else "uploading",
+                        time.time(),
+                        record["id"],
+                    ),
                 )
             if manual:
                 return True
@@ -847,7 +895,10 @@ class CdnService:
             if not remote_url:
                 remote = adapter.lookup(record)
                 if not remote:
-                    status, error = "failed", "Shared S3 image was not found; synchronization can be retried"
+                    status, error = (
+                        "failed",
+                        "Shared S3 image was not found; synchronization can be retried",
+                    )
                 else:
                     remote_id, remote_url = remote.remote_id, remote.url
             if remote_url:
@@ -862,6 +913,13 @@ class CdnService:
             db.execute(
                 """UPDATE jobs SET status=?,error=?,remote_id=?,remote_url=?,updated=?,verified=?
                    WHERE id=? AND status='verifying'""",
-                (status, error, remote_id, remote_url, now,
-                 now if status == "verified" else None, record["id"]),
+                (
+                    status,
+                    error,
+                    remote_id,
+                    remote_url,
+                    now,
+                    now if status == "verified" else None,
+                    record["id"],
+                ),
             )
