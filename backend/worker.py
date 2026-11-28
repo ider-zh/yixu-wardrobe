@@ -4,7 +4,7 @@ import fcntl
 import os
 
 from .files import atomic_write, sync_dir
-from .images import labelled_webp
+from .images import face_detail_reference, labelled_webp
 from .settings import RuntimeFile
 
 PROMPT_VERSION = "yixu-tryon-v2-anatomy"
@@ -26,16 +26,21 @@ PROMPT = (
     "Produce one person in one natural portrait photograph, no collage, montage, extra "
     "people or text. This is a consented AI clothing try-on, not a real photograph."
 )
-POSE_GRID_PROMPT_VERSION = "yixu-tryon-pose-grid-v2"
+POSE_GRID_PROMPT_VERSION = "yixu-tryon-pose-grid-v3-identity"
 POSE_GRID_PROMPT = (
     "Create a clean edge-to-edge 3 by 3 contact sheet of exactly nine equal-size cells, "
     "with boundaries at one-third and two-thirds of canvas width and height. No margins, "
     "lettering, watermarks or overlapping cells. Render one new full-body fashion photograph "
     "in every cell, including the center, with the entire figure and shoes inside the frame. "
-    "Use Image 1 as the sole reference for the person's identity and build. Preserve their "
-    "facial features, skin tone, hair and visible body proportions in all nine cells. "
-    "Do not reuse the uploaded photo, its pose, cropping, lighting or background. "
-    "Use Image 2 only for the outfit: retain garment design, colors, layering and fabric. "
+    "Image 1 shows the person who must appear in all nine cells. Keep their distinctive "
+    "eye shape and spacing, eyebrows, nose, lips, jawline, skin tone and hair recognizable "
+    "from different angles. Preserve visible body proportions without borrowing another "
+    "person's build. For a close portrait, construct a natural body without enlarging the "
+    "head or changing the face. Keep the person's actual hair and disregard their original "
+    "costume, jewelry, headdress and other accessories when matching identity. "
+    "Use a fresh pose, framing, lighting and background. Use Image 2 only for the outfit: "
+    "retain garment design, colors, layering and fabric. Ignore the outfit model's "
+    "face, hair and physique. "
     "Use a shared neutral studio backdrop, soft even lighting and consistent camera distance. "
     "Keep anatomy natural and give each cell a distinct standing fashion pose by varying "
     "body angle, weight distribution, foot placement and arm position. "
@@ -46,6 +51,11 @@ POSE_GRID_PROMPT = (
     "opposite wrist; turned away with a glance over the shoulder; weight on one leg with "
     "one hand adjusting the opposite cuff; angled stance with a bent front knee and both "
     "hands lightly on the hips. All nine poses are standing, without props."
+)
+POSE_GRID_DETAIL_INSTRUCTION = (
+    " Image 3 is a detail crop of the very same person in Image 1. Use it to match their "
+    "facial features consistently. Use Image 1 for visible body proportions and Image 2 "
+    "for clothing. Render the requested full-body poses in every cell."
 )
 
 
@@ -184,12 +194,19 @@ class Worker:
             self.finish(row["id"], "needs_photo", "photo_missing", "Original input is unavailable")
             return True
         self.jobs.drop_inputs(row["id"])
+        pose_grid = row["pose_mode"] == "pose_grid"
+        detail = (
+            face_detail_reference(photo, self.settings, self.jobs.detector) if pose_grid else None
+        )
+        prompt = POSE_GRID_PROMPT if pose_grid else PROMPT
+        if detail is not None:
+            prompt += POSE_GRID_DETAIL_INSTRUCTION
         runtime = RuntimeFile(self.store.root).load()
         from .provider import InvalidOutput, ProviderRejected
 
         # Final cooperative dispatch decision, serialized with DELETE after input
-        # loading/removal and runtime loading. Commit is the linearization point:
-        # cancellation committed before it wins; after it, delivery is possible.
+        # loading/removal, optional face cropping and runtime loading. Commit is the
+        # linearization point: cancellation committed before it wins; after it, delivery is possible.
         # No DB lock spans the provider call. This cannot promise a physical
         # zero-gap between commit and Python scheduling/adapter entry.
         with self.store.connect() as db:
@@ -211,14 +228,14 @@ class Worker:
             # Keep possible-send durable even if the process dies before entry.
             db.execute("UPDATE jobs SET status='generating' WHERE id=?", (row["id"],))
 
-        pose_grid = row["pose_mode"] == "pose_grid"
         try:
             result = provider.generate(
                 photo=photo,
                 reference=reference,
-                prompt=POSE_GRID_PROMPT if pose_grid else PROMPT,
+                prompt=prompt,
                 runtime=runtime,
                 timeout=timeout,
+                **({"identity_detail": detail} if detail is not None else {}),
             )
         except ProviderRejected:
             self.finish(
@@ -240,7 +257,7 @@ class Worker:
             )
             return True
         finally:
-            del photo, reference
+            del photo, reference, detail
         with self.store.connect() as db:
             db.execute("UPDATE jobs SET status='postprocessing' WHERE id=?", (row["id"],))
         try:

@@ -28,6 +28,7 @@ let savedPhotoId = null, savedPhotos = [], photoRead = 0;
 const photoURLs = [];
 const photoTypes = {'image/jpeg':'jpg','image/png':'png','image/webp':'webp'};
 let photoRejection = '';
+let canRetryOriginal = false;
 let referenceRevision=0;
 const failedReferences=new Set();
 function syncFlow() {
@@ -43,6 +44,7 @@ function syncControls() {
   $('tryon-composer').setAttribute('aria-busy',String(busy));
   submit.disabled = busy || !session?.generation_available || !photo || Boolean(photoRejection) || !frozen?.shot_index || failedReferences.has(frozen.shot_index) || (!session.disclosure.accepted && !$('tryon-consent').checked);
   for(const id of ['tryon-camera','tryon-album','tryon-consent','tryon-remove-photo'])$(id).disabled=busy;
+  $('tryon-optimize-photo').disabled=busy;
   for(const button of $('tryon-saved-photos').querySelectorAll('button')){
     button.disabled=busy;
     if(button.dataset.photoSelect)button.setAttribute('aria-pressed',String(button.dataset.photoSelect===savedPhotoId));
@@ -57,14 +59,14 @@ function syncControls() {
   $('tryon-photo-placeholder').hidden=Boolean(photo);
   $('tryon-remove-photo').hidden=!photo;
   $('tryon-photo-stage').dataset.selected=String(Boolean(photo));
-  $('tryon-readiness').textContent=busy?'正在上传照片，请稍候。':photoRejection?'请重新选择照片。':failedReferences.has(frozen?.shot_index)?'服装参考暂不可用，请重新打开试穿。':!photo?'从照片库选一张照片，或添加新照片。':!session?.generation_available?'连接试穿服务后可提交所选照片。':(!session.disclosure.accepted&&!$('tryon-consent').checked)?'照片已就绪，请阅读并确认照片用途。':'照片已就绪，可以开始试穿。';
+  $('tryon-readiness').textContent=busy?'正在处理照片，请稍候。':photoRejection?(canRetryOriginal?'可取消优化并使用原图，或重新选照。':'请重新选择照片。'):failedReferences.has(frozen?.shot_index)?'服装参考暂不可用，请重新打开试穿。':!photo?'从照片库选一张照片，或添加新照片。':!session?.generation_available?'连接试穿服务后可提交所选照片。':(!session.disclosure.accepted&&!$('tryon-consent').checked)?'照片已就绪，请阅读并确认照片用途。':'照片已就绪，可以开始试穿。';
   syncFlow();renderRetention();
 }
 function clearPhoto() {
   previewGeneration++;photo=null;savedPhotoId=null;pendingSubmission=null;photoPermission=null;
   if(photoRejection&&$('tryon-status').textContent===photoRejection)$('tryon-status').textContent='';
   if(photoRejection&&$('tryon-library-status').textContent===photoRejection)$('tryon-library-status').textContent='';
-  photoRejection='';
+  photoRejection='';canRetryOriginal=false;
   if(previewURL)URL.revokeObjectURL(previewURL);
   previewURL=null;$('tryon-local-preview').removeAttribute('src');$('tryon-local-preview').hidden=true;
   $('tryon-camera').value='';$('tryon-album').value='';syncControls();
@@ -92,6 +94,38 @@ async function rasterSize(blob) {
     try {return {width:bitmap.width,height:bitmap.height};}
     finally {bitmap.close();}
   } catch {return null;}
+}
+async function optimizedUpload(original, image) {
+  const maxEdge=1600;
+  const longestSide=Math.max(image.naturalWidth,image.naturalHeight);
+  if(!longestSide||(longestSide<=maxEdge&&original.size<=1_500_000))return original;
+  const scale=Math.min(1,maxEdge/longestSide);
+  const width=Math.max(1,Math.round(image.naturalWidth*scale));
+  const height=Math.max(1,Math.round(image.naturalHeight*scale));
+  if(Math.min(width,height)<32)return original;
+  try {
+    if(original.type!=='image/jpeg'){
+      const bytes=new DataView(await original.arrayBuffer());
+      // Animated WebP sets the animation bit in VP8X. In APNG, acTL precedes IDAT.
+      if(original.type==='image/webp'&&bytes.byteLength>=21
+        &&bytes.getUint32(12)===0x56503858&&(bytes.getUint8(20)&2))return original;
+      if(original.type==='image/png'){
+        for(let offset=8;offset+12<=bytes.byteLength;){
+          const chunk=bytes.getUint32(offset+4);
+          if(chunk===0x6163544c)return original;
+          if(chunk===0x49444154)break;
+          offset+=bytes.getUint32(offset)+12;
+        }
+      }
+    }
+    const canvas=document.createElement('canvas');canvas.width=width;canvas.height=height;
+    const context=canvas.getContext('2d',{alpha:false});
+    if(!context)return original;
+    context.fillStyle='#fff';context.fillRect(0,0,width,height);
+    context.imageSmoothingQuality='high';context.drawImage(image,0,0,width,height);
+    const encoded=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.91));
+    return encoded?.type==='image/jpeg'&&encoded.size>0&&encoded.size<original.size?encoded:original;
+  } catch {return original;}
 }
 function rejectPhoto(message) {
   clearPhoto();
@@ -225,6 +259,13 @@ async function readPhotos() {
 for(const id of ['tryon-camera','tryon-album'])$(id).addEventListener('change',selectPhoto);
 $('tryon-remove-photo').addEventListener('click',clearPhoto);
 $('tryon-consent').addEventListener('change',syncControls);
+$('tryon-optimize-photo').addEventListener('change',()=>{
+  if(canRetryOriginal&&!$('tryon-optimize-photo').checked){
+    photoRejection='';canRetryOriginal=false;
+    $('tryon-status').textContent='已切换为原图，请再次提交。';
+  }
+  syncControls();
+});
 dialog.addEventListener('close',()=>{
   if(dialog.open)return;
   clearPhoto();
@@ -1097,17 +1138,27 @@ $('tryon-submit').addEventListener('click',async()=>{
   if($('tryon-submit').disabled||busy)return;
   busy=true;syncControls();
   const context={...frozen}, file=photo;
+  const revision=sessionRevision, generation=previewGeneration;
+  const optimize=$('tryon-optimize-photo').checked;
+  const submission=JSON.stringify([context.look_id,context.edition,context.shot_index,optimize]);
+  let upload=file;
   try {
     if(!session.disclosure.accepted){
       const consent=await api('/api/disclosure/accept',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({version:session.disclosure.version})});
+      if(revision!==sessionRevision||generation!==previewGeneration)return;
       if(!consent.accepted)throw new Error('尚未确认同意，请重新阅读后确认。');
       session.disclosure.accepted=true;$('tryon-consent-label').hidden=true;
     }
-    const form=new FormData();form.append('photo',file,'portrait.'+photoTypes[file.type]);
+    if(revision!==sessionRevision||generation!==previewGeneration)return;
+    if(pendingSubmission?.context===submission)upload=pendingSubmission.upload;
+    else {
+      if(optimize)upload=await optimizedUpload(file,$('tryon-local-preview'));
+      if(revision!==sessionRevision||generation!==previewGeneration)return;
+      pendingSubmission={context:submission,key:randomId(),upload};
+    }
+    const form=new FormData();form.append('photo',upload,'portrait.'+photoTypes[upload.type]);
     for(const [key,value] of Object.entries(context))form.append(key,String(value));
     form.append('pose_mode','pose_grid');
-    const submission=JSON.stringify([context.look_id,context.edition,context.shot_index]);
-    if(pendingSubmission?.context!==submission)pendingSubmission={context:submission,key:randomId()};
     form.append('idempotency_key',pendingSubmission.key);form.append('disclosure_version',session.disclosure.version);
     $('tryon-status').textContent='正在发送，请勿重复提交…';
     const job=await api('/api/tryons',{method:'POST',body:form});
@@ -1130,6 +1181,8 @@ $('tryon-submit').addEventListener('click',async()=>{
     const guidance=photoValidationMessage(error);
     if(guidance){
       photoRejection='未创建试穿任务。'+guidance;
+      canRetryOriginal=upload!==file&&['face_count','face_too_small','invalid_image'].includes(error.code);
+      if(canRetryOriginal)photoRejection+='也可以取消优化，使用原图再试。';
       $('tryon-status').textContent=photoRejection;
     }else{
       $('tryon-status').textContent=error.message+' 未自动重试；请先刷新进度确认是否已接收。';

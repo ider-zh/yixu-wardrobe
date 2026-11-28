@@ -178,6 +178,34 @@ def validate_photo(data, settings, detector):
     return png(image)
 
 
+def face_detail_reference(photo: bytes, settings, detector) -> bytes | None:
+    """Create a bounded, in-memory identity crop from the normalized photo."""
+    if not callable(getattr(detector, "detect", None)):
+        return None
+    try:
+        image = decode(photo, settings)
+        faces = _visible_faces(image, detector, settings.face_min_pixels)
+    except HTTPException:
+        return None
+    if len(faces) != 1:
+        return None
+    x, y, width, height = faces[0]
+    if min(width, height) < settings.face_min_pixels:
+        return None
+    bounds = (
+        max(0, math.floor(x - 0.45 * width)),
+        max(0, math.floor(y - 0.4 * height)),
+        min(image.width, math.ceil(x + 1.45 * width)),
+        min(image.height, math.ceil(y + 1.3 * height)),
+    )
+    if bounds == (0, 0, image.width, image.height):
+        return None
+    detail = image.crop(bounds)
+    detail.thumbnail((768, 768), Image.Resampling.LANCZOS)
+    detail.info.clear()
+    return png(detail)
+
+
 def labelled_webp(data, settings, provenance, *, append_label=False):
     from xml.sax.saxutils import escape
 

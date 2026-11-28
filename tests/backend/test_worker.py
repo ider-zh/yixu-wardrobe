@@ -20,6 +20,7 @@ def test_worker_publishes_private_labelled_webp_and_frozen_reference(setup):
     assert result["generated_grid"] is False
     assert result["look_id"] == 1 and result["shot_index"] == 9 and result["edition"] == "v2"
     assert len(provider.calls) == 1
+    assert provider.calls[0]["identity_detail"] is None
     with Image.open(io.BytesIO(provider.calls[0]["reference"])) as ref:
         assert ref.size == (100, 200)
     assert "Image 1" in provider.calls[0]["prompt"] and "identity" in provider.calls[0]["prompt"]
@@ -58,7 +59,18 @@ def test_default_pose_grid_shows_generated_center_to_visitor_and_admin(setup):
         assert worker.run_once()
         assert not worker.run_once()
     assert len(provider.calls) == 1
-    assert "3 by 3 contact sheet" in provider.calls[0]["prompt"]
+    call = provider.calls[0]
+    assert "3 by 3 contact sheet" in call["prompt"]
+    assert "Ignore the outfit model's face" in call["prompt"]
+    assert "Image 3 is a detail crop of the very same person in Image 1" in call["prompt"]
+    with (
+        Image.open(io.BytesIO(call["photo"])) as full,
+        Image.open(io.BytesIO(call["identity_detail"])) as detail,
+    ):
+        assert full.size == (400, 200)
+        assert detail.size == (204, 186)
+        assert detail.tobytes() == full.crop((0, 0, 204, 186)).tobytes()
+        assert not detail.info
     assert not list(app.state.jobs.inputs.iterdir())
     result = c.get("/api/tryons/" + job["id"]).json()
     assert result["status"] == "succeeded"
@@ -67,7 +79,7 @@ def test_default_pose_grid_shows_generated_center_to_visitor_and_admin(setup):
     data = c.get(result["image_url"]).content
     with Image.open(io.BytesIO(data)) as output:
         assert output.size == (256, 414)
-        assert b"yixu-tryon-pose-grid-v2" in output.info["xmp"]
+        assert b"yixu-tryon-pose-grid-v3-identity" in output.info["xmp"]
         for point in ((40, 60), (128, 192), (215, 370)):
             red, green, blue = output.getpixel(point)
             assert red > 100 and green < 30 and blue > 100
@@ -76,6 +88,21 @@ def test_default_pose_grid_shows_generated_center_to_visitor_and_admin(setup):
         response = admin.get(f"/api/admin/results/{job['id']}/image")
         assert response.status_code == 200
         assert response.content == data
+
+
+def test_grid_uses_full_photo_when_optional_detail_is_unavailable(setup):
+    from backend.worker import Worker
+
+    app, c, headers, bootstrap, provider, detector, _clock = setup
+    consent(c, headers, bootstrap)
+    job = submit(c, headers, bootstrap).json()
+    detector.detect = lambda _image: []
+    with Worker(app) as worker:
+        assert worker.run_once()
+    assert c.get(f"/api/tryons/{job['id']}").json()["status"] == "succeeded"
+    assert len(provider.calls) == 1
+    assert provider.calls[0]["identity_detail"] is None
+    assert "Image 3" not in provider.calls[0]["prompt"]
 
 
 def test_admin_still_masks_embedded_upload_in_historical_grid(setup):

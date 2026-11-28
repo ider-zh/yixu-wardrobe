@@ -196,3 +196,5 @@
 .tryon-retention-actions{display:flex;flex-wrap:wrap;gap:.5rem .75rem}
 .tryon-retention-actions button[aria-disabled=true]{opacity:.6;cursor:default}
 #tryon-retention-status:empty{display:none}
+.tryon-upload-option{display:flex;align-items:center;gap:.55rem;min-height:44px;width:fit-content;font-size:var(--small-text-size);cursor:pointer}
+.tryon-upload-option input{width:18px;height:18px;flex:none;accent-color:#4d5b43}

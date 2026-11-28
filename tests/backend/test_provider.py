@@ -14,7 +14,8 @@ from backend.settings import Runtime
     ("model", "quality"),
     [("gpt-image-1.5", "medium"), ("gpt-image-2.6-sunburst", "high")],
 )
-def test_actual_sdk_edit_wire_uses_two_images_n1_and_zero_retries(model, quality):
+@pytest.mark.parametrize("with_detail", [False, True])
+def test_actual_sdk_edit_wire_keeps_image_order_n1_and_zero_retries(model, quality, with_detail):
     from backend.provider import OpenAIProvider
 
     seen = []
@@ -39,18 +40,28 @@ def test_actual_sdk_edit_wire_uses_two_images_n1_and_zero_retries(model, quality
 
     provider = OpenAIProvider(client_factory=client_factory)
     runtime = Runtime(enabled=True, api_key="test-only-project-key", model=model, quality=quality)
+    detail = picture("green", (128, 160)) if with_detail else None
     output = provider.generate(
         photo=image,
         reference=picture("blue"),
         prompt="Image 1 identity",
         runtime=runtime,
         timeout=30,
+        identity_detail=detail,
     )
     assert output == image and len(seen) == 1
     req = seen[0]
     assert str(req.url) == "https://api.openai.com/v1/images/edits"
     body = req.content
-    assert body.count(b'name="image[]"') == 2
+    assert body.count(b'name="image[]"') == 2 + with_detail
+    assert body.index(b'filename="person.png"') < body.index(b'filename="outfit-panel.png"')
+    if detail is not None:
+        assert body.index(b'filename="outfit-panel.png"') < body.index(
+            b'filename="person-face-detail.png"'
+        )
+        assert detail in body
+    else:
+        assert b'filename="person-face-detail.png"' not in body
     for name, value in [
         ("model", model),
         ("n", "1"),

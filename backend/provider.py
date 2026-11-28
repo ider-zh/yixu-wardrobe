@@ -72,23 +72,31 @@ class OpenAIProvider:
     def configured(self, runtime):
         return bool(runtime.enabled and runtime.api_key and runtime.proxy_url and runtime.model)
 
-    def generate(self, *, photo, reference, prompt, runtime, timeout):
+    def generate(self, *, photo, reference, prompt, runtime, timeout, identity_detail=None):
         with wall_deadline(timeout):
             return self._edit(
-                photo=photo, reference=reference, prompt=prompt, runtime=runtime, timeout=timeout
+                photo=photo,
+                reference=reference,
+                prompt=prompt,
+                runtime=runtime,
+                timeout=timeout,
+                identity_detail=identity_detail,
             )
 
-    def _edit(self, *, photo, reference, prompt, runtime, timeout):
+    def _edit(self, *, photo, reference, prompt, runtime, timeout, identity_detail):
         if not self.configured(runtime):
             raise ProviderRejected("Provider unavailable")
+        images = [
+            ("person.png", photo, "image/png"),
+            ("outfit-panel.png", reference, "image/png"),
+        ]
+        if identity_detail is not None:
+            images.append(("person-face-detail.png", identity_detail, "image/png"))
         try:
             with self.client_factory(runtime, timeout) as client:
                 result = client.images.edit(
                     model=runtime.model,
-                    image=[
-                        ("person.png", photo, "image/png"),
-                        ("outfit-panel.png", reference, "image/png"),
-                    ],
+                    image=images,
                     prompt=prompt,
                     n=1,
                     size=runtime.size,

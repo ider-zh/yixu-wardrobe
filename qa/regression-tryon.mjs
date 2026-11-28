@@ -441,6 +441,38 @@ try {
     assert.deepEqual(requests.slice(requestIndex).filter(r=>r.url==='/api/tryons').map(r=>r.method),['POST'],'Known rejection triggers no automatic upload or history request');
   }
   console.log('PASS explicit photo rejections preserve the full-body preview and reference, prompt re-selection and create no job');
+  uploadErrorStatus=422;uploadError={error:{code:'face_too_small',message:'Test photo rejection'}};
+  await choosePhoto('tryon-album',1596,2000);
+  await wait('!document.getElementById("tryon-submit").disabled');
+  const largePreview=await evaluate(photoAndReference);
+  const parseUpload=request=>new Request(origin,{method:'POST',headers:{'content-type':request.headers['content-type']},body:request.body}).formData();
+  const lastLargePhotoUpload=()=>requests.findLast(request=>request.method==='POST'&&request.url==='/api/tryons');
+  await evaluate('document.getElementById("tryon-submit").click()');
+  await wait('document.getElementById("tryon-status").textContent.includes("取消优化")');
+  const optimized=await parseUpload(lastLargePhotoUpload());
+  const optimizedPhoto=optimized.get('photo');
+  assert.equal(optimizedPhoto.type,'image/jpeg');
+  const encoded=Buffer.from(await optimizedPhoto.arrayBuffer()).toString('base64');
+  assert.deepEqual(await evaluate(`(async()=>{
+    const bytes=Uint8Array.from(atob(${JSON.stringify(encoded)}),char=>char.charCodeAt(0));
+    const image=await createImageBitmap(new Blob([bytes],{type:'image/jpeg'}));
+    try { return [image.width,image.height]; } finally { image.close(); }
+  })()`),[1277,1600],'Optimization keeps the full frame and caps the long edge');
+  await evaluate('document.getElementById("tryon-optimize-photo").click()');
+  await wait('!document.getElementById("tryon-submit").disabled');
+  assert.deepEqual(await evaluate(photoAndReference),largePreview,'Original retry keeps the same photo and outfit reference');
+  await evaluate('document.getElementById("tryon-submit").click()');
+  await wait('document.getElementById("tryon-status").textContent.includes("未创建试穿任务")');
+  const original=await parseUpload(lastLargePhotoUpload());
+  const originalPhoto=original.get('photo');
+  assert.equal(originalPhoto.type,'image/png');
+  assert.ok(optimizedPhoto.size<originalPhoto.size);
+  const originalBytes=Buffer.from(await originalPhoto.arrayBuffer());
+  const selectedBytes=await evaluate(`(async()=>Array.from(new Uint8Array(await (await fetch(${JSON.stringify(largePreview.preview)})).arrayBuffer())))()`);
+  assert.deepEqual(originalBytes,Buffer.from(selectedBytes),'Original mode uploads the selected bytes');
+  assert.notEqual(original.get('idempotency_key'),optimized.get('idempotency_key'));
+  await evaluate('document.getElementById("tryon-optimize-photo").click()');
+  console.log('PASS large photos resize locally after consent; an explicit original retry preserves the original bytes and preview.');
   for(const [status,error,expected] of [[503,{error:{code:'provider_unavailable',message:'外部服务未配置'}},'provider_unavailable'],[503,{detail:'测试 detail 后备错误'},'测试 detail 后备错误'],[202,{},'暂未收到有效的试穿回执']]){
     await evaluate(`(()=>{
       const store=window.WardrobeTryOnStorage,save=store.putPhoto;

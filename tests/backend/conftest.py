@@ -28,9 +28,15 @@ class Provider:
     def __init__(self):
         self.calls = []
 
-    def generate(self, *, photo, reference, prompt, runtime, timeout):
+    def generate(self, *, photo, reference, prompt, runtime, timeout, identity_detail=None):
         self.calls.append(
-            {"photo": photo, "reference": reference, "prompt": prompt, "timeout": timeout}
+            {
+                "photo": photo,
+                "reference": reference,
+                "prompt": prompt,
+                "timeout": timeout,
+                "identity_detail": identity_detail,
+            }
         )
         return picture("purple", (256, 384))
 
