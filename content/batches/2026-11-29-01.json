@@ -140,6 +140,16 @@
           "preview_panel": 5
         }
       },
+      "editorial_asset": {
+        "asset_id": "look-116-female-01-editorial-r1",
+        "file": "assets/looks/2026-11-29/look-116-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 300492,
+        "sha256": "02800af432fbc17497c15b707323c36532ee799d28f4359c340f78a01d6d6aa6",
+        "visibility": "public"
+      },
       "pieces": [
         {
           "role": "外套",

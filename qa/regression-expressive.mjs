@@ -293,16 +293,26 @@ check('portraits and selected grid covers show their own product pins',()=>{
   pins.events.click[0]({currentTarget:pins,target:{closest:()=>({dataset:{lookbookPiece:product.product_id}})}});
   assert.equal(node('lookbook-piece-name').textContent,product.name);
   assert.equal(node('lookbook-piece-link').href,'#/product/'+product.product_id+'?look='+look.id);
+  for(const id of [114,116]){
+    a.openDetail(id);
+    assert.equal(pins.hidden,false);
+    assert.equal((pins.innerHTML.match(/data-lookbook-piece=/g)||[]).length,4);
+  }
+  const revised=a.byId.get(114),originalCover=revised.editorial_asset;
+  const gridCover=revised.versions.v2,panel=gridCover.previewPanel;
+  const gridKey=gridCover.asset.asset_id+'#'+panel;
+  const placements=context.window.WardrobeLookbookPins;
+  delete revised.editorial_asset;
+  placements[gridKey]={'1':[35,40]};
   a.openDetail(114);
-  assert.equal(pins.hidden,false);
-  assert.equal((pins.innerHTML.match(/data-lookbook-piece=/g)||[]).length,4);
-  const gridCover=a.byId.get(114).versions.v2;
-  const panel=gridCover.previewPanel;
+  assert.equal((pins.innerHTML.match(/data-lookbook-piece=/g)||[]).length,1);
   gridCover.previewPanel=panel===1?2:1;
   a.openDetail(114);
   assert.equal(pins.hidden,true);
   assert.equal(pins.innerHTML,'');
   gridCover.previewPanel=panel;
+  delete placements[gridKey];
+  revised.editorial_asset=originalCover;
 });
 check('outfit-specific layouts load and the pilot restores its original design',()=>{
   vm.runInContext(fs.readFileSync(path.join(root,'wardrobe-lookbook-designs.js'),'utf8'),context);

@@ -162,6 +162,16 @@
           "columns": 3,
           "preview_panel": 3
         }
+      },
+      "editorial_asset": {
+        "asset_id": "look-114-female-01-editorial-r1",
+        "file": "assets/looks/2026-11-28/look-114-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 156998,
+        "sha256": "95bd0d7ec17ed881de166051b4816f99321e4281e3860765394b8488427e6ed9",
+        "visibility": "public"
       }
     },
     {

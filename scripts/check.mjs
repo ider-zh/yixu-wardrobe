@@ -72,10 +72,13 @@ if (mode !== undefined) {
   assert.ok(mode === '--lookbook' && requestedLooks.length > 0,
     'Usage: node scripts/check.mjs [--lookbook LOOK_ID ...]');
   for (const id of requestedLooks) {
-    assert.ok(knownLookIds.has(id), `Unknown lookbook: ${id}`);
-    const coverId = [...covers].find(([, lookId]) => String(lookId) === id)?.[0];
-    assert.ok(coverId && Object.keys(pinsContext.window.WardrobeLookbookPins[coverId] || {}).length,
-      `Look ${id} needs product pins for its displayed cover: ${coverId}`);
+    const look = content.catalog.looks.find(item => String(item.id) === id);
+    assert.ok(look, `Unknown lookbook: ${id}`);
+    const cover = look.editorial_asset;
+    assert.ok(cover && cover.width >= 1024 && cover.height >= 1536,
+      `Look ${id} needs an independent editorial cover of at least 1024×1536`);
+    assert.ok(Object.keys(pinsContext.window.WardrobeLookbookPins[cover.asset_id] || {}).length,
+      `Look ${id} needs product pins for its editorial cover: ${cover.asset_id}`);
     assert.ok(designContext.window.WardrobeLookbookDesigns[id], `Look ${id} needs a visual design`);
   }
 }
