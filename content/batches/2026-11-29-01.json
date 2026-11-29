@@ -158,6 +158,145 @@
           "name": "深咖杏仁头低方跟中筒靴"
         }
       ]
+    },
+    {
+      "id": 117,
+      "model_id": "male-01",
+      "model_only": true,
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "title": "复星艺术中心·玻璃门外",
+      "category": "都市层次",
+      "season": "秋冬",
+      "description": "墨海军蓝中长外套敞穿，露出冰川蓝与炭灰交织的细横纹。深橄榄灰长裤落在黑色系带短靴上，周行远沿着展墙走向洒满日光的露台。",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "墨海军蓝单排扣中长外套"
+        },
+        {
+          "role": "上装",
+          "name": "冰川蓝炭灰细横纹圆领针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "深橄榄灰直筒斜纹长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "哑黑圆头系带短靴"
+        }
+      ],
+      "palette": [
+        "#242a37",
+        "#6e8195",
+        "#404139",
+        "#1c1d1e"
+      ],
+      "details": [
+        "中长外套用窄驳领和斜插袋收拢轮廓，敞穿时能看到里面的细横纹。",
+        "针织领口和下摆用实色蓝罗纹收边，落在深橄榄灰直筒裤的腰线上。",
+        "裤脚自然落到圆头系带短靴上，沿展墙走动时仍有余量。"
+      ],
+      "tags": [
+        "中长外套",
+        "横纹针织",
+        "直筒长裤",
+        "系带短靴",
+        "上海观展"
+      ],
+      "mood": "读完折页走过展墙，在玻璃门口与同伴相视一笑，再到露台上坐一会儿。",
+      "scene": "灵感来自上海复星艺术中心白水个展「数据的雨林」的首层展厅与户外平台。故事发生在虚构展厅，午后日光从玻璃门铺到浅灰石面。",
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-117-male-01-v2-r1",
+        "file": "assets/looks/2026-11-29/look-117-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 176424,
+        "sha256": "9bef7f7487f6331ef2049dba5cdd49f47f26606c1157cf86697c5fd554022b15",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-117-male-01-editorial-r1",
+        "file": "assets/looks/2026-11-29/look-117-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 180684,
+        "sha256": "16f11761dbecc9f5dfdd046ea7c55ebf5673d2483c35ac63fa716937073be7bb",
+        "visibility": "public"
+      },
+      "shots": [
+        {
+          "index": 1,
+          "title": "穿过玻璃门",
+          "emotion": "看向同伴，闭唇微笑",
+          "pose": "迎面走进来，双臂顺着步子摆动",
+          "framing": "正面全身，后脚部分遮挡"
+        },
+        {
+          "index": 2,
+          "title": "打开导览折页",
+          "emotion": "低头看向折页，神情专注",
+          "pose": "双手展开折页，稍作停留",
+          "framing": "正前方中景"
+        },
+        {
+          "index": 3,
+          "title": "沿展墙向前",
+          "emotion": "沿着行进方向平视，神情平静",
+          "pose": "跨步向前，前脚跟着地，后脚抬跟",
+          "framing": "侧面全身，双靴完整"
+        },
+        {
+          "index": 4,
+          "title": "请同伴看一眼",
+          "emotion": "睁大眼睛、嘴微张，转向同伴",
+          "pose": "伸手以掌心示意墙面浮雕",
+          "framing": "侧前方中景"
+        },
+        {
+          "index": 5,
+          "title": "在露台门口停步",
+          "emotion": "直视同伴，露齿笑",
+          "pose": "两脚站稳，一手拿折页，一手放入裤袋",
+          "framing": "正面全身，双靴完整"
+        },
+        {
+          "index": 6,
+          "title": "在门边笑出声",
+          "emotion": "直视同伴，张口大笑",
+          "pose": "在门边放松肩臂，抬脸回应同伴",
+          "framing": "胸部以上近景"
+        },
+        {
+          "index": 7,
+          "title": "坐在石凳上歇脚",
+          "emotion": "平视同伴，神情沉静",
+          "pose": "双脚落地，一手扶石凳，一手搭腿",
+          "framing": "正面全身，双靴完整"
+        },
+        {
+          "index": 8,
+          "title": "把折页递过去",
+          "emotion": "看向同伴，闭唇微笑",
+          "pose": "伸手递出折页，另一手放入裤袋",
+          "framing": "侧前方中景"
+        },
+        {
+          "index": 9,
+          "title": "向露台深处走",
+          "emotion": "回头看向同伴，嘴角轻扬",
+          "pose": "后脚抬起，侧身回头",
+          "framing": "三分之四全身"
+        }
+      ]
     }
   ],
   "cover_look_id": 116

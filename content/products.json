@@ -29056,6 +29056,211 @@
           "shot_index": 3
         }
       ]
+    },
+    {
+      "name": "墨海军蓝单排扣中长外套",
+      "category": "外套",
+      "subtitle": "窄缺口翻领和斜插袋，让刷毛布面的中长轮廓保持利落。",
+      "description": "墨海军蓝布面有轻微杂色和短绒感。窄缺口翻领沿开襟形成纵向线条，斜插袋收在两侧。第 5 格可看见外套敞穿时的肩线和衣长。主图的扣合形态、内领与写真未完整露出的门襟细节为设计推演。",
+      "color_name": "墨海军蓝",
+      "color_hex": "#272D37",
+      "design_material": "短绒刷毛布面观感",
+      "notes": [
+        "窄缺口翻领",
+        "单排暗色纽扣",
+        "斜插袋"
+      ],
+      "asset": {
+        "asset_id": "product-look-117-piece-01-r1",
+        "file": "assets/products/look-117/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 87704,
+        "sha256": "9483366a4ffb07de76c9970089445b6ce920c10adf3c7d39d971a1a2776f06d8",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "缺口翻领与短绒布面",
+          "caption": "近看窄翻领沿肩颈展开。写真未能辨认的内领、领缘缝线与绒毛细部为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-117-piece-01-detail-r1",
+            "file": "assets/products/look-117/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 167944,
+            "sha256": "a15657daa74f9b296c8bfdc8c9f266c38ea982d1cc4e39bf724711fc63571425",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-117-piece-01",
+      "appearances": [
+        {
+          "look_id": 117,
+          "piece_index": 1,
+          "reference_asset_id": "look-117-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "name": "冰川蓝炭灰细横纹圆领针织衫",
+      "category": "上装",
+      "subtitle": "低对比的细横纹配纯色罗纹圆领与收边。",
+      "description": "雾蓝灰和深炭灰排成密实细横纹，圆领、袖口及下摆以纯色罗纹收边。第 8 格可见领口、胸前横纹、袖口及伸手时的下摆。主图的袖身、领内及被外套遮挡处的条纹延续为设计推演。",
+      "color_name": "冰川蓝与炭灰",
+      "color_hex": "#546274",
+      "design_material": "细针织与罗纹收边观感",
+      "notes": [
+        "低对比细横纹",
+        "纯色罗纹圆领",
+        "罗纹袖口与下摆"
+      ],
+      "asset": {
+        "asset_id": "product-look-117-piece-02-r1",
+        "file": "assets/products/look-117/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 326218,
+        "sha256": "7e6b2696d1c4513a134af597c800c1e663f57efa521d8a9328b58db0b0232fd7",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "罗纹圆领与胸前细横纹",
+          "caption": "近看纯色罗纹领边与胸前横纹交界。放大的针目密度、领内及领口缝合细部为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-117-piece-02-detail-r1",
+            "file": "assets/products/look-117/piece-02-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 425990,
+            "sha256": "1fc6fb8c72c5893ed3261cf7e972ecd05ef82dd0ec686777d143814d9b055370",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-117-piece-02",
+      "appearances": [
+        {
+          "look_id": 117,
+          "piece_index": 2,
+          "reference_asset_id": "look-117-male-01-v2-r1",
+          "shot_index": 8
+        }
+      ]
+    },
+    {
+      "name": "深橄榄灰直筒斜纹长裤",
+      "category": "下装",
+      "subtitle": "深橄榄灰裤腿自然落在短靴靴口。",
+      "description": "站在平台门边时，直筒裤腿沿膝部自然弯折，平口裤脚落在短靴靴口。主图所示的腰头、袢带、门襟扣合与袋口位置为设计推演。",
+      "color_name": "深橄榄灰",
+      "color_hex": "#3e3e35",
+      "design_material": "哑光细斜纹布面观感",
+      "notes": [
+        "直筒全长",
+        "深橄榄灰",
+        "无翻边平口裤脚"
+      ],
+      "asset": {
+        "asset_id": "product-look-117-piece-03-r1",
+        "file": "assets/products/look-117/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 46286,
+        "sha256": "2d871c73cc0e38eebafae999be780dafef892a1f6c09881ba38fff6a8565dc8b",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "平口裤脚与细斜纹",
+          "caption": "两个裤脚保留平齐的无翻边轮廓。写真未能辨明的织纹尺度和裤脚压线为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-117-piece-03-detail-r1",
+            "file": "assets/products/look-117/piece-03-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 178894,
+            "sha256": "487f9f8c89bd52d92f6ccad5bc0104bad57326a1a1371ac630bd7c59581650e2",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-117-piece-03",
+      "appearances": [
+        {
+          "look_id": 117,
+          "piece_index": 3,
+          "reference_asset_id": "look-117-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "name": "哑黑圆头系带短靴",
+      "category": "鞋履",
+      "subtitle": "素面圆头、黑色鞋带和同色低跟。",
+      "description": "展厅跨步时可见圆润的素面鞋头、同色鞋带和低跟轮廓。主图中被裤脚遮挡的鞋口形状、鞋眼细节、靴帮接缝及底缘细纹为设计推演。",
+      "color_name": "哑黑",
+      "color_hex": "#272624",
+      "design_material": "细纹哑光皮面观感",
+      "notes": [
+        "素面圆头",
+        "同色交叉系带",
+        "及踝靴筒",
+        "低跟黑底"
+      ],
+      "asset": {
+        "asset_id": "product-look-117-piece-04-r1",
+        "file": "assets/products/look-117/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 49166,
+        "sha256": "a8b318cc0dab849a9bdb4b44693dd4bc0f5110fd46c6c12a035ea1087e947256",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "圆头鞋面与同色鞋带",
+          "caption": "俯视展示素面圆头与交叉系带。写真未能辨明的鞋眼、压线和鞋面细纹为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-117-piece-04-detail-r1",
+            "file": "assets/products/look-117/piece-04-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 64128,
+            "sha256": "34454dc19e9fcc77ca6d63c5d957640de8604ff4f0d22da923c2d5ce5c0339b4",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-117-piece-04",
+      "appearances": [
+        {
+          "look_id": 117,
+          "piece_index": 4,
+          "reference_asset_id": "look-117-male-01-v2-r1",
+          "shot_index": 3
+        }
+      ]
     }
   ]
 }
