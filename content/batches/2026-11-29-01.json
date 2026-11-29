@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-11-29-01",
+  "publish_date": "2026-11-29",
+  "published_at": "2026-11-29T08:07:06+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海杨浦 · 灰青赏菊",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-11-29T08:04:14+08:00",
+    "trend_sources": [
+      {
+        "url": "https://lhsr.sh.gov.cn/gyhd/20261026/1e0e557e-dce7-412a-acec-23037100fa1b.html",
+        "published_at": "2026-10-26",
+        "summary": "上海市绿化和市容管理局介绍 2026 上海菊花展示活动。共青森林公园是主会场，展至 11 月 29 日，园内展线串起林下花景和水岸。"
+      },
+      {
+        "url": "https://yptimes.shyp.gov.cn/resfile/2026-11-03/04/ypsb-20261103-004.pdf",
+        "published_at": "2026-11-03",
+        "summary": "《杨浦时报》现场采写报道共青森林公园菊展的展期、林间赏菊游线和天鹅池周边展区。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.nmc.cn/publish/forecast/ASH/shanghai.html",
+      "forecast_date": "2026-11-29",
+      "checked_at": "2026-11-29T08:04:14+08:00",
+      "summary": "中央气象台 11 月 29 日 08:00 发布上海市预报，当日晴，最高 17℃、最低 10℃，南风微风，未预报降水。",
+      "styling_reason": "用灰青中长外套叠穿针织，应对林荫与水岸的凉意。午后走热时可以敞穿，低方跟靴适合在干燥园路上慢走。"
+    }
+  },
+  "looks": [
+    {
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "title": "共青森林公园·灰青赏菊",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "灰青中长外套敞开，露出暖象牙白针织衫和深梅色 A 字裙。深咖中筒靴收住裙摆下的层次，沿着林下花路慢慢走到水边。",
+      "tags": [
+        "赏菊",
+        "中长外套",
+        "灰青",
+        "A 字裙",
+        "上海杨浦"
+      ],
+      "mood": "林道上招手，在花丛边放慢脚步，转身接一片落叶。",
+      "scene": "取景灵感来自 11 月 29 日上海共青森林公园菊展收官日。故事从林下花路走到石沿，最后停在水边长椅。场景为创作。",
+      "palette": [
+        "#828475",
+        "#ddd0b7",
+        "#392a38",
+        "#382b27"
+      ],
+      "details": [
+        "外套敞开后，暖白针织与深梅色裙的腰线都能看见。",
+        "低方跟中筒靴在裙摆下露出一截，迈步时可以看见鞋跟和靴筒。"
+      ],
+      "edition": "v2",
+      "shots": [
+        {
+          "index": 1,
+          "title": "林道上招手",
+          "emotion": "闭唇轻笑，直视观者",
+          "pose": "一只手抬到脸旁招呼",
+          "framing": "全身，双靴完整入镜"
+        },
+        {
+          "index": 2,
+          "title": "凑近看花",
+          "emotion": "低头专注，视线落在菊花上",
+          "pose": "向花丛俯身，指尖悬在花瓣上方",
+          "framing": "近景，可见针织领口及外套翻领"
+        },
+        {
+          "index": 3,
+          "title": "跨过石沿",
+          "emotion": "露齿笑，回头望向观者",
+          "pose": "跨一步越过石沿，裙摆随步展开",
+          "framing": "全身，双靴及低方跟完整入镜"
+        },
+        {
+          "index": 4,
+          "title": "试着接住落叶",
+          "emotion": "惊讶圆唇，视线追着落叶",
+          "pose": "手掌朝上抬到面前",
+          "framing": "半身，手、叶片和表情同框"
+        },
+        {
+          "index": 5,
+          "title": "扶襟站定",
+          "emotion": "神情从容，直视观者",
+          "pose": "一手提住外套领襟，双脚并拢",
+          "framing": "全身，外套、裙摆和双靴完整可见"
+        },
+        {
+          "index": 6,
+          "title": "笑得弯下腰",
+          "emotion": "张口大笑，看向观者",
+          "pose": "上身前倾，一手扶膝",
+          "framing": "中景，裙面和外套袖口入镜"
+        },
+        {
+          "index": 7,
+          "title": "循着风往前走",
+          "emotion": "安静凝望林边",
+          "pose": "往前迈步，发丝顺着风扬起",
+          "framing": "全身，后靴部分遮挡"
+        },
+        {
+          "index": 8,
+          "title": "把头发拢到耳后",
+          "emotion": "俏皮抿嘴，直视观者",
+          "pose": "抬手将头发别到耳后",
+          "framing": "半身，露出针织圆领和上身叠穿"
+        },
+        {
+          "index": 9,
+          "title": "指给你看水面",
+          "emotion": "张口示意，侧望同伴",
+          "pose": "坐在长椅上，一手撑坐面，一手指向水边",
+          "framing": "坐姿全身，双靴入镜"
+        }
+      ],
+      "id": 116,
+      "asset": {
+        "asset_id": "look-116-female-01-v2-r1",
+        "file": "assets/looks/2026-11-29/look-116-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 352180,
+        "sha256": "8123b684d42cc5fba7d95744749f5be6cae2aec8fbcddc933a4acf6e8b955c89",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "灰青双扣中长外套"
+        },
+        {
+          "role": "上装",
+          "name": "暖象牙白圆领针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "深梅色高腰 A 字中长裙"
+        },
+        {
+          "role": "鞋履",
+          "name": "深咖杏仁头低方跟中筒靴"
+        }
+      ]
+    }
+  ],
+  "cover_look_id": 116
+}

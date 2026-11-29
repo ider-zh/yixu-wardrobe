@@ -28932,6 +28932,130 @@
           "shot_index": 7
         }
       ]
+    },
+    {
+      "product_id": "look-116-piece-01",
+      "category": "外套",
+      "name": "灰青双扣中长外套",
+      "subtitle": "低饱和灰青与平驳领",
+      "description": "灰青色短绒观感的外套落到大腿中段，平驳领下有两颗深色扣，侧袋开口干净。写真里敞穿，暖象牙白针织从衣襟之间露出来。",
+      "color_name": "灰青",
+      "color_hex": "#828475",
+      "design_material": "哑光毡面与细短绒的视觉观感",
+      "notes": [
+        "正面长度、平驳领、两枚深色扣及袋口依据写真。主图露出的内襟、内侧接缝及袋唇细节为设计推演。"
+      ],
+      "asset": {
+        "asset_id": "product-look-116-piece-01-r1",
+        "file": "assets/products/look-116/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 101734,
+        "sha256": "cb7f9cd88ab08790974559599a2e98826b1109259106293e55250e69680ed3ff",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 116,
+          "piece_index": 1,
+          "reference_asset_id": "look-116-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-116-piece-02",
+      "category": "上装",
+      "name": "暖象牙白圆领针织衫",
+      "subtitle": "细针织纹与圆领罗纹",
+      "description": "暖象牙白细针织衫以短罗纹收住圆领，表面略有绒感。模特把下摆扎进裙腰，让针织在外套里留出明亮的一层。",
+      "color_name": "暖象牙白",
+      "color_hex": "#ddd0b7",
+      "design_material": "微绒细针织表面与罗纹收边的视觉观感",
+      "notes": [
+        "正面颜色、圆领罗纹和绒感依据写真。写真遮住的完整袖型、袖口及下摆收边为主图设计推演。"
+      ],
+      "asset": {
+        "asset_id": "product-look-116-piece-02-r1",
+        "file": "assets/products/look-116/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 76812,
+        "sha256": "96826c605c9fd2f4104a50454e1bf07fc0b3d914183ec40067d23be44c32f9c0",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 116,
+          "piece_index": 2,
+          "reference_asset_id": "look-116-female-01-v2-r1",
+          "shot_index": 8
+        }
+      ]
+    },
+    {
+      "product_id": "look-116-piece-03",
+      "category": "下装",
+      "name": "深梅色高腰 A 字中长裙",
+      "subtitle": "平整高腰与逐渐放开的裙摆",
+      "description": "深梅色从平腰头一路落到小腿中段，摆围放开。站定时裙面垂下，沿石边迈步时裙摆随动作摆开。",
+      "color_name": "深梅色",
+      "color_hex": "#392a38",
+      "design_material": "低反光、带垂感的织物视觉观感",
+      "notes": [
+        "主图依据可见的平腰头、A 字裙摆和深梅色。外套遮挡的两侧腰线、完整腰头及细粒布面为设计推演。"
+      ],
+      "asset": {
+        "asset_id": "product-look-116-piece-03-r1",
+        "file": "assets/products/look-116/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 34908,
+        "sha256": "cd6b9137ec7ed1910c73bd982a6053bae37838a683fedfa0f0cd8d945885435f",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 116,
+          "piece_index": 3,
+          "reference_asset_id": "look-116-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-116-piece-04",
+      "category": "鞋履",
+      "name": "深咖杏仁头低方跟中筒靴",
+      "subtitle": "简洁靴口与低方跟",
+      "description": "深咖靴面带柔和光泽，杏仁形鞋头略收，靴筒在裙摆下露出一段。侧身跨步时，两只靴子的低方跟和鞋头最清楚。",
+      "color_name": "深咖",
+      "color_hex": "#382b27",
+      "design_material": "平滑表面与轻微折痕的皮面视觉观感",
+      "notes": [
+        "杏仁形鞋头、简洁外侧及低方跟依据写真。完整靴口、被遮挡的靴筒与接缝是主图设计推演，省略内里及鞋底细节。"
+      ],
+      "asset": {
+        "asset_id": "product-look-116-piece-04-r1",
+        "file": "assets/products/look-116/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 67422,
+        "sha256": "a09e2050aa1c10e4741b8d463f8f2c829db510c6c35c053a013bb2feb05b64fa",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 116,
+          "piece_index": 4,
+          "reference_asset_id": "look-116-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ]
     }
   ]
 }
