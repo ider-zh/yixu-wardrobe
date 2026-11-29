@@ -67,6 +67,18 @@ for (const [lookId, design] of Object.entries(designContext.window.WardrobeLookb
 for (const file of ['wardrobe-lookbook-designs.js', 'lookbook-design.css']) {
   assert.ok(siteResources.public.includes(file), `Lookbook design requires ${file} in the offline build`);
 }
+const [mode, ...requestedLooks] = process.argv.slice(2);
+if (mode !== undefined) {
+  assert.ok(mode === '--lookbook' && requestedLooks.length > 0,
+    'Usage: node scripts/check.mjs [--lookbook LOOK_ID ...]');
+  for (const id of requestedLooks) {
+    assert.ok(knownLookIds.has(id), `Unknown lookbook: ${id}`);
+    const coverId = [...covers].find(([, lookId]) => String(lookId) === id)?.[0];
+    assert.ok(coverId && Object.keys(pinsContext.window.WardrobeLookbookPins[coverId] || {}).length,
+      `Look ${id} needs product pins for its displayed cover: ${coverId}`);
+    assert.ok(designContext.window.WardrobeLookbookDesigns[id], `Look ${id} needs a visual design`);
+  }
+}
 const sceneContext = {window: {}};
 vm.runInNewContext(read('wardrobe-scenes.js'), sceneContext, {filename: 'wardrobe-scenes.js'});
 const scenes = sceneContext.window.WARDROBE_SCENES;
