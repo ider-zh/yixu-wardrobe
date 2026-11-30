@@ -29261,6 +29261,201 @@
           "shot_index": 3
         }
       ]
+    },
+    {
+      "product_id": "look-118-piece-01",
+      "category": "外套",
+      "name": "灰紫蓝小尖领拉链短夹克",
+      "subtitle": "小尖领与低位斜插袋",
+      "description": "灰紫蓝短夹克落在胯上，尖领、深色中线拉链和斜插袋给直身轮廓留出清楚的线条。敞穿可露出暖姜黄针织。",
+      "color_name": "灰紫蓝",
+      "color_hex": "#686b88",
+      "design_material": "低光泽、带细绒感的哑光织面观感",
+      "notes": [
+        "外轮廓、尖领、拉链和插袋依据写真。主图补全了领后与前襟闭合状态，省略背面和内里工艺。"
+      ],
+      "asset": {
+        "asset_id": "product-look-118-piece-01-r1",
+        "file": "assets/products/look-118/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 116946,
+        "sha256": "41acf44060a2874759b06d62a263d141f6f9974afdc86c48c5f67ae7401627bd",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "role": "detail",
+          "title": "尖领与拉链",
+          "caption": "主图局部，展示小尖领、门襟拉链及织面观感。领后与拉链扣合形态含设计推演。",
+          "asset": {
+            "asset_id": "product-look-118-piece-01-detail-r1",
+            "file": "assets/products/look-118/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 512,
+            "height": 640,
+            "bytes": 54564,
+            "sha256": "cf874eb110f068a9b0329c2fd91036ebb6df7dc53d0b1090c2763e19e8441b6a",
+            "visibility": "public"
+          },
+          "design_study": true
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 118,
+          "piece_index": 1,
+          "reference_asset_id": "look-118-female-01-v2-r1",
+          "shot_index": 4
+        }
+      ]
+    },
+    {
+      "product_id": "look-118-piece-02",
+      "category": "上装",
+      "name": "暖姜黄圆领细罗纹针织衫",
+      "subtitle": "暖姜黄色的细密竖纹",
+      "description": "窄圆领沿着颈根，织面是密而细的竖向罗纹。照片里下摆收入高腰裤，保留一段醒目的暖姜黄色。",
+      "color_name": "暖姜黄",
+      "color_hex": "#c6a453",
+      "design_material": "细密竖罗纹与柔软针织视觉观感",
+      "notes": [
+        "圆领、色泽和胸前罗纹依据写真。写真遮挡袖身、袖口和下摆，主图对这些部位作了设计推演。"
+      ],
+      "asset": {
+        "asset_id": "product-look-118-piece-02-r1",
+        "file": "assets/products/look-118/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 111528,
+        "sha256": "391cd40454c37785336d2ea5ca6d63bb5f0abafaa307dc993b0f9b2ef1853b47",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "role": "detail",
+          "title": "圆领与细罗纹",
+          "caption": "主图局部，展示窄圆领收边和胸前的细罗纹。",
+          "asset": {
+            "asset_id": "product-look-118-piece-02-detail-r1",
+            "file": "assets/products/look-118/piece-02-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 480,
+            "height": 600,
+            "bytes": 47120,
+            "sha256": "6ce11192e3f9a366f64a270466ac5987f49150fa1b735aa05e3839ed6375212d",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 118,
+          "piece_index": 2,
+          "reference_asset_id": "look-118-female-01-v2-r1",
+          "shot_index": 8
+        }
+      ]
+    },
+    {
+      "product_id": "look-118-piece-03",
+      "category": "下装",
+      "name": "深咖高腰压线直筒长裤",
+      "subtitle": "平整高腰与垂顺裤线",
+      "description": "裤腿自大腿向下近乎笔直，深咖色在砖墙和米白鞋之间形成一段稳重的深色。站定时能看到前腰与裤线。",
+      "color_name": "深咖",
+      "color_hex": "#3b2e28",
+      "design_material": "低光泽、垂顺的平滑织面观感",
+      "notes": [
+        "高腰、裤线和完整长度依据写真。主图补全了被针织和外套部分遮挡的腰头细节，省略背面和里部结构。"
+      ],
+      "asset": {
+        "asset_id": "product-look-118-piece-03-r1",
+        "file": "assets/products/look-118/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 24042,
+        "sha256": "ef12e6ba1d891163f9a352cbdd1c6953a9d305f161943454b03c4a62e9b6dfab",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "role": "detail",
+          "title": "腰头与前裤线",
+          "caption": "主图局部，展示高腰和前裤线。腰头及口袋边缘含设计推演。",
+          "asset": {
+            "asset_id": "product-look-118-piece-03-detail-r1",
+            "file": "assets/products/look-118/piece-03-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 592,
+            "height": 740,
+            "bytes": 12346,
+            "sha256": "f4a3da06a9595f19922862228ac685870f044d4a82ba69c596575b22d1575f8d",
+            "visibility": "public"
+          },
+          "design_study": true
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 118,
+          "piece_index": 3,
+          "reference_asset_id": "look-118-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-118-piece-04",
+      "category": "鞋履",
+      "name": "米白浅沙薄底系带步行鞋",
+      "subtitle": "浅沙鞋头饰片与胶色薄底",
+      "description": "低帮鞋以暖米白为主，浅沙色前部饰片和薄胶色外底压低了轮廓。迈步时可以看到鞋头、鞋侧和鞋底边缘。",
+      "color_name": "暖米白与浅沙",
+      "color_hex": "#ded4bf",
+      "design_material": "哑光鞋面、轻微纹理的饰片和胶色鞋底观感",
+      "notes": [
+        "低帮、系带、鞋头饰片和胶色侧墙依据写真。主图补全局部拼接走线和鞋跟，省略外底纹路。"
+      ],
+      "asset": {
+        "asset_id": "product-look-118-piece-04-r1",
+        "file": "assets/products/look-118/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 47370,
+        "sha256": "e7b2beaa2d9081bf150cd4a370cf80c852793497b330e36dd949e5de3f168840",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "role": "detail",
+          "title": "浅沙饰片与胶色薄底",
+          "caption": "主图局部，展示鞋带、鞋头饰片和外底边缘。局部走线与拼接方式含设计推演。",
+          "asset": {
+            "asset_id": "product-look-118-piece-04-detail-r1",
+            "file": "assets/products/look-118/piece-04-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 480,
+            "height": 600,
+            "bytes": 26538,
+            "sha256": "6d4c8ae799b988ea2bcc517efa282254737de2dc58ea1fac2c04e811f0acb978",
+            "visibility": "public"
+          },
+          "design_study": true
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 118,
+          "piece_index": 4,
+          "reference_asset_id": "look-118-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-11-30-01",
+  "publish_date": "2026-11-30",
+  "published_at": "2026-11-30T08:06:49+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海静安 · 苏州河砖廊",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-11-30T08:01:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://paper.xinmin.cn/html/xmwb/2026-11-27/3/252944.html",
+        "published_at": "2026-11-27",
+        "summary": "《新民晚报》记者随行记录 11 月 26 日静安苏州河仓库段漫步，沿途包含四行仓库和光三仓库的影像艺术中心。"
+      },
+      {
+        "url": "https://www.shanghai.gov.cn/nw17239/20261102/75af0031b5ca4b94b6c914afa3bb9fa2.html",
+        "published_at": "2026-11-02",
+        "summary": "静安区 11 月展览指南列出黄静瑶《落差》和影像艺术中心的展览地址及开放时间。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-11-30",
+      "checked_at": "2026-11-30T08:01:00+08:00",
+      "summary": "中国天气网 11 月 29 日 11:30 发布的上海市预报显示，11 月 30 日白天和夜间晴，最高 21℃、最低 12℃，南风小于 3 级，未预报降水。",
+      "styling_reason": "早晚和砖廊阴影处用短夹克加细针织，午后升温可敞穿。搭配低帮系带步行鞋，应对河边平路和石阶。"
+    }
+  },
+  "cover_look_id": 118,
+  "looks": [
+    {
+      "title": "苏河·砖廊看摄影",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "灰紫蓝短夹克敞开，露出暖姜黄细罗纹。深咖直筒裤和米白步行鞋把这一身带到苏州河边，从石阶走进砖仓库。",
+      "tags": [
+        "苏州河",
+        "摄影展",
+        "灰紫蓝",
+        "姜黄",
+        "短夹克",
+        "上海静安"
+      ],
+      "mood": "从河边招呼，到砖窗前驻足，再笑着把同伴引向展馆入口。",
+      "scene": "取景灵感来自上海静安苏州河仓库段，以及光复路 Fotografiska 影像艺术中心展出的黄静瑶《落差》。沿河步行、看砖窗与进馆的镜头为创作场景。",
+      "palette": [
+        "#686b88",
+        "#c6a453",
+        "#3b2e28",
+        "#ded4bf"
+      ],
+      "details": [
+        "灰紫蓝夹克敞穿，露出圆领针织和直筒裤的高腰线。",
+        "米白步行鞋的浅沙饰面和胶色薄底，在迈步和坐姿镜头最容易看清。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿河招呼",
+          "emotion": "闭唇轻笑，直视观者",
+          "pose": "举起一只手打招呼",
+          "framing": "全身，双鞋完整"
+        },
+        {
+          "index": 2,
+          "title": "读砖面纹理",
+          "emotion": "蹙眉凝看砖墙",
+          "pose": "张开手指靠近砖面",
+          "framing": "近景，夹克领口和针织领边入镜"
+        },
+        {
+          "index": 3,
+          "title": "大步过砖廊",
+          "emotion": "回眸露齿笑",
+          "pose": "侧身大步踏过地面拼缝",
+          "framing": "全身，双鞋的侧面轮廓清晰"
+        },
+        {
+          "index": 4,
+          "title": "听见身后叫她",
+          "emotion": "睁眼圆唇，望向观者",
+          "pose": "抬手将头发拢到耳边",
+          "framing": "半身，敞开的外套和针织层次入镜"
+        },
+        {
+          "index": 5,
+          "title": "拱窗下站定",
+          "emotion": "神情平静，直视观者",
+          "pose": "轻扶夹克门襟，交叠双脚",
+          "framing": "全身，针织与高腰裤的衔接清楚"
+        },
+        {
+          "index": 6,
+          "title": "在河边笑弯腰",
+          "emotion": "张口大笑，面向观者",
+          "pose": "弯身，一手扶腿",
+          "framing": "大腿以上，针织和夹克均入镜"
+        },
+        {
+          "index": 7,
+          "title": "坐在石阶上看水",
+          "emotion": "若有所思，侧看河面",
+          "pose": "落座，双手撑在身侧",
+          "framing": "坐姿全身，正面双鞋清楚"
+        },
+        {
+          "index": 8,
+          "title": "迎着日光眯眼",
+          "emotion": "俏皮眯起一只眼，与观者对视",
+          "pose": "抬手遮阳",
+          "framing": "腰部以上，针织罗纹和外套口袋入镜"
+        },
+        {
+          "index": 9,
+          "title": "指给你看入口",
+          "emotion": "轻笑，望向观者",
+          "pose": "侧抬手臂，摊掌示意进门",
+          "framing": "全身，双鞋入镜"
+        }
+      ],
+      "id": 118,
+      "edition": "v2",
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "灰紫蓝小尖领拉链短夹克"
+        },
+        {
+          "role": "上装",
+          "name": "暖姜黄圆领细罗纹针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "深咖高腰压线直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "米白浅沙薄底系带步行鞋"
+        }
+      ],
+      "asset": {
+        "asset_id": "look-118-female-01-v2-r1",
+        "file": "assets/looks/2026-11-30/look-118-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 262588,
+        "sha256": "08638fcb0f35843de808f7d28219cc2b744e4dc3557ef1fbc9b102d941a7ba42",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-118-female-01-editorial-r1",
+        "file": "assets/looks/2026-11-30/look-118-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 217932,
+        "sha256": "962bc93417fe08e81091cf36adffd3e9d20d0c58ff7cbe2031d010fa865418b9",
+        "visibility": "public"
+      }
+    }
+  ]
+}
