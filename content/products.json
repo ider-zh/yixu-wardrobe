@@ -29456,6 +29456,210 @@
           "shot_index": 3
         }
       ]
+    },
+    {
+      "name": "浅石色无领菱格绗缝夹克",
+      "category": "外套",
+      "subtitle": "无领圆弧配古铜色按扣，菱格绗线延伸到袖身。",
+      "description": "浅石色外套采用无领圆弧、菱格绗线和斜插袋。写真第 5 格能看到它敞穿时在胯部收住的衣摆。单品主图的闭合门襟、按扣排布及写真未完整露出的领内为设计推演。",
+      "color_name": "浅石色",
+      "color_hex": "#B7A493",
+      "design_material": "哑光轻绗缝布面观感",
+      "notes": [
+        "菱格绗线",
+        "古铜色按扣",
+        "斜插袋"
+      ],
+      "gallery": [
+        {
+          "title": "圆领包边与古铜色按扣",
+          "caption": "近看圆弧包边、按扣和菱格绗线。领口内侧、包边针脚及扣面纹理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-119-piece-01-detail-01-r1",
+            "file": "assets/products/look-119/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 314198,
+            "sha256": "3a008e56c79a7c0f6e946d925624b471ca119956148af3c55bfff0318134c4a2",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-119-piece-01",
+      "appearances": [
+        {
+          "look_id": 119,
+          "piece_index": 1,
+          "reference_asset_id": "look-119-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-119-piece-01-r1",
+        "file": "assets/products/look-119/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 171072,
+        "sha256": "2a8bdfa03034f014f223d0d6249f5cc249496299981de4b90ab1ad2245e7909a",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "烟梅色小高领细针织衫",
+      "category": "上装",
+      "subtitle": "低矮罗纹领衔接纯色细针织，烟梅色从敞开的浅色夹克中露出。",
+      "description": "烟梅色针织以低矮罗纹领收边。写真第 6 格可见领高、纯色胸前和坐下时下摆形成的轻褶。单品主图中被夹克遮挡的袖身、袖口及肩部接合为设计推演。",
+      "color_name": "烟梅色",
+      "color_hex": "#533946",
+      "design_material": "细针织与罗纹收边观感",
+      "notes": [
+        "低矮罗纹领",
+        "纯色细针织",
+        "罗纹下摆"
+      ],
+      "gallery": [
+        {
+          "title": "小高领与胸前细织纹",
+          "caption": "低矮的罗纹领下接平整的细针织。领内纹理、接缝及放大的针目为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-119-piece-02-detail-01-r1",
+            "file": "assets/products/look-119/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 300990,
+            "sha256": "53adbab63aa0d240d4ef4be7ccebf3e7fb36d5c630e5ab98791079e0cc1e84ca",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-119-piece-02",
+      "appearances": [
+        {
+          "look_id": 119,
+          "piece_index": 2,
+          "reference_asset_id": "look-119-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-119-piece-02-r1",
+        "file": "assets/products/look-119/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 260318,
+        "sha256": "e3d2ea8179a639b93c1f22c7f3dfb7281ec3eb107f68a64c3363ac60714a096c",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "墨蓝锥形九分长裤",
+      "category": "下装",
+      "subtitle": "裤管从膝下渐收，平整的裤脚落在鞋口上方。",
+      "description": "第 5 格能看到墨蓝裤管从大腿到脚踝的轮廓，直立时裤脚收窄，刚好露出低帮鞋的鞋口。主图的腰头、袢带、斜插袋和门襟为根据可见裤形补全的设计推演。",
+      "color_name": "墨蓝",
+      "color_hex": "#252833",
+      "design_material": "哑光细织布面观感",
+      "notes": [
+        "裤管向脚踝渐收",
+        "裤脚平口",
+        "搭配低帮鞋时露出鞋口"
+      ],
+      "gallery": [
+        {
+          "title": "平口裤脚与渐收裤管",
+          "caption": "近看裤脚的平口轮廓和裤管收势。写真无法辨认的针脚与布面纹理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-119-piece-03-detail-01-r1",
+            "file": "assets/products/look-119/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 178384,
+            "sha256": "af6d8fa993471074318c13f565123d2c3523c0b92032661995a894f856d901d5",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-119-piece-03",
+      "appearances": [
+        {
+          "look_id": 119,
+          "piece_index": 3,
+          "reference_asset_id": "look-119-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-119-piece-03-r1",
+        "file": "assets/products/look-119/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 47000,
+        "sha256": "605d4dccbcc67edb46cd6765a8ce6c81a5d6f16c356c6e652c2a887ed7b0be84",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "炭褐灰低帮系带步行鞋",
+      "category": "鞋履",
+      "subtitle": "炭褐灰圆头和同色鞋带，贴着低帮轮廓收束。",
+      "description": "第 3 格抬脚踏上石阶，露出低帮鞋口、圆润的鞋头和低矮的深色底沿。主图补全了写真中难以分辨的鞋面拼缝、鞋眼与鞋口包边，这些细节为设计推演。",
+      "color_name": "炭褐灰",
+      "color_hex": "#49443E",
+      "design_material": "哑光细纹鞋面",
+      "notes": [
+        "低帮鞋口",
+        "同色交叉鞋带",
+        "圆头与深色底沿"
+      ],
+      "gallery": [
+        {
+          "title": "鞋带与圆头拼接",
+          "caption": "近看交叉鞋带、圆头和同色底沿。写真无法辨认的鞋眼、鞋舌束带、表面纹理与缝线为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-119-piece-04-detail-01-r1",
+            "file": "assets/products/look-119/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 356500,
+            "sha256": "0cf85d7125393dedbb109fa370b179ce027fb099d910e9971151be238de5954c",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-119-piece-04",
+      "appearances": [
+        {
+          "look_id": 119,
+          "piece_index": 4,
+          "reference_asset_id": "look-119-male-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-119-piece-04-r1",
+        "file": "assets/products/look-119/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 163490,
+        "sha256": "38a5928c7aece280931290f4fb432f6de4ae3019a70aed4d4deedc3406f93d35",
+        "visibility": "public"
+      }
     }
   ]
 }

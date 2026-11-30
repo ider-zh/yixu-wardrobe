@@ -170,6 +170,144 @@
         "sha256": "962bc93417fe08e81091cf36adffd3e9d20d0c58ff7cbe2031d010fa865418b9",
         "visibility": "public"
       }
+    },
+    {
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "title": "安亭·杏林拾叶",
+      "category": "冬日叠穿",
+      "season": "秋冬",
+      "description": "浅石色菱格夹克敞穿，托出烟梅色小高领。墨蓝长裤收至脚踝，炭褐灰步行鞋踏过园中的石桥和低阶。",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "浅石色无领菱格绗缝夹克"
+        },
+        {
+          "role": "上装",
+          "name": "烟梅色小高领细针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "墨蓝锥形九分长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "炭褐灰低帮系带步行鞋"
+        }
+      ],
+      "tags": [
+        "安亭",
+        "银杏",
+        "绗缝夹克",
+        "小高领",
+        "园林步行"
+      ],
+      "mood": "沿桥走到池边，拾起一片银杏叶，坐在亭下和同行的人说几句话。",
+      "scene": "取景灵感来自上海嘉定安亭千年古银杏园的观云台、秋水榭和杏林。青金相间的叶色、石阶和木亭为当季场景创作。",
+      "palette": [
+        "#b2a38f",
+        "#4c3544",
+        "#222633",
+        "#4b4944"
+      ],
+      "details": [
+        "无领菱格夹克在前襟敞开，露出烟梅色的罗纹小高领。",
+        "墨蓝裤脚收至脚踝，低帮鞋能在跨阶时露出完整鞋口。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿石桥走来",
+          "emotion": "闭唇浅笑，平视观者",
+          "pose": "向前迈步，手臂随步幅自然摆动",
+          "framing": "全身，双鞋完整"
+        },
+        {
+          "index": 2,
+          "title": "举起银杏叶",
+          "emotion": "神情专注，视线落在叶面",
+          "pose": "在视线前举起一片扇形叶",
+          "framing": "胸部以上，针织领口与夹克按扣清楚"
+        },
+        {
+          "index": 3,
+          "title": "跨上亭前石阶",
+          "emotion": "侧脸平静，朝向落脚处",
+          "pose": "侧身跨上低石阶，一脚落在踏面",
+          "framing": "侧面全身，两只鞋及支撑位置清楚"
+        },
+        {
+          "index": 4,
+          "title": "指给同伴看水面",
+          "emotion": "眉眼扬起，微张嘴望向观者",
+          "pose": "转身向池边摊开手掌",
+          "framing": "半身，外套侧袋和绗缝清楚"
+        },
+        {
+          "index": 5,
+          "title": "在檐下站定",
+          "emotion": "露齿笑，直视观者",
+          "pose": "在亭外站稳，双臂自然垂下",
+          "framing": "全身，敞襟层次与双鞋完整"
+        },
+        {
+          "index": 6,
+          "title": "坐在木椅上大笑",
+          "emotion": "张口大笑，面向观者",
+          "pose": "坐着略向后靠，一臂搭住椅背",
+          "framing": "坐姿中景，针织的领口和前身可见"
+        },
+        {
+          "index": 7,
+          "title": "从木椅起身",
+          "emotion": "闭唇浅笑，望向观者",
+          "pose": "屈膝离开椅面，重心移到双脚",
+          "framing": "中全身，双鞋入镜"
+        },
+        {
+          "index": 8,
+          "title": "递出一片金叶",
+          "emotion": "放松浅笑，与观者对视",
+          "pose": "抬起手将银杏叶递到同伴面前",
+          "framing": "胸部以上，针织领和外套门襟清楚"
+        },
+        {
+          "index": 9,
+          "title": "沿水边继续走",
+          "emotion": "神情放松，顺着步道望去",
+          "pose": "沿池边迈步，手臂交替摆动",
+          "framing": "全身，双鞋入镜"
+        }
+      ],
+      "id": 119,
+      "model_id": "male-01",
+      "model_only": true,
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-119-male-01-v2-r1",
+        "file": "assets/looks/2026-11-30/look-119-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 372718,
+        "sha256": "595eb2b450403baf725b3627526309ba2a710ef6224a86d8bf00914c4f5e359e",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-119-male-01-editorial-r1",
+        "file": "assets/looks/2026-11-30/look-119-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 257088,
+        "sha256": "563471f4f65c145a8f544d441ac619a895fd1f0eb9e9fa6a25160e8a219d5582",
+        "visibility": "public"
+      }
     }
   ]
 }
