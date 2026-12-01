@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-01-01",
+  "publish_date": "2026-12-01",
+  "published_at": "2026-12-01T08:09:11+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海黄浦 · 复兴中路看插画",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-01T08:01:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.pokemon.cn/tcg/campaign/24810.html",
+        "published_at": "2026-11-23",
+        "summary": "宝可梦中国公布卡牌艺术插画展在黄浦拉法耶文化艺术中心举办，展期为 11 月 28 日至 12 月 27 日。"
+      },
+      {
+        "url": "https://www.shobserver.com/sgh/detail?id=4102513",
+        "published_at": "2026-11-28",
+        "summary": "黄浦区的周末活动指南记录复兴中路插画展的预约方式、配套工作坊和从地铁到展馆的步行动线。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-01",
+      "checked_at": "2026-12-01T08:01:00+08:00",
+      "summary": "中国天气网 12 月 1 日 05:30 的上海黄浦预报为白天多云、夜间阴，最高 23℃、最低 15℃，东南风转南风、小于 3 级，未预报降水。",
+      "styling_reason": "15–23℃ 的温差适合以可敞开的短夹克叠细针织；近踝长裙、薄短袜和低跟乐福鞋适合短程石板路与室内看展。"
+    }
+  },
+  "looks": [
+    {
+      "title": "复兴中路·梅褐看插画",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "梅褐短夹克敞开，露出象牙白细罗纹和石灰色长裙的腰线。走过展厅门口，裙前的箱褶随步伐打开，酒红乐福鞋从裙摆下露出来。",
+      "tags": [
+        "梅褐",
+        "长裙",
+        "乐福鞋",
+        "插画展",
+        "上海黄浦"
+      ],
+      "mood": "从石墙边的招呼，到长凳上的笑声，再在展厅门口挥手。",
+      "scene": "取景灵感来自上海黄浦复兴中路拉法耶文化艺术中心的宝可梦卡牌艺术插画展。写真以虚构的石墙、庭院和抽象展画演绎看展动线。",
+      "palette": [
+        "#553940",
+        "#ECE1CC",
+        "#ACA19A",
+        "#4B3033"
+      ],
+      "details": [
+        "短夹克敞开时，象牙白罗纹领与高腰裙形成浅色纵线。",
+        "裙前箱褶在静立时收拢，转身时展开。象牙白短袜在裙摆与酒红鞋之间露出细窄一截。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "走过石板缝",
+          "emotion": "闭唇轻笑，直视观者",
+          "pose": "沿石板路向镜头迈步",
+          "framing": "全身，后脚部分被前腿遮挡"
+        },
+        {
+          "index": 2,
+          "title": "摸到墙缝",
+          "emotion": "侧眸专注",
+          "pose": "指尖轻触浅色石墙的横缝",
+          "framing": "腰部以上，夹克和针织领口清晰"
+        },
+        {
+          "index": 3,
+          "title": "把入口让给你",
+          "emotion": "露齿笑，望向观者",
+          "pose": "向门边侧步并摊掌邀请",
+          "framing": "全身，双鞋和前裙褶入镜"
+        },
+        {
+          "index": 4,
+          "title": "忽然想起一件事",
+          "emotion": "睁大双眼，圆唇看向观者",
+          "pose": "在肩旁竖起食指",
+          "framing": "近景，拉链和细罗纹入镜"
+        },
+        {
+          "index": 5,
+          "title": "长凳上的笑声",
+          "emotion": "望向观者张口大笑",
+          "pose": "坐在石凳上，一手撑住凳面",
+          "framing": "坐姿全身，双鞋正面和短袜清晰"
+        },
+        {
+          "index": 6,
+          "title": "端详画框",
+          "emotion": "平静凝望侧上方",
+          "pose": "双手交叠，轻搭手腕",
+          "framing": "腰部以上，敞开的上衣层次入镜"
+        },
+        {
+          "index": 7,
+          "title": "裙摆转过门边",
+          "emotion": "回眸俏皮眨眼",
+          "pose": "转身迈步，长裙随步伐摆开",
+          "framing": "全身，双鞋的侧面轮廓清楚"
+        },
+        {
+          "index": 8,
+          "title": "把发丝拢好",
+          "emotion": "低眼浅笑",
+          "pose": "将发丝拢到耳侧",
+          "framing": "腰部以上，内搭罗纹可见"
+        },
+        {
+          "index": 9,
+          "title": "门口挥手",
+          "emotion": "明亮露齿笑，直视观者",
+          "pose": "抬掌挥手，带一步走出门槛",
+          "framing": "全身，后脚部分被前腿遮挡"
+        }
+      ],
+      "id": 120,
+      "edition": "v2",
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "梅褐尖领拉链短夹克"
+        },
+        {
+          "role": "上装",
+          "name": "象牙白圆领细罗纹针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "暖石灰箱褶长裙"
+        },
+        {
+          "role": "鞋履",
+          "name": "酒红圆头便士乐福鞋"
+        },
+        {
+          "role": "配饰",
+          "name": "象牙白细罗纹短袜"
+        }
+      ],
+      "asset": {
+        "asset_id": "look-120-female-01-v2-r1",
+        "file": "assets/looks/2026-12-01/look-120-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 186282,
+        "sha256": "1db8b19cb0fcfb1420c45a6ec132afde857a9c19202896992fbdcee25e67af3a",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-120-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-01/look-120-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 210718,
+        "sha256": "1e4d10b9c6fd1308a2c4db42fcec17004584de1b3fcc84968b3a93f1ad48b518",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 120
+}
