@@ -21,6 +21,16 @@
         "url": "https://www.shobserver.com/sgh/detail?id=4102513",
         "published_at": "2026-11-28",
         "summary": "黄浦区的周末活动指南记录复兴中路插画展的预约方式、配套工作坊和从地铁到展馆的步行动线。"
+      },
+      {
+        "url": "https://www1.meet-in-shanghai.net/cn/news/accept-this-art-travel-guide-and-explore-three-artwalk-routes-to-explore-the-art-season-861443/",
+        "published_at": "2026-11-28",
+        "summary": "上海市文旅推广网的艺术漫游路线记录上海当代艺术博物馆的发电厂前身、周二开放时段和「刘家琨：明月构想」展期。"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34460754",
+        "published_at": "2026-11-13",
+        "summary": "澎湃新闻记者在展览现场拍摄建筑模型和展陈，并记录分区与观展体验。"
       }
     ],
     "weather": {
@@ -170,6 +180,144 @@
         "height": 1536,
         "bytes": 210718,
         "sha256": "1e4d10b9c6fd1308a2c4db42fcec17004584de1b3fcc84968b3a93f1ad48b518",
+        "visibility": "public"
+      }
+    },
+    {
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "title": "南市·砖红看模型",
+      "category": "都市层次",
+      "season": "秋冬",
+      "description": "砖红工装夹克敞开，露出燕麦色罗纹小高领。炭灰褶裥长裤自然垂到深胡桃色德比鞋上，沿坡道行走时仍能看清鞋面。",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "砖红翻领贴袋工装夹克"
+        },
+        {
+          "role": "上装",
+          "name": "燕麦色罗纹小高领针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "暖炭灰褶裥直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "深胡桃色素面德比鞋"
+        }
+      ],
+      "tags": [
+        "上海黄浦",
+        "当代艺术博物馆",
+        "工装夹克",
+        "小高领",
+        "建筑模型"
+      ],
+      "mood": "进门看一眼导览，在模型前和同行的人聊几句，坐下时被一句话逗笑。",
+      "scene": "取景灵感来自上海当代艺术博物馆的「刘家琨：明月构想」。大窗、混凝土坡道和浅色模型组合成这组写真里的虚构展厅动线。",
+      "palette": [
+        "#713B33",
+        "#C5B8A8",
+        "#3E3935",
+        "#45332B"
+      ],
+      "details": [
+        "翻领夹克在走动时敞开，露出短小领和细竖罗纹。",
+        "长裤裤脚轻搭低帮德比鞋，侧面迈步时能看到鞋头和低跟轮廓。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "穿过玻璃门厅",
+          "emotion": "闭唇浅笑，平视观者",
+          "pose": "朝镜头稳步走来，双臂随步幅摆动",
+          "framing": "正面全身，双鞋完整"
+        },
+        {
+          "index": 2,
+          "title": "低头读折页",
+          "emotion": "神情专注，视线落在导览纸上",
+          "pose": "双手在胸前展开纸页",
+          "framing": "上半身，针织小高领和细罗纹可见"
+        },
+        {
+          "index": 3,
+          "title": "沿混凝土坡道走",
+          "emotion": "侧脸平静，目光顺着行进方向",
+          "pose": "交替摆臂，前脚刚落在坡道上",
+          "framing": "侧面全身，双鞋鞋面与鞋跟可见"
+        },
+        {
+          "index": 4,
+          "title": "在模型旁回头",
+          "emotion": "轻扬眉、微张嘴，惊喜地看向同行者",
+          "pose": "站在模型边转头回应同伴",
+          "framing": "半身，翻领与门襟可见"
+        },
+        {
+          "index": 5,
+          "title": "灰柱旁站定",
+          "emotion": "露齿笑，直视观者",
+          "pose": "一手插袋停在柱旁，重心落在一条腿上",
+          "framing": "正面全身，裤线、敞襟层次和双鞋完整"
+        },
+        {
+          "index": 6,
+          "title": "把折页递过去",
+          "emotion": "神情平和，望向接纸的人",
+          "pose": "向前伸手递出折页",
+          "framing": "上半身，衣领和门襟可见"
+        },
+        {
+          "index": 7,
+          "title": "在长凳上笑开",
+          "emotion": "张口大笑，面向观者",
+          "pose": "坐稳后双脚分开放在地上，双手放松",
+          "framing": "坐姿全身，双鞋完整"
+        },
+        {
+          "index": 8,
+          "title": "把折页搁在身侧",
+          "emotion": "放松微笑，视线与同行者相接",
+          "pose": "侧坐将折页放在凳面，一手搭膝",
+          "framing": "坐姿中景，夹克贴袋和裤腰可见"
+        },
+        {
+          "index": 9,
+          "title": "离开展厅时回望",
+          "emotion": "回头露齿笑，看向身后的同伴",
+          "pose": "沿窗迈步回望，后脚抬跟",
+          "framing": "侧后全身，鞋履贴近格底"
+        }
+      ],
+      "id": 121,
+      "model_id": "male-01",
+      "model_only": true,
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-121-male-01-v2-r1",
+        "file": "assets/looks/2026-12-01/look-121-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 179006,
+        "sha256": "3cf3e6c1af55dea8ff96535d610a419ddc451fc09d88d4eccff218330fc7a89b",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-121-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-01/look-121-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 130902,
+        "sha256": "4c679a9de2d239a0271cf4b12e509812fa8e2a1e196634e6664e4883c34325e8",
         "visibility": "public"
       }
     }

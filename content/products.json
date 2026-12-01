@@ -29879,6 +29879,192 @@
         "sha256": "bad3c76095f2535ee186c809f2d0cf9a43bd73c27014db3da39ff90bca73a6b1",
         "visibility": "public"
       }
+    },
+    {
+      "category": "外套",
+      "name": "砖红翻领贴袋工装夹克",
+      "description": "第 8 格可见下摆及胯、翻领、深色扣与方形贴袋。主图的扣合状态、领内和未露出的缝线为设计推演。",
+      "gallery": [
+        {
+          "title": "方形贴袋与门襟",
+          "caption": "贴袋轮廓取自第 8 格。近景的织纹与针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-121-piece-01-detail-01-r1",
+            "file": "assets/products/look-121/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 287782,
+            "sha256": "cab95edcd5dbeb18f535a9060d005f4ff1843fe785932c125cdacda71abab45c",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-121-piece-01",
+      "appearances": [
+        {
+          "look_id": 121,
+          "piece_index": 1,
+          "reference_asset_id": "look-121-male-01-v2-r1",
+          "shot_index": 8
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-121-piece-01-r1",
+        "file": "assets/products/look-121/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 137758,
+        "sha256": "1fe01680ad355dc1d5b3fe7387707e4ee475f5ea798c068d662db9a52293d91a",
+        "visibility": "public"
+      },
+      "subtitle": "尖翻领和方贴袋落在短身轮廓上。",
+      "color_name": "砖红",
+      "color_hex": "#713B33",
+      "design_material": "哑光细斜纹布面观感",
+      "notes": [
+        "尖翻领",
+        "深色单排扣",
+        "下方方形贴袋"
+      ]
+    },
+    {
+      "category": "上装",
+      "name": "燕麦色罗纹小高领针织衫",
+      "description": "第 2 格能看到短领和细竖罗纹从敞开的夹克领内露出。主图中的袖口、肩部接合及完整衣身轮廓为设计推演。",
+      "product_id": "look-121-piece-02",
+      "appearances": [
+        {
+          "look_id": 121,
+          "piece_index": 2,
+          "reference_asset_id": "look-121-male-01-v2-r1",
+          "shot_index": 2
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-121-piece-02-r1",
+        "file": "assets/products/look-121/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 130426,
+        "sha256": "5fe909c37ea9d526e6449fc99d36798af7c42302e04ea93c59b54657814f2668",
+        "visibility": "public"
+      },
+      "subtitle": "低矮的罗纹领从敞开的领口露出。",
+      "color_name": "浅燕麦",
+      "color_hex": "#C5B8A8",
+      "design_material": "细竖罗纹针织观感",
+      "notes": [
+        "短立领",
+        "细竖罗纹",
+        "平直下摆"
+      ]
+    },
+    {
+      "category": "下装",
+      "name": "暖炭灰褶裥直筒长裤",
+      "description": "第 5 格可见裤管直落，两处前褶沿裤线下行，裤脚在鞋面自然折起。主图的腰头扣、袢带与门襟为设计推演。",
+      "gallery": [
+        {
+          "title": "腰头与前褶",
+          "caption": "前褶向下连成裤线。写真中腰头被遮挡，扣合、裤袢、门襟与口袋开口为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-121-piece-03-detail-01-r1",
+            "file": "assets/products/look-121/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 226016,
+            "sha256": "facc7198b1ec041b6a9895ed281e6cafa3c2567f01ebfb88fd894cef1011f794",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-121-piece-03",
+      "appearances": [
+        {
+          "look_id": 121,
+          "piece_index": 3,
+          "reference_asset_id": "look-121-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-121-piece-03-r1",
+        "file": "assets/products/look-121/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 54294,
+        "sha256": "a2d1507404230baaf362df5ec4fca8ea54fb9d6749f95781fca74413a0564c0d",
+        "visibility": "public"
+      },
+      "subtitle": "前褶沿裤线延伸，直筒裤脚垂到鞋面。",
+      "color_name": "暖炭灰",
+      "color_hex": "#3E3935",
+      "design_material": "低光细纹布面观感",
+      "notes": [
+        "前褶",
+        "直筒裤管",
+        "平口裤脚"
+      ]
+    },
+    {
+      "category": "鞋履",
+      "name": "深胡桃色素面德比鞋",
+      "description": "第 3 格能看到深胡桃色圆鞋头和近黑的低底，侧面迈步时露出低帮鞋口。主图的鞋眼数量与沿边缝线为设计推演。",
+      "gallery": [
+        {
+          "title": "圆头与系带",
+          "caption": "近看圆鞋头、系带和深色底边。写真未辨清鞋孔数和沿边缝线，图中相关结构为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-121-piece-04-detail-01-r1",
+            "file": "assets/products/look-121/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 131308,
+            "sha256": "c8c63e7b1408b7975f6e1916967dc97b455856165700c739964419ef061088b0",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-121-piece-04",
+      "appearances": [
+        {
+          "look_id": 121,
+          "piece_index": 4,
+          "reference_asset_id": "look-121-male-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-121-piece-04-r1",
+        "file": "assets/products/look-121/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 56630,
+        "sha256": "4aca6a87399c446b9fa4aa65d249293c83db33589c99aa048fa248349d76acca",
+        "visibility": "public"
+      },
+      "subtitle": "圆头、深色系带和低底保持简洁。",
+      "color_name": "深胡桃",
+      "color_hex": "#45332B",
+      "design_material": "低光细纹皮面观感",
+      "notes": [
+        "圆润素面鞋头",
+        "深色交叉系带",
+        "近黑低底"
+      ]
     }
   ]
 }
