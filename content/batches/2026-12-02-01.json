@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-02-01",
+  "publish_date": "2026-12-02",
+  "published_at": "2026-12-02T08:07:08+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海青浦 · 虹桥雨廊逛展",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-02T08:02:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.shanghai.gov.cn/nw17239/20261201/28e35681c9974c5482ace1b65b9a902a.html",
+        "published_at": "2026-11-30",
+        "summary": "上海市商务委预告上海国际汽车零配件、维修检测诊断设备及服务用品展览会于 12 月 2–5 日在国家会展中心举办。"
+      },
+      {
+        "url": "https://automechanika-shanghai.hk.messefrankfurt.com/shanghai/zh-cn/press/press-releases/2026/AMS26_OR.html",
+        "published_at": "2026-12-01",
+        "summary": "展会主办方法兰克福展览的开幕预告列出多个展区及 12 月 2 日的同期活动，作为多段室内步行动线的参考。"
+      },
+      {
+        "url": "https://www.jingan.gov.cn/rmtzx/003001/20261126/ed2e6149-e957-49f5-b948-09cf64f49e43.html",
+        "published_at": "2026-11-26",
+        "summary": "静安区融媒体记录永源路限时慢闪的色彩、织物触感与通勤叠穿，作为使用细针织和可独立穿着外层的灵感。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-02",
+      "checked_at": "2026-12-02T08:02:00+08:00",
+      "summary": "中国天气网 12 月 1 日 18:00 的上海青浦预报为白天小雨、最高 21℃、南风小于 3 级，夜间阴、最低 15℃、西北风小于 3 级。",
+      "styling_reason": "15–21℃ 下，用可敞开的薄风衣叠细针织，略卷裤脚配系带低鞋，适合经有顶步道前往室内展厅。"
+    }
+  },
+  "looks": [
+    {
+      "title": "虹桥·雨廊见姜黄",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "哑光墨青风衣敞开，露出姜黄细罗纹和洗水炭灰牛仔。玻璃廊里的湿地泛着冷光，卷裤脚下是圆头系带鞋。",
+      "tags": [
+        "墨青",
+        "姜黄",
+        "风衣",
+        "卷脚牛仔",
+        "上海青浦"
+      ],
+      "mood": "走进有顶连廊时笑着打招呼，听见雨敲玻璃便仰头停了一下。",
+      "scene": "取景灵感来自上海虹桥国家会展中心的汽车零配件展。写真以虚构的玻璃步道、雨痕和远处设备轮廓演绎进馆前的片段。",
+      "palette": [
+        "#253C42",
+        "#B78020",
+        "#403F40",
+        "#252526"
+      ],
+      "details": [
+        "近膝衣摆在步行时打开，尖领和姜黄圆领形成内外两层。",
+        "炭灰牛仔的浅色单卷裤口与黑色系带鞋之间留出一截脚踝。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "迎面赶上来",
+          "emotion": "张口大笑，直视观者",
+          "pose": "迎面迈步，衣摆向外摆",
+          "framing": "全身，后脚部分被前腿遮挡"
+        },
+        {
+          "index": 2,
+          "title": "拢开碎发",
+          "emotion": "闭唇轻笑，直视观者",
+          "pose": "抬手把碎发拢到鬓边",
+          "framing": "近景，尖领和细罗纹清晰"
+        },
+        {
+          "index": 3,
+          "title": "雨点落在玻璃上",
+          "emotion": "仰视雨棚，惊讶微张唇",
+          "pose": "站定并低位摊掌",
+          "framing": "全身，双鞋正面完整入镜"
+        },
+        {
+          "index": 4,
+          "title": "这边是入口吗",
+          "emotion": "微蹙眉、带笑看向观者",
+          "pose": "一手捏住翻领，头向肩侧偏",
+          "framing": "近景，尖领和内搭入镜"
+        },
+        {
+          "index": 5,
+          "title": "沿窗并肩走",
+          "emotion": "露齿笑，转头看向观者",
+          "pose": "从玻璃前侧身跨步",
+          "framing": "全身，双鞋侧面完整入镜"
+        },
+        {
+          "index": 6,
+          "title": "看那边",
+          "emotion": "专注看向侧方，双唇微启",
+          "pose": "抬食指指向远处设备",
+          "framing": "近景，手势和视线完整"
+        },
+        {
+          "index": 7,
+          "title": "石台歇脚",
+          "emotion": "安静垂眸",
+          "pose": "坐下微向前倾，双手撑在身侧",
+          "framing": "坐姿全身，牛仔卷边和双鞋正面清晰"
+        },
+        {
+          "index": 8,
+          "title": "隔着玻璃打招呼",
+          "emotion": "闭唇微笑，直视观者",
+          "pose": "在肩旁抬掌轻挥",
+          "framing": "腰部以上，姜黄针织及圆领清晰"
+        },
+        {
+          "index": 9,
+          "title": "回头挥别",
+          "emotion": "俏皮眯眼露齿笑，回看观者",
+          "pose": "转身迈步，抬手和观者挥别",
+          "framing": "全身，双鞋与外套背面入镜"
+        }
+      ],
+      "edition": "v2",
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "墨青尖领中长风衣"
+        },
+        {
+          "role": "上装",
+          "name": "姜黄圆领细罗纹针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "水洗炭灰高腰直筒牛仔裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "哑黑圆头低帮系带鞋"
+        }
+      ],
+      "id": 122,
+      "asset": {
+        "asset_id": "look-122-female-01-v2-r1",
+        "file": "assets/looks/2026-12-02/look-122-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 220714,
+        "sha256": "4a7d7edec0e7d9d8574ad98f97f1bcbb264fe83a768e48d68d92d26d791b1687",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-122-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-02/look-122-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 238466,
+        "sha256": "2b695cbadc39e5412bb3235e36e79f5c22b83da079ce64cdc40159fe312192ca",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 122
+}

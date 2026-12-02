@@ -30065,6 +30065,210 @@
         "深色交叉系带",
         "近黑低底"
       ]
+    },
+    {
+      "name": "墨青尖领中长风衣",
+      "category": "外套",
+      "subtitle": "尖领和近膝直摆围出敞开的纵线。",
+      "description": "第 3 格可见风衣敞穿时的长度、袖身与直摆。主图中的完整门襟闭合方式、纽扣数量、内领与袋口轮廓为设计推演。",
+      "color_name": "墨青",
+      "color_hex": "#253C42",
+      "design_material": "低反光、细密平整表面",
+      "notes": [
+        "尖翻领",
+        "直袖",
+        "近膝直摆"
+      ],
+      "product_id": "look-122-piece-01",
+      "appearances": [
+        {
+          "look_id": 122,
+          "piece_index": 1,
+          "reference_asset_id": "look-122-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-122-piece-01-r1",
+        "file": "assets/products/look-122/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 34760,
+        "sha256": "8f2264a777be9dd4b6995e71eef63c4840f6b0f2ff33ad39aa34faeb33b65925",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "尖领与哑光表面",
+          "caption": "近看尖领和门襟的连接，内领收边、针脚与纽扣细节为设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-122-piece-01-detail-01-r1",
+            "file": "assets/products/look-122/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 98474,
+            "sha256": "2b839bed77c3c66e851e8497f033b18dfcd305174c591562830940aaf6526002",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "name": "姜黄圆领细罗纹针织衫",
+      "category": "上装",
+      "subtitle": "姜黄竖纹从圆领延伸到腰线。",
+      "description": "第 8 格可见暖黄色圆领、竖向细罗纹和塞腰穿法。外套遮挡的袖长、袖口和塞入裤腰的下摆由主图作设计推演。",
+      "color_name": "姜黄",
+      "color_hex": "#B78020",
+      "design_material": "细竖罗纹",
+      "notes": [
+        "圆领包边",
+        "细竖罗纹",
+        "腰线内搭"
+      ],
+      "product_id": "look-122-piece-02",
+      "appearances": [
+        {
+          "look_id": 122,
+          "piece_index": 2,
+          "reference_asset_id": "look-122-female-01-v2-r1",
+          "shot_index": 8
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-122-piece-02-r1",
+        "file": "assets/products/look-122/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 201846,
+        "sha256": "b99df5a0c40e3f30c6e42daee46155d29a15b10fda85c401a2e125b27724a9fd",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "圆领与细罗纹",
+          "caption": "近看圆领包边和身片竖纹，内领收边及放大后的针织纹理为设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-122-piece-02-detail-01-r1",
+            "file": "assets/products/look-122/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 344788,
+            "sha256": "2781b69a68db9d1a96eab2b04c3fe3bfdb5851e883a9b9e5124118320240eb78",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "name": "水洗炭灰高腰直筒牛仔裤",
+      "category": "下装",
+      "subtitle": "浅色单卷裤口露在炭灰裤腿下。",
+      "description": "第 3 格可见高腰、洗水炭灰裤身和双腿的单折翻边。主图中前袋小表袋、铆钉和细针脚为设计推演。",
+      "color_name": "水洗炭灰",
+      "color_hex": "#403F40",
+      "design_material": "可见斜纹与浅洗水痕",
+      "notes": [
+        "高腰",
+        "直筒裤腿",
+        "单折浅色卷边"
+      ],
+      "product_id": "look-122-piece-03",
+      "appearances": [
+        {
+          "look_id": 122,
+          "piece_index": 3,
+          "reference_asset_id": "look-122-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-122-piece-03-r1",
+        "file": "assets/products/look-122/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 180458,
+        "sha256": "d7ddb6a52019a72a634e13eaafff20c78ba0b9eeb90ffa934bb09dadbdb61ca3",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "单折卷边",
+          "caption": "照片上的单折卷边露出较浅的内面，放大的斜纹与缝线为设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-122-piece-03-detail-01-r1",
+            "file": "assets/products/look-122/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 360836,
+            "sha256": "1bee4b6bf27aaffa289f7a82b58396857c29f63bde70769f1fa4491882747af5",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "name": "哑黑圆头低帮系带鞋",
+      "category": "鞋履",
+      "subtitle": "哑黑圆头与低帮系带衔接露踝裤口。",
+      "description": "第 5 格可见双鞋的圆头、黑色鞋带和深色低底。主图鞋眼数量、鞋侧缝线和表面压纹为设计推演。",
+      "color_name": "哑黑",
+      "color_hex": "#252526",
+      "design_material": "低反光细纹鞋面",
+      "notes": [
+        "圆润鞋头",
+        "同色鞋带",
+        "低帮深色底缘"
+      ],
+      "product_id": "look-122-piece-04",
+      "appearances": [
+        {
+          "look_id": 122,
+          "piece_index": 4,
+          "reference_asset_id": "look-122-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-122-piece-04-r1",
+        "file": "assets/products/look-122/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 58986,
+        "sha256": "21dbb0385248f06767394c628c3e28772cb96d737c96914905e5d5bc4c9db456",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "圆头、鞋带与底缘",
+          "caption": "近看圆头与鞋带相对位置，针脚、眼孔收边和表面压纹均为设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-122-piece-04-detail-01-r1",
+            "file": "assets/products/look-122/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 210794,
+            "sha256": "0a711ff67c6b3660a257453827a6daae333b11463662c624f688f4bb2ee62884",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }
