@@ -26,6 +26,21 @@
         "url": "https://www.jingan.gov.cn/rmtzx/003001/20261126/ed2e6149-e957-49f5-b948-09cf64f49e43.html",
         "published_at": "2026-11-26",
         "summary": "静安区融媒体记录永源路限时慢闪的色彩、织物触感与通勤叠穿，作为使用细针织和可独立穿着外层的灵感。"
+      },
+      {
+        "url": "https://www.shanghai.gov.cn/nw15343/20260915/5755fec64b2d40f3a9dfc5fe747758c1.html",
+        "published_at": "2026-09-15",
+        "summary": "静安区预告第九届静安国际雕塑展于 9 月 24 日至 12 月 31 日在静安雕塑公园举办，室外主展区全天开放。"
+      },
+      {
+        "url": "https://sh.people.com.cn/n2/2026/0924/c350122-41707695.html",
+        "published_at": "2026-09-24",
+        "summary": "人民网现场报道记录以「空间涌现」为主题的雕塑展在静安雕塑公园开幕，提供公园漫步与户外展陈的取景依据。"
+      },
+      {
+        "url": "https://m.online.sh.cn/hot/content/2026-11/24/content_10506870.htm",
+        "published_at": "2026-11-24",
+        "summary": "绿色上海的近期活动介绍记录雕塑分布在草坪、树下和水边，提供户外步行路线的参考。"
       }
     ],
     "weather": {
@@ -171,6 +186,144 @@
         "height": 1536,
         "bytes": 238466,
         "sha256": "2b695cbadc39e5412bb3235e36e79f5c22b83da079ce64cdc40159fe312192ca",
+        "visibility": "public"
+      }
+    },
+    {
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "title": "静安·循着雕塑走",
+      "category": "都市层次",
+      "season": "秋冬",
+      "description": "暗青夹克敞开，露出浅紫衬衫的细白条纹。暖骨白直筒裤轻搭低帮系带鞋，沿石径走动时能看清裤脚和深灰鞋底的交界。",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "暗青尖领按扣夹克"
+        },
+        {
+          "role": "上装",
+          "name": "浅紫细条纹翻领衬衫"
+        },
+        {
+          "role": "下装",
+          "name": "暖骨白平前直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "石墨灰低帮系带鞋"
+        }
+      ],
+      "tags": [
+        "上海静安",
+        "静安雕塑公园",
+        "薄夹克",
+        "细条纹",
+        "步行"
+      ],
+      "mood": "下一级石阶，展开折页确认方向，走到石弧边停一会儿，和同行的人笑着聊上几句。",
+      "scene": "写真动线取材于静安雕塑公园第九届静安国际雕塑展「空间涌现」。石弧、秋末草坪和灰石小径组成虚构场景，阴天散射光保留暗青与浅紫的层次。",
+      "palette": [
+        "#334345",
+        "#ADA1B5",
+        "#DBD0BC",
+        "#414344"
+      ],
+      "details": [
+        "薄夹克敞穿，上身略有余量。斜插袋与深色按扣顺着门襟和衣摆收住线条。",
+        "浅紫衬衫收进裤腰，直筒裤脚轻落在鞋面，迈步时露出低帮鞋轮廓。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "走下石阶",
+          "emotion": "闭唇浅笑，平视观者",
+          "pose": "前脚落在低阶下方，手臂随步幅前后摆动",
+          "framing": "正面全身，双鞋完整"
+        },
+        {
+          "index": 2,
+          "title": "摊开折页",
+          "emotion": "眉目专注，眼睛随脸朝向纸面",
+          "pose": "双手在胸前展平折页",
+          "framing": "半身，翻领与细条纹可见"
+        },
+        {
+          "index": 3,
+          "title": "绕过矮墙",
+          "emotion": "侧脸平静，视线朝向前路",
+          "pose": "侧向迈大步，双臂交替摆动",
+          "framing": "侧面全身，双鞋完整"
+        },
+        {
+          "index": 4,
+          "title": "听见身后招呼",
+          "emotion": "微扬眉，嘴唇微张，目光转向观者",
+          "pose": "捏着折页转回头和肩",
+          "framing": "半身，夹克侧面与翻领可见"
+        },
+        {
+          "index": 5,
+          "title": "在石弧旁停步",
+          "emotion": "露齿笑，望向观者",
+          "pose": "一侧手肘轻搭石弧，双脚放松站稳",
+          "framing": "正面全身，敞襟层次、裤型和双鞋完整"
+        },
+        {
+          "index": 6,
+          "title": "递出折页",
+          "emotion": "神情温和，直视接纸的人",
+          "pose": "向镜头前伸手递出折页",
+          "framing": "上半身，两层翻领和条纹可见"
+        },
+        {
+          "index": 7,
+          "title": "站着笑开",
+          "emotion": "张口大笑，面向观者",
+          "pose": "在矮石台旁站稳，双臂自然垂下",
+          "framing": "正面全身，双鞋完整"
+        },
+        {
+          "index": 8,
+          "title": "在矮台坐一会儿",
+          "emotion": "闭唇微笑，视线转向右侧",
+          "pose": "坐姿放松，双手交叠按住膝间折页",
+          "framing": "坐姿中景，敞开的夹克与衬衫可见"
+        },
+        {
+          "index": 9,
+          "title": "沿草坪回望",
+          "emotion": "回头露齿笑，看向观者",
+          "pose": "沿石径迈出，后脚抬跟，头肩向同行者转回",
+          "framing": "侧后全身，后鞋贴近格底"
+        }
+      ],
+      "id": 123,
+      "model_id": "male-01",
+      "model_only": true,
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-123-male-01-v2-r1",
+        "file": "assets/looks/2026-12-02/look-123-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 241076,
+        "sha256": "362e1788617bdb3ad38de4556ede06809a1c506bad2000aea39c925d959662fc",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-123-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-02/look-123-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 165980,
+        "sha256": "13ed3bd8ceb94c009c482e1bcc8b224166765eb704c4127b44bc6c1f1b635f91",
         "visibility": "public"
       }
     }

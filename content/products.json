@@ -30269,6 +30269,210 @@
           }
         }
       ]
+    },
+    {
+      "category": "外套",
+      "name": "暗青尖领按扣夹克",
+      "description": "第 5 格能看清尖翻领、深色按扣和落在上胯的直身衣摆。主图中的扣合状态、斜插袋口收边和未露出的领内缝线为设计推演。",
+      "gallery": [
+        {
+          "title": "斜插袋口与按扣门襟",
+          "caption": "在主图基础上近看斜插袋和低反光门襟。袋口针脚、下摆缝线和布面织纹为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-123-piece-01-detail-01-r1",
+            "file": "assets/products/look-123/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 126958,
+            "sha256": "8e41dd78af1c77de380370a1574e5b02cf490f867460b66046621dd7c627276f",
+            "visibility": "public"
+          }
+        }
+      ],
+      "subtitle": "薄外层敞开穿，尖领与直身下摆保留清楚的线条。",
+      "color_name": "暗青",
+      "color_hex": "#344245",
+      "design_material": "哑光细织布面观感",
+      "notes": [
+        "尖翻领",
+        "深色按扣门襟",
+        "直身及上胯"
+      ],
+      "product_id": "look-123-piece-01",
+      "appearances": [
+        {
+          "look_id": 123,
+          "piece_index": 1,
+          "reference_asset_id": "look-123-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-123-piece-01-r1",
+        "file": "assets/products/look-123/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 71752,
+        "sha256": "0f0e7c936b2a75208a4d03850599035596ff3c9c45a94396d3baa0988ded4c1b",
+        "visibility": "public"
+      }
+    },
+    {
+      "category": "上装",
+      "name": "浅紫细条纹翻领衬衫",
+      "description": "第 8 格可见浅紫底上的细白竖纹、松开的翻领和浅色小圆扣。主图中的领座背面、完整袖口及塞入裤腰的弧形衣摆为设计推演。",
+      "gallery": [
+        {
+          "title": "翻领与细白竖纹",
+          "caption": "翻领、浅色纽扣和细白竖纹依据第 8 格。领内条纹方向、针脚和布纹为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-123-piece-02-detail-01-r1",
+            "file": "assets/products/look-123/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 162340,
+            "sha256": "dd85e16425d705e6437ea9c7a8676166ae6223fdc5eb362deb8b4e67ae9784db",
+            "visibility": "public"
+          }
+        }
+      ],
+      "subtitle": "浅紫细白条纹从暗青外套之间露出。",
+      "color_name": "浅紫",
+      "color_hex": "#BDB1C9",
+      "design_material": "细平纹织物观感",
+      "notes": [
+        "小尖翻领",
+        "细白竖条纹",
+        "浅色圆扣"
+      ],
+      "product_id": "look-123-piece-02",
+      "appearances": [
+        {
+          "look_id": 123,
+          "piece_index": 2,
+          "reference_asset_id": "look-123-male-01-v2-r1",
+          "shot_index": 8
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-123-piece-02-r1",
+        "file": "assets/products/look-123/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 117322,
+        "sha256": "29b36b111a5e1767dad5a4bdb0b56e68c072813bf7a1026b4430d04c9181b87e",
+        "visibility": "public"
+      }
+    },
+    {
+      "category": "下装",
+      "name": "暖骨白平前直筒长裤",
+      "description": "第 5 格可见暖骨白裤面平整，裤管顺着腿部直落，平口裤脚垂至鞋面。主图中的扣合、门襟缝线与斜插袋细节为设计推演。",
+      "gallery": [
+        {
+          "title": "腰头与斜插袋",
+          "caption": "从细袢带往下可见平整的裤身。写真未辨清扣合、门襟走线和袋口结构，图中这些部分为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-123-piece-03-detail-01-r1",
+            "file": "assets/products/look-123/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 313642,
+            "sha256": "b4077b35367e37ae765e32f4cbde539d923d5335afaf097e18443b9157b0c6ea",
+            "visibility": "public"
+          }
+        }
+      ],
+      "subtitle": "平整的裤面向下延伸，裤脚在鞋面微微起折。",
+      "color_name": "暖骨白",
+      "color_hex": "#D5CDC0",
+      "design_material": "哑光细斜纹布面观感",
+      "notes": [
+        "平前裤面",
+        "直筒裤管",
+        "平口裤脚"
+      ],
+      "product_id": "look-123-piece-03",
+      "appearances": [
+        {
+          "look_id": 123,
+          "piece_index": 3,
+          "reference_asset_id": "look-123-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-123-piece-03-r1",
+        "file": "assets/products/look-123/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 52508,
+        "sha256": "52f85b4c15c815fc073d079cddbce9d323481b0b81f317cf99b0c5403e055dd8",
+        "visibility": "public"
+      }
+    },
+    {
+      "category": "鞋履",
+      "name": "石墨灰低帮系带鞋",
+      "description": "第 3 格迈步时可见石墨灰的圆鞋头、低帮鞋口和连续的深色底边。主图的鞋眼、拼缝与鞋面纹理为设计推演。",
+      "gallery": [
+        {
+          "title": "圆鞋头与交叉系带",
+          "caption": "近看圆鞋头、深色扁鞋带以及顺着鞋头转弯的底边。鞋眼结构、拼缝和布面肌理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-123-piece-04-detail-01-r1",
+            "file": "assets/products/look-123/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 203010,
+            "sha256": "15d9c6f04a5dfb5e2b8ceb2f01cbd012a1a39a0308063a0b986dc34d05a06e9f",
+            "visibility": "public"
+          }
+        }
+      ],
+      "subtitle": "同色系带与圆头连成一体，低帮保留脚踝活动空间。",
+      "color_name": "石墨灰",
+      "color_hex": "#424140",
+      "design_material": "哑光细织纹鞋面观感",
+      "notes": [
+        "石墨灰圆头",
+        "同色交叉系带",
+        "深色低底"
+      ],
+      "product_id": "look-123-piece-04",
+      "appearances": [
+        {
+          "look_id": 123,
+          "piece_index": 4,
+          "reference_asset_id": "look-123-male-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-123-piece-04-r1",
+        "file": "assets/products/look-123/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 96264,
+        "sha256": "a988e172cbb6d184607487d5936b280d68e612aeed9f9d7faa8e5154e8d53230",
+        "visibility": "public"
+      }
     }
   ]
 }
