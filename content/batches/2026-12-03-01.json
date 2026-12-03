@@ -25,6 +25,21 @@
         "url": "https://www.excellentshanghai.com/archives/12900",
         "published_at": "2026-11-29",
         "summary": "长宁绅装生活周末把松弛剪裁与市集游逛并置，为利落直筒裤与轻开衫的组合提供参考。"
+      },
+      {
+        "url": "https://www.shanghai.gov.cn/nw17239/20261202/a69fe2b8bc8f4f4bbb37861a96cc8e69.html",
+        "published_at": "2026-12-02",
+        "summary": "普陀区人民政府的当月观展指南确认《集戏·莎盒》11 月 18 日至 12 月 4 日在兰溪路 138 号文化馆一楼展厅开放，周二至周日 9:00–17:30。"
+      },
+      {
+        "url": "https://xsc.dhu.edu.cn/2026/1030/c19147a383847/page.htm",
+        "published_at": "2026-10-30",
+        "summary": "东华大学学生处的高校戏剧美育课程通知将《集戏·莎盒》列为装置互动及光影视觉的观摩案例。"
+      },
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-11-23/doc-inizszeh8305444.shtml",
+        "published_at": "2026-11-23",
+        "summary": "上观新闻刊载普陀文旅的展览介绍，说明上海戏剧学院与普陀区文化馆通过舞台模型、方盒装置、投影与互动呈现戏剧空间。"
       }
     ],
     "weather": {
@@ -170,6 +185,144 @@
         "height": 1536,
         "bytes": 185996,
         "sha256": "89fe3089f1aa825cb4c6be02d50d860abfe683e5f371ed52bdc3930f70a74fc1",
+        "visibility": "public"
+      }
+    },
+    {
+      "title": "普陀·在幕布之间",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "烟棕贴袋夹克敞穿，灰蓝细罗纹从尖领间透出来。靛墨蓝直筒长裤落在暖灰低帮鞋上，步幅拉开时能看见浅沙色鞋底。",
+      "tags": [
+        "上海普陀",
+        "集戏·莎盒",
+        "烟棕",
+        "灰蓝",
+        "展厅"
+      ],
+      "mood": "从门外走进暖光，翻开折页，绕到舞台模型前。坐下来和同行的人说几句，又笑着起身。",
+      "scene": "取材于上海普陀区文化馆一楼的《集戏·莎盒》戏剧科普展。写真用虚构的方盒隔墙、半透幕布和舞台模型演绎观展路线。中国天气网当天 05:30 的普陀预报为 13–19℃、风力小于 3 级，白天阴、夜间多云。",
+      "palette": [
+        "#604A37",
+        "#526B7C",
+        "#272F40",
+        "#8D8072"
+      ],
+      "details": [
+        "短夹克的下贴袋随转身带动衣摆，敞开的门襟留出灰蓝圆领和细罗纹。",
+        "深色直裤脚轻搭在低鞋鞋面，鞋侧的浅沙色底边在步行时露出。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "走向门厅",
+          "emotion": "神情专注，平视前方",
+          "pose": "沿石砖路向前迈步，手臂自然交替摆动",
+          "framing": "正面全身，后鞋部分被裤脚遮挡"
+        },
+        {
+          "index": 2,
+          "title": "打开折页",
+          "emotion": "眉眼抬起，微张口看向观者",
+          "pose": "停步用双手展开折页",
+          "framing": "腰部以上，夹克门襟及圆领入镜"
+        },
+        {
+          "index": 3,
+          "title": "绕过方盒",
+          "emotion": "目光随头向右，留意下一处展陈",
+          "pose": "从隔墙右侧迈步，前脚落地",
+          "framing": "三分之四侧面全身，双鞋入镜"
+        },
+        {
+          "index": 4,
+          "title": "指给你看",
+          "emotion": "闭唇轻笑，直视观者",
+          "pose": "在舞台模型前低位摊掌示意",
+          "framing": "半身，手势与模型入镜"
+        },
+        {
+          "index": 5,
+          "title": "幕前歇脚",
+          "emotion": "平视观者，露齿笑",
+          "pose": "坐在木台边，双手垂在两膝之间",
+          "framing": "坐姿全身，双鞋完整入镜"
+        },
+        {
+          "index": 6,
+          "title": "笑出声来",
+          "emotion": "张口大笑，目光对着观者",
+          "pose": "站着略侧身，肩背自然放松",
+          "framing": "胸部以上，针织纹理和夹克尖领入镜"
+        },
+        {
+          "index": 7,
+          "title": "穿过幕侧",
+          "emotion": "放松嘴角，转头看向观者",
+          "pose": "沿半透幕布跨步，前后鞋分开",
+          "framing": "侧身全身，鞋帮和浅色底侧清楚"
+        },
+        {
+          "index": 8,
+          "title": "再看一眼",
+          "emotion": "含笑看向观者",
+          "pose": "单手拿起半折的导览，另一手掌心朝上",
+          "framing": "腰部以上，导览与衣装层次入镜"
+        },
+        {
+          "index": 9,
+          "title": "在门外站定",
+          "emotion": "轻轻一笑，平视观者",
+          "pose": "双手插袋，重心落定",
+          "framing": "正面略偏全身，两只鞋均入镜"
+        }
+      ],
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "烟棕尖领贴袋夹克"
+        },
+        {
+          "role": "上装",
+          "name": "灰蓝细罗纹圆领针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "靛墨蓝直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "暖灰低帮系带鞋"
+        }
+      ],
+      "id": 125,
+      "model_id": "male-01",
+      "model_only": true,
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-125-male-01-v2-r1",
+        "file": "assets/looks/2026-12-03/look-125-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 209202,
+        "sha256": "7c2fc0ee519a574a34814843953511a1b08650c442f8d9c045026392e9e2feaa",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 9
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-125-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-03/look-125-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 137394,
+        "sha256": "6b161f549db2075730cd7af48f7ad33c09e34ba5058b970490c1a5989d1601ec",
         "visibility": "public"
       }
     }
