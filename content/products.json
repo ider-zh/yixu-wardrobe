@@ -30473,6 +30473,156 @@
         "sha256": "a988e172cbb6d184607487d5936b280d68e612aeed9f9d7faa8e5154e8d53230",
         "visibility": "public"
       }
+    },
+    {
+      "name": "墨钴蓝 V 领针织开衫",
+      "category": "外套",
+      "subtitle": "墨钴蓝敞襟在燕麦色内搭外留出 V 形。",
+      "description": "第 6 格可见开衫的敞襟、深色圆扣和手腕附近的罗纹。主图补全的后领结构与扣位间距属于设计推演。",
+      "color_name": "墨钴蓝",
+      "color_hex": "#34415C",
+      "design_material": "细针纹理与罗纹收边",
+      "notes": [
+        "敞开 V 领",
+        "同色圆扣",
+        "罗纹袖口与下摆"
+      ],
+      "product_id": "look-124-piece-01",
+      "appearances": [
+        {
+          "look_id": 124,
+          "piece_index": 1,
+          "reference_asset_id": "look-124-female-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-124-piece-01-r1",
+        "file": "assets/products/look-124/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 96016,
+        "sha256": "5b400ae6150b20c8033f0fcf1bb9b3e168be4360b09a5a4d340e2493df0087d3",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "V 领门襟与同色扣",
+          "caption": "特写展示 V 领收边和衣襟上的同色纽扣。后领织法、针脚与纽扣孔形属于设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-124-piece-01-detail-01-r1",
+            "file": "assets/products/look-124/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 318738,
+            "sha256": "fed9acf66d13d794c718540f70a92455d347846f4c82fed97ebe52e233a551e4",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "name": "燕麦色圆领长袖打底衫",
+      "category": "上装",
+      "subtitle": "细窄圆领贴近颈侧，收在开衫与高腰裤之间。",
+      "description": "第 6 格可见燕麦色圆领与胸前的细纹。主图补全的袖长、袖口、下摆与缝线属于设计推演。",
+      "color_name": "燕麦色",
+      "color_hex": "#C6B79F",
+      "design_material": "低对比的混色细纹",
+      "notes": [
+        "窄包边圆领",
+        "燕麦混色",
+        "贴身叠穿"
+      ],
+      "product_id": "look-124-piece-02",
+      "appearances": [
+        {
+          "look_id": 124,
+          "piece_index": 2,
+          "reference_asset_id": "look-124-female-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-124-piece-02-r1",
+        "file": "assets/products/look-124/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 102642,
+        "sha256": "3978b302589f4aa99c773a0c8c4dd69d3554e1e565e8d85d4f69874ceeec16ae",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "焦糖棕高腰压线直筒裤",
+      "category": "下装",
+      "subtitle": "焦糖棕高腰裤的压线一直落到踝口。",
+      "description": "第 3 格可见高腰、焦糖棕直筒轮廓和裤前压线。主图中的腰头扣合、门襟走线、斜插袋和斜纹肌理属于设计推演。",
+      "color_name": "焦糖棕",
+      "color_hex": "#7C5539",
+      "design_material": "细密斜纹观感",
+      "notes": [
+        "高腰腰头",
+        "裤前压线",
+        "全长直筒"
+      ],
+      "product_id": "look-124-piece-03",
+      "appearances": [
+        {
+          "look_id": 124,
+          "piece_index": 3,
+          "reference_asset_id": "look-124-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-124-piece-03-r1",
+        "file": "assets/products/look-124/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 99036,
+        "sha256": "23487eed980b2cac2b06ae02d71016ccc13b49ba3be833e737312a7bc8633287",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "深酒红圆头切尔西踝靴",
+      "category": "鞋履",
+      "subtitle": "酒红圆头从裤脚下露出，配深色低跟。",
+      "description": "第 9 格可见双靴圆头、踝口高度和低跟。主图补全的靴口、弹力侧片轮廓、拼缝和鞋面纹理属于设计推演。",
+      "color_name": "深酒红",
+      "color_hex": "#57323A",
+      "design_material": "柔光细纹鞋面",
+      "notes": [
+        "圆鞋头",
+        "贴踝短筒",
+        "深色低方跟"
+      ],
+      "product_id": "look-124-piece-04",
+      "appearances": [
+        {
+          "look_id": 124,
+          "piece_index": 4,
+          "reference_asset_id": "look-124-female-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-124-piece-04-r1",
+        "file": "assets/products/look-124/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 68068,
+        "sha256": "a366c7b319e5ceb77f8f6fef10a7bd6a0258a3c8417861f18d890465f3132674",
+        "visibility": "public"
+      }
     }
   ]
 }

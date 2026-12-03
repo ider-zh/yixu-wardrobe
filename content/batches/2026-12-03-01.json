@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-03-01",
+  "publish_date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "title": "上海黄浦 · 外滩源暖冬灯市",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-03T08:00:49+08:00",
+    "trend_sources": [
+      {
+        "url": "https://sww.sh.gov.cn/swdt/20261126/d660863599204440926410fa0d99338f.html",
+        "published_at": "2026-11-25",
+        "summary": "黄浦商务介绍外滩源暖冬嘉年华于 11 月 25 日至 12 月 27 日举办，包含木屋摊位、文创手作与节庆灯光。"
+      },
+      {
+        "url": "https://www.shobserver.com/sgh/detail?id=4102513",
+        "published_at": "2026-11-28",
+        "summary": "张静芝报道圆明园路步行街的暖冬嘉年华已经亮灯，记述老建筑旁逛市集的行走路线。"
+      },
+      {
+        "url": "https://www.excellentshanghai.com/archives/12900",
+        "published_at": "2026-11-29",
+        "summary": "长宁绅装生活周末把松弛剪裁与市集游逛并置，为利落直筒裤与轻开衫的组合提供参考。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-03",
+      "checked_at": "2026-12-03T08:00:49+08:00",
+      "summary": "中国天气网 12 月 3 日 05:30 更新的黄浦预报为白天阴、最高 19℃、西北风小于 3 级，夜间多云、最低 13℃、东南风小于 3 级，预报未列降水。",
+      "styling_reason": "考虑傍晚降温和石板路步行，搭配可开合的针织外层、长袖内搭与低跟踝靴。"
+    }
+  },
+  "looks": [
+    {
+      "title": "外滩源·蓝衫赴灯市",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "墨钴蓝开衫敞开，燕麦色圆领收进焦糖直筒裤。暮色里的灰石路映着木屋暖灯，酒红踝靴把裤脚下的颜色接住。",
+      "mood": "从圆明园路走进灯市，举起一颗木星，朝同行的人笑着打招呼。",
+      "scene": "灵感来自上海黄浦外滩源暖冬嘉年华。写真用灰石街道、旧楼立面与亮灯木屋演绎傍晚走逛市集的片段。",
+      "tags": [
+        "上海黄浦",
+        "外滩源",
+        "冬日市集",
+        "轻叠穿",
+        "切尔西靴"
+      ],
+      "palette": [
+        "#34415C",
+        "#C6B79F",
+        "#7C5539",
+        "#57323A"
+      ],
+      "details": [
+        "敞开的墨钴蓝门襟给燕麦色打底衫留出正面色块。",
+        "焦糖棕裤线笔直落到踝口，随着步伐露出酒红圆头与深色低跟。"
+      ],
+      "edition": "v2",
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "墨钴蓝 V 领针织开衫"
+        },
+        {
+          "role": "上装",
+          "name": "燕麦色圆领长袖打底衫"
+        },
+        {
+          "role": "下装",
+          "name": "焦糖棕高腰压线直筒裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "深酒红圆头切尔西踝靴"
+        }
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "从石板路走来",
+          "emotion": "闭唇浅笑，平视观者",
+          "pose": "迎面走来，双臂随步幅自然摆动",
+          "framing": "正面全身，后靴部分被裤腿遮挡"
+        },
+        {
+          "index": 2,
+          "title": "举起一颗木星",
+          "emotion": "眉梢轻扬，神情好奇，直视观者",
+          "pose": "把木星提到脸旁，另一只手搭在摊沿",
+          "framing": "腰部以上，开衫门襟与内搭领口清晰"
+        },
+        {
+          "index": 3,
+          "title": "把头发拨到耳后",
+          "emotion": "露齿笑，望向观者",
+          "pose": "错脚站定，抬手拨开耳边长发",
+          "framing": "全身，双靴完整"
+        },
+        {
+          "index": 4,
+          "title": "抬头看灯",
+          "emotion": "侧脸沉静，目光随灯泡抬起",
+          "pose": "侧身向摊位举起一只手，掌心朝上",
+          "framing": "侧面中近景，袖口与掌心近灯"
+        },
+        {
+          "index": 5,
+          "title": "笑着迈开一步",
+          "emotion": "张口大笑，面向观者",
+          "pose": "双臂舒展，脚步轻轻交错",
+          "framing": "正面全身，双靴入镜"
+        },
+        {
+          "index": 6,
+          "title": "在摊前招手",
+          "emotion": "抿嘴带笑，偏头直视观者",
+          "pose": "在肩旁抬起手掌打招呼",
+          "framing": "腰部以上，敞襟叠层可见"
+        },
+        {
+          "index": 7,
+          "title": "弯腰看木饰",
+          "emotion": "专注地看向摊上，双唇微张",
+          "pose": "向摊位俯身，手臂收在身后",
+          "framing": "侧身全身，后靴局部遮挡"
+        },
+        {
+          "index": 8,
+          "title": "捧起热可可",
+          "emotion": "对观者俏皮眨眼，唇角扬起",
+          "pose": "两手托住杯身，让热气升到胸前",
+          "framing": "半身，可以看清圆领内搭与杯身"
+        },
+        {
+          "index": 9,
+          "title": "灯下稍停",
+          "emotion": "闭唇浅笑，转脸望向观者",
+          "pose": "侧身停步，一手轻拢开衫前襟",
+          "framing": "侧前方全身，双靴完整"
+        }
+      ],
+      "id": 124,
+      "asset": {
+        "asset_id": "look-124-female-01-v2-r1",
+        "file": "assets/looks/2026-12-03/look-124-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 245228,
+        "sha256": "a13b2a2ab6cce4f080de4c7a1aa30b911b268edca74bf85ea1dd053d5e80fbc1",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-124-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-03/look-124-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 185996,
+        "sha256": "89fe3089f1aa825cb4c6be02d50d860abfe683e5f371ed52bdc3930f70a74fc1",
+        "visibility": "public"
+      }
+    }
+  ],
+  "published_at": "2026-12-03T08:06:49+08:00",
+  "cover_look_id": 124
+}
