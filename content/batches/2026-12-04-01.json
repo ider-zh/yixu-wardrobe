@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-04-01",
+  "publish_date": "2026-12-04",
+  "published_at": "2026-12-04T08:07:13+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海浦东 · EKA 天物文创展廊",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-04T08:02:25+08:00",
+    "trend_sources": [
+      {
+        "url": "https://english.shanghai.gov.cn/en-Events/20261203/a07ecdec68d2496f87f826dc417d5607.html",
+        "published_at": "2026-12-03",
+        "summary": "上海市文化和旅游局列出 12 月 4 日至 6 日在浦东 EKA·天物举办的首届海上文创潮玩嘉年华。"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34588679",
+        "published_at": "2026-11-30",
+        "summary": "文创上海介绍嘉年华的设计玩具、互动装置和动手体验，以及金桥路旧厂园区的活动安排。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-04",
+      "checked_at": "2026-12-04T08:02:25+08:00",
+      "summary": "中国天气网 12 月 3 日 18:00 发布的区县预报显示，浦东 12 月 4 日白天阴，最高 20℃，夜间多云，最低 15℃，南风均小于 3 级，预报未列降水。",
+      "styling_reason": "展廊和园区之间有短距离步行，白天以轻夹克叠长袖，敞开门襟方便进出室内，低跟系带鞋适合在园区慢走。"
+    }
+  },
+  "looks": [
+    {
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "title": "浦东·展柜边的木方",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "雾灰紫短夹克敞开，奶白圆领收进炭灰中长裙。玻璃窗边转个身，裙摆扫出半弧，露出深咖低跟系带鞋。",
+      "mood": "在展柜旁举起一个木方，回身招呼刚走进展廊的同伴。",
+      "scene": "灵感来自上海浦东 EKA·天物的首届海上文创潮玩嘉年华。写真以黑钢窗、奶白砖墙和几何木玩演绎从走进展廊到与同伴分享所见的片段。",
+      "tags": [
+        "上海浦东",
+        "设计玩具",
+        "短夹克",
+        "A 字裙",
+        "系带鞋"
+      ],
+      "palette": [
+        "#8B757C",
+        "#E6DFD2",
+        "#414041",
+        "#382B26"
+      ],
+      "details": [
+        "尖翻领和高髋处的夹克下摆，把视线引向奶白内搭和裙腰之间的交界。",
+        "炭灰裙摆随转身松开，走动时能看见深咖鞋的圆头与细底。"
+      ],
+      "edition": "v2",
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿窗走进展廊",
+          "emotion": "闭唇微笑，平视观者",
+          "pose": "向镜头走来，双臂自然落下",
+          "framing": "正面全身，双鞋入镜"
+        },
+        {
+          "index": 2,
+          "title": "举起木方",
+          "emotion": "睁大眼睛，惊喜望向观者",
+          "pose": "双手把木方举到脸旁",
+          "framing": "腰部以上，夹克翻领与内搭领边可见"
+        },
+        {
+          "index": 3,
+          "title": "转身看过来",
+          "emotion": "露齿笑，望向观者",
+          "pose": "脚尖错向，双手向两侧舒展，裙摆随转身扬起",
+          "framing": "正面全身，双鞋完整"
+        },
+        {
+          "index": 4,
+          "title": "隔窗端详木玩",
+          "emotion": "侧脸沉静，凝视木玩",
+          "pose": "侧身将手指轻搭在玻璃展柜沿",
+          "framing": "侧面中景，袖口与展柜边缘清晰"
+        },
+        {
+          "index": 5,
+          "title": "笑着伸手相邀",
+          "emotion": "张口大笑，朝向观者",
+          "pose": "迈开双脚，一手伸向镜头，另一手自然垂下",
+          "framing": "正面全身，双鞋完整，裙摆舒展"
+        },
+        {
+          "index": 6,
+          "title": "挥手眨眼",
+          "emotion": "单眼眨眼，带笑看向观者",
+          "pose": "在肩侧举起手掌",
+          "framing": "腰部以上，内搭圆领和袖口可见"
+        },
+        {
+          "index": 7,
+          "title": "弯腰看展柜",
+          "emotion": "专注看向展柜内",
+          "pose": "前倾，上身靠近玻璃，双手搭在腿侧",
+          "framing": "侧前方全身，双鞋入镜"
+        },
+        {
+          "index": 8,
+          "title": "指给同伴看",
+          "emotion": "好奇带笑，望向侧边同伴",
+          "pose": "俯身伸出食指，指向圆顶木偶",
+          "framing": "半身近景，手指和木偶同框"
+        },
+        {
+          "index": 9,
+          "title": "在门边稍停",
+          "emotion": "沉静浅笑，直视观者",
+          "pose": "在钢框门边站定，一手拢住夹克前襟",
+          "framing": "正面全身，双鞋完整"
+        }
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "雾灰紫翻领短夹克"
+        },
+        {
+          "role": "上装",
+          "name": "奶白圆领长袖打底衫"
+        },
+        {
+          "role": "下装",
+          "name": "炭灰高腰 A 字中长裙"
+        },
+        {
+          "role": "鞋履",
+          "name": "深咖圆头低跟德比系带鞋"
+        }
+      ],
+      "id": 126,
+      "asset": {
+        "asset_id": "look-126-female-01-v2-r1",
+        "file": "assets/looks/2026-12-04/look-126-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 199626,
+        "sha256": "f493ea8d43baa4e3d15c6feab91ff7ab4080a1bba0621b1cba4b44ad948c9108",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-126-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-04/look-126-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 137768,
+        "sha256": "3965b46c51756d292e0c5e883ef64fc6c6bb33ccd009513ca47d0554470a0eed",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 126
+}

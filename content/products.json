@@ -30827,6 +30827,174 @@
         "sha256": "ec56d965e8a852a7f4987ec8edbd5bba9abf2cd6658966ef942efcffab3aeb97",
         "visibility": "public"
       }
+    },
+    {
+      "name": "雾灰紫翻领短夹克",
+      "category": "外套",
+      "subtitle": "雾灰紫尖翻领接短衣身，敞开的门襟露出奶白内搭。",
+      "description": "第 6 格可见雾灰紫尖翻领、敞开门襟与平袖口。主图补全了被头发遮挡的一侧领片、门襟内缘、前身分缝、后领与细纹，属于设计推演。",
+      "color_name": "雾灰紫",
+      "color_hex": "#958184",
+      "design_material": "细密、低反光的织面观感",
+      "notes": [
+        "低饱和灰紫",
+        "尖翻领与敞开门襟",
+        "胯上短衣身"
+      ],
+      "product_id": "look-126-piece-01",
+      "appearances": [
+        {
+          "look_id": 126,
+          "piece_index": 1,
+          "reference_asset_id": "look-126-female-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-126-piece-01-r1",
+        "file": "assets/products/look-126/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 139608,
+        "sha256": "2403b45aa5fc4a11c7e924eb41021f0443363e378fea7b2b585094f479135c6a",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "尖翻领与门襟边缘",
+          "caption": "近景展示尖翻领的折边和领尖落在门襟旁的位置。后领接缝、门襟内缘、针脚和放大的表面纹理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-126-piece-01-detail-01-r1",
+            "file": "assets/products/look-126/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 240620,
+            "sha256": "64acda5ab1395af86f30a6352f65549b7a4cc169b808ed0b2f3594cfb35375d1",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "name": "奶白圆领长袖打底衫",
+      "category": "上装",
+      "subtitle": "素面的奶白圆领和袖口从夹克间露出来。",
+      "description": "第 6 格可见奶白圆领包边、素面前胸与窄袖口。主图补全了夹克盖住的肩袖、扎在裙腰里的完整衣长和下摆，平铺比例与缝线为设计推演。",
+      "color_name": "奶白",
+      "color_hex": "#EEE8DE",
+      "design_material": "柔和哑光的细针织观感",
+      "notes": [
+        "同色窄包边圆领",
+        "奶白素面",
+        "窄长袖"
+      ],
+      "product_id": "look-126-piece-02",
+      "appearances": [
+        {
+          "look_id": 126,
+          "piece_index": 2,
+          "reference_asset_id": "look-126-female-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-126-piece-02-r1",
+        "file": "assets/products/look-126/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 42168,
+        "sha256": "f85228c73b8e8465da82cbc0476631188c116d506d8f659265e8bc248905b474",
+        "visibility": "public"
+      }
+    },
+    {
+      "category": "下装",
+      "name": "炭灰高腰 A 字中长裙",
+      "subtitle": "裙面从高腰往下舒展，转身时裙摆沿小腿摆开。",
+      "description": "第 3 格能看到裙身的炭灰色、平整正面和展开的中长裙摆。夹克挡住部分腰头，主图的腰头宽度、接缝和表面细纹为设计推演。",
+      "color_name": "炭灰",
+      "color_hex": "#41403E",
+      "design_material": "细微混色的哑光织面观感",
+      "notes": [
+        "高腰",
+        "正面平整",
+        "A 字中长裙摆"
+      ],
+      "product_id": "look-126-piece-03",
+      "appearances": [
+        {
+          "look_id": 126,
+          "piece_index": 3,
+          "reference_asset_id": "look-126-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-126-piece-03-r1",
+        "file": "assets/products/look-126/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 97446,
+        "sha256": "246263d41d44728a008bbdbaef630826b2b1de95a9c9dfc40e5543eea42e10c6",
+        "visibility": "public"
+      }
+    },
+    {
+      "category": "鞋履",
+      "name": "深咖圆头低跟德比系带鞋",
+      "subtitle": "深咖圆头配同色系带，细窄鞋底接住中长裙的下摆。",
+      "description": "第 3 格可见双鞋的圆头、前部系带和低帮比例。主图补足的鞋眼、鞋侧缝线、后跟轮廓及表面细纹为设计推演。",
+      "color_name": "深咖",
+      "color_hex": "#41312A",
+      "design_material": "带微光的深咖细纹鞋面观感",
+      "notes": [
+        "圆头低帮",
+        "同色交叉系带",
+        "深色薄底低跟"
+      ],
+      "product_id": "look-126-piece-04",
+      "appearances": [
+        {
+          "look_id": 126,
+          "piece_index": 4,
+          "reference_asset_id": "look-126-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-126-piece-04-r1",
+        "file": "assets/products/look-126/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 56428,
+        "sha256": "d33786c445740179a5e654a624744d9716b29a3ba6fe5c243a5ebef2c66816d2",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "同色系带与圆鞋头",
+          "caption": "近看交叉系带、平整圆头和深色底边。鞋眼、压线与鞋面微纹理是设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-126-piece-04-detail-01-r1",
+            "file": "assets/products/look-126/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 164364,
+            "sha256": "71c7eeec422e80da6b9421887b3e385417291dbb741111347b594d9a245fe549",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }
