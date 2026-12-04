@@ -21,6 +21,21 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_34588679",
         "published_at": "2026-11-30",
         "summary": "文创上海介绍嘉年华的设计玩具、互动装置和动手体验，以及金桥路旧厂园区的活动安排。"
+      },
+      {
+        "url": "https://www.shanghai.gov.cn/nw31406/20261203/77651d113b7d4ebea456b241c5d36cd9.html",
+        "published_at": "2026-12-03",
+        "summary": "上海市绿化市容局公布落叶景观道实施安排，局门路五里桥路至中山南一路为保留落叶的路段之一。"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34602675",
+        "published_at": "2026-12-01",
+        "summary": "澎湃刊载五里桥银杏季活动报道，记录 12 月 1 日在 8 号桥四期广场启动及局门路创意市集、街拍等活动。"
+      },
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-01/doc-inkarswc2960898.shtml",
+        "published_at": "2026-12-01",
+        "summary": "看看新闻现场走访五里桥局门路，报道红砖老厂房、沿路银杏及三处街拍点。"
       }
     ],
     "weather": {
@@ -166,6 +181,144 @@
         "height": 1536,
         "bytes": 137768,
         "sha256": "3965b46c51756d292e0c5e883ef64fc6c6bb33ccd009513ca47d0554470a0eed",
+        "visibility": "public"
+      }
+    },
+    {
+      "title": "局门路·银杏落在砖墙边",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "石板紫立领夹克敞穿，露出雾白圆领薄针织。深煤灰长裤在脚踝处略收，接住哑黑低帮鞋的轮廓。走在红砖和银杏之间，四件衣装都压在偏灰的色调里。",
+      "tags": [
+        "上海黄浦",
+        "局门路",
+        "五里桥银杏季",
+        "石板紫",
+        "红砖街景"
+      ],
+      "mood": "沿红砖墙走一段，在铺面外停步，摊开一枚银杏叶。坐到低墙上歇脚，听同行的人说着说着笑出声。",
+      "scene": "取材于上海黄浦局门路五里桥银杏季，写真以红砖旧厂房立面、银杏与低矮砖台演绎步行路线。中国天气网 12 月 3 日 18:00 发布的 12 月 4 日黄浦区预报为 14–21℃、昼夜多云、南风小于 3 级。薄夹克可随体感敞开，低帮系带鞋用来在园区慢走。",
+      "palette": [
+        "#514953",
+        "#DFD6C6",
+        "#323033",
+        "#252426"
+      ],
+      "details": [
+        "窄立领、深色拉链和斜插袋勾出夹克的前身，敞穿时能看到雾白针织的圆领和收边。",
+        "裤线从大腿向脚踝轻收，鞋头和低帮鞋侧边随前后步幅显露。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿砖窗走来",
+          "emotion": "神情专注，目光顺着街道",
+          "pose": "向前迈步，前脚抬起，双臂自然摆动",
+          "framing": "正面略偏全身，近处鞋底靠近画面下缘"
+        },
+        {
+          "index": 2,
+          "title": "递来一枚银杏",
+          "emotion": "眉毛抬起，略张口看向观者",
+          "pose": "把有一片银杏叶的手掌伸向观者",
+          "framing": "腰上近景，叶片在前景"
+        },
+        {
+          "index": 3,
+          "title": "跨过石缝",
+          "emotion": "低头看向落脚位置",
+          "pose": "侧身拉开步幅，后脚支撑，前脚越过浅坎",
+          "framing": "三分之四侧面全身，双鞋完整"
+        },
+        {
+          "index": 4,
+          "title": "抬手看树影",
+          "emotion": "直视观者，闭唇轻笑",
+          "pose": "抬手平举到眉际，另一臂自然下垂",
+          "framing": "腰上，立领、拉链和斜插袋可见"
+        },
+        {
+          "index": 5,
+          "title": "坐到低墙上",
+          "emotion": "面向观者露齿笑",
+          "pose": "坐在砖台上，双手垂在膝间，两脚踩地",
+          "framing": "坐姿全身，双鞋完整"
+        },
+        {
+          "index": 6,
+          "title": "听得笑出声",
+          "emotion": "看着观者张口大笑",
+          "pose": "肩颈放松，头部略转向观者",
+          "framing": "胸上近景，圆领和夹克门襟入镜"
+        },
+        {
+          "index": 7,
+          "title": "从墙边起步",
+          "emotion": "眉眼放松，转头看向观者",
+          "pose": "一脚蹬起，另一脚着地，从低墙边起身",
+          "framing": "三分之四全身，前后鞋分开"
+        },
+        {
+          "index": 8,
+          "title": "举起叶片",
+          "emotion": "直视观者，含笑",
+          "pose": "指尖拈起一枚扇形叶片，举到衣领前",
+          "framing": "半身近景，叶片与立领同框"
+        },
+        {
+          "index": 9,
+          "title": "在砖窗旁站定",
+          "emotion": "平静地看向观者，嘴角微扬",
+          "pose": "单手插袋，另一手垂下，两脚略分开",
+          "framing": "正面全身，从立领到双鞋都入镜"
+        }
+      ],
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "石板紫立领拉链夹克"
+        },
+        {
+          "role": "上装",
+          "name": "雾白圆领薄针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "深煤灰微锥长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "哑黑低帮系带鞋"
+        }
+      ],
+      "id": 127,
+      "model_id": "male-01",
+      "model_only": true,
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-127-male-01-v2-r1",
+        "file": "assets/looks/2026-12-04/look-127-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 263318,
+        "sha256": "e83b6b0074ba611d33da07ddc9e01696ad793b86ad7f6e8d892b401a6ce63cda",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 9
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-127-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-04/look-127-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 271928,
+        "sha256": "951bfa2cd796c7c5da63df1d1120b4f77a06d75eb09eeda9163f02c3c26cbd41",
         "visibility": "public"
       }
     }

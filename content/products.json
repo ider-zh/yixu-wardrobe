@@ -30995,6 +30995,202 @@
           }
         }
       ]
+    },
+    {
+      "name": "石板紫立领拉链夹克",
+      "category": "外套",
+      "subtitle": "短立领、深色中线与斜插袋",
+      "description": "石板紫外层带灰调，前襟敞开时露出薄针织的雾白圆领。主图合上大部分拉链，展示短立领、斜插袋和齐胯的直下摆。领口内侧、袖口和下摆缝线、拉链头和袋口收边按写真轮廓作设计推演。",
+      "color_name": "石板紫",
+      "color_hex": "#514753",
+      "design_material": "轻薄、平滑的哑光织面观感",
+      "notes": [
+        "写真第 4 格可见立领、拉链边及斜插袋，第 9 格补充正面衣长和袖身比例。"
+      ],
+      "gallery": [
+        {
+          "title": "斜插袋与衣摆",
+          "caption": "保留第 4 格所见的细长斜开口，用近景呈现袋口与衣摆的距离。袋口收边与下摆针线为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-127-piece-01-detail-01-r1",
+            "file": "assets/products/look-127/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 127594,
+            "sha256": "a3e17931707b1688229786f4d52ac3c6310a80e197f542652a9bd9995b7eb680",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-127-piece-01",
+      "appearances": [
+        {
+          "look_id": 127,
+          "piece_index": 1,
+          "reference_asset_id": "look-127-male-01-v2-r1",
+          "shot_index": 4
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-127-piece-01-r1",
+        "file": "assets/products/look-127/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 56046,
+        "sha256": "7f15484df4c43b9a90896a4503e9b7e25cd6596dbfc3a5daa1d3474c5ec6d83d",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "雾白圆领薄针织衫",
+      "category": "上装",
+      "subtitle": "轻薄直身与细密罗纹圆领",
+      "description": "雾白细针织从石板紫夹克的敞襟间露出，窄罗纹让圆领轮廓清楚。主图用平铺全貌展示直身衣长。夹克遮住的长袖、袖口及下摆收边，以及后领内侧缝线为设计推演。",
+      "color_name": "雾白",
+      "color_hex": "#DDD7CE",
+      "design_material": "细密、平整的薄针织观感",
+      "notes": [
+        "写真第 6 格可见窄罗纹圆领和前胸纹理，第 9 格补充衣长。"
+      ],
+      "gallery": [
+        {
+          "title": "罗纹圆领",
+          "caption": "按第 6 格近摄中的领口宽度和弧度表现细罗纹与平整前胸。后领内侧收边和放大后的针目为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-127-piece-02-detail-01-r1",
+            "file": "assets/products/look-127/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 338714,
+            "sha256": "7e5d5d802e77345eafe5cb1f63febaf7e4858b92adfd0d16a3d51d409780318b",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-127-piece-02",
+      "appearances": [
+        {
+          "look_id": 127,
+          "piece_index": 2,
+          "reference_asset_id": "look-127-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-127-piece-02-r1",
+        "file": "assets/products/look-127/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 138920,
+        "sha256": "50bdb4283b97eb630d36ac68021749c0e95fc14be298652f35b22a06f39fc0cb",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "深煤灰微锥长裤",
+      "description": "深煤灰裤腿从大腿到脚踝微微收窄，平整的前片随步幅形成浅褶，裤脚落在鞋面上方。写真里的上衣遮住了腰头，主图的腰头、裤袢与门襟收合为设计推演。",
+      "gallery": [
+        {
+          "title": "微锥裤脚",
+          "caption": "斜俯视可见两条裤腿向下微收，裤脚平顺。写真可见裤脚轮廓，折边针脚和近距离表面纹理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-127-piece-03-detail-01-r1",
+            "file": "assets/products/look-127/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 112316,
+            "sha256": "e3a3ee25e1c9d6d831df85cb41f41770e4f49ae3af3a90ecdb07582c51ae120e",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-127-piece-03",
+      "appearances": [
+        {
+          "look_id": 127,
+          "piece_index": 3,
+          "reference_asset_id": "look-127-male-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-127-piece-03-r1",
+        "file": "assets/products/look-127/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 28762,
+        "sha256": "ab7e2c1e4cab4a1d3aabda1324542472c1d217dbc3a8efb1d65950ffbf3cfaab",
+        "visibility": "public"
+      },
+      "category": "下装",
+      "subtitle": "平整前片与轻收的裤脚",
+      "color_name": "深煤灰",
+      "color_hex": "#323033",
+      "design_material": "哑光细织布面观感",
+      "notes": [
+        "第 9 格呈现正面线条，第 3 格补充迈步时的裤脚位置。"
+      ]
+    },
+    {
+      "name": "哑黑低帮系带鞋",
+      "description": "低帮露出脚踝，圆顺的鞋头与黑色系带、同色底边连在一起。写真可见鞋头、鞋帮轮廓和底缘，图组里的鞋眼、局部接缝及鞋口内缘为设计推演。",
+      "gallery": [
+        {
+          "title": "鞋头和系带",
+          "caption": "近看圆顺的鞋头、交叉鞋带与同色底边。鞋眼形状、鞋面近距离纹理和沿边针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-127-piece-04-detail-01-r1",
+            "file": "assets/products/look-127/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 137952,
+            "sha256": "7adbaa2c91638ea0624d125800cc309461b2d217e90264116c2c69547cd6dbba",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-127-piece-04",
+      "appearances": [
+        {
+          "look_id": 127,
+          "piece_index": 4,
+          "reference_asset_id": "look-127-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-127-piece-04-r1",
+        "file": "assets/products/look-127/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 37850,
+        "sha256": "ed3968c00cce2754d0a5dbc984bd58610d664b483de9fccec74ae47150cdce4e",
+        "visibility": "public"
+      },
+      "category": "鞋履",
+      "subtitle": "同色鞋带与低帮圆头",
+      "color_name": "哑黑",
+      "color_hex": "#252426",
+      "design_material": "平滑哑光鞋面与细纹底缘观感",
+      "notes": [
+        "第 5 格可见鞋头与系带，第 3 格补充鞋侧轮廓。"
+      ]
     }
   ]
 }
