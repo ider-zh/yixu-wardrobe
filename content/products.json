@@ -31323,6 +31323,202 @@
         "sha256": "64227d531b4d725b620955fa8b4878e9452af54cf8ac85b65ee5ebc507381026",
         "visibility": "public"
       }
+    },
+    {
+      "name": "酒红短立领拉链夹克",
+      "category": "外套",
+      "subtitle": "短立领与细窄拉链边",
+      "description": "低饱和酒红夹克敞穿时露出暖米白翻领，短立领沿颈侧收住，拉链边从领口延伸至高胯。主图合上拉链展示正面全貌。写真遮挡的立领内侧、拉链头和袋口收边为设计推演。",
+      "color_name": "酒红",
+      "color_hex": "#613B42",
+      "design_material": "轻薄哑光织面与自然细褶",
+      "notes": [
+        "写真第 7 格可见短立领、斜肩缝和敞开的拉链边，第 5 格补充穿着衣长。"
+      ],
+      "gallery": [
+        {
+          "title": "短立领与拉链边",
+          "caption": "沿写真第 7 格的短立领和斜肩缝取景，放大看夹克领口与门襟的衔接。领口内侧针线和拉链头为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-129-piece-01-detail-01-r1",
+            "file": "assets/products/look-129/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1120,
+            "height": 1400,
+            "bytes": 203914,
+            "sha256": "0bfd2308c3b18bbf7f7f76706a623f7767024605057b7deeb3b142cfb3ee7fd5",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-129-piece-01",
+      "appearances": [
+        {
+          "look_id": 129,
+          "piece_index": 1,
+          "reference_asset_id": "look-129-male-01-v2-r1",
+          "shot_index": 7
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-129-piece-01-r1",
+        "file": "assets/products/look-129/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 54568,
+        "sha256": "5dfccd37139f131748aecf1b2e8f4fdfabd9e528baa96cbe7e0aed59dccd4a84",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "暖米白短袖针织 Polo 衫",
+      "category": "上装",
+      "subtitle": "软翻领与短扣襟",
+      "description": "暖米白针织从夹克的敞襟间露出，窄软翻领在短扣襟两边自然垂下。主图呈现完整正面。被外套和裤腰遮住的短袖、整段衣长、袖口及下摆收边为设计推演。",
+      "color_name": "暖米白",
+      "color_hex": "#DDD0B7",
+      "design_material": "细密平滑的针织观感",
+      "notes": [
+        "写真第 6 格可见领尖、短扣襟和前胸纹理，第 7 格补充侧面的领口层次。"
+      ],
+      "gallery": [
+        {
+          "title": "软翻领与短扣襟",
+          "caption": "沿写真第 6 格可见的领尖与短扣襟取景，显示领片和前胸的层次。后领内侧和近摄针目为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-129-piece-02-detail-01-r1",
+            "file": "assets/products/look-129/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1120,
+            "height": 1400,
+            "bytes": 294752,
+            "sha256": "d1a0b08908b1d6d7d5d4984521451e2e714a164ec0a1a6970b2fcc10005f5257",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-129-piece-02",
+      "appearances": [
+        {
+          "look_id": 129,
+          "piece_index": 2,
+          "reference_asset_id": "look-129-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-129-piece-02-r1",
+        "file": "assets/products/look-129/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 110808,
+        "sha256": "879858ed4d1c779afff0a0399e9a71832fa29879b662e635777a41b1b9e90950",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "墨蓝压线直筒长裤",
+      "description": "墨蓝长裤以平整前片和两道裤线拉出直筒轮廓，裤脚落在鞋面上方。主图沿用写真可见的裤线和腰头外形，腰头扣合、裤袢与门襟细部为设计推演。",
+      "gallery": [
+        {
+          "title": "裤线与平裤脚",
+          "caption": "近看裤线延伸至平整裤脚时的轮廓变化。折边针脚和织面近观纹理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-129-piece-03-detail-01-r1",
+            "file": "assets/products/look-129/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 46682,
+            "sha256": "800799d20dd5620bad4ba65d0534c0ead4b4c2d2acb8adc1654c3bedcf54f9cd",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-129-piece-03",
+      "appearances": [
+        {
+          "look_id": 129,
+          "piece_index": 3,
+          "reference_asset_id": "look-129-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-129-piece-03-r1",
+        "file": "assets/products/look-129/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 20318,
+        "sha256": "3501859451d865aba7b5b569308b42ecb39c3d159d4dabcf1243f26b25b83434",
+        "visibility": "public"
+      },
+      "category": "下装",
+      "subtitle": "平整前片与顺直裤线",
+      "color_name": "墨蓝",
+      "color_hex": "#262E3D",
+      "design_material": "低反光、略有垂感的织面观感",
+      "notes": [
+        "写真第 5 格可见正面裤线与两条裤腿的落点。"
+      ]
+    },
+    {
+      "name": "咖啡棕低帮系带鞋",
+      "description": "咖啡棕哑面与深色薄底相接，低帮、圆顺鞋头和同色系带保留写真可见的轮廓。鞋眼、帮面针脚和鞋口内缘为设计推演。",
+      "gallery": [
+        {
+          "title": "圆鞋头与系带",
+          "caption": "近看圆顺鞋头、咖啡棕系带和深色底缘。鞋眼、接缝与鞋面微观纹理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-129-piece-04-detail-01-r1",
+            "file": "assets/products/look-129/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 121226,
+            "sha256": "27dba7f97faafa199f6cbed6741a5a656c74b65e5604e93c750e30d5cbc0c51f",
+            "visibility": "public"
+          }
+        }
+      ],
+      "product_id": "look-129-piece-04",
+      "appearances": [
+        {
+          "look_id": 129,
+          "piece_index": 4,
+          "reference_asset_id": "look-129-male-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-129-piece-04-r1",
+        "file": "assets/products/look-129/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 48556,
+        "sha256": "e196b1c7fbb4aebd0d84273f38cc4cd2d0c5cfad5225388dd4704c94defcf2c8",
+        "visibility": "public"
+      },
+      "category": "鞋履",
+      "subtitle": "圆顺鞋头、同色系带与深色薄底",
+      "color_name": "咖啡棕",
+      "color_hex": "#4A3B30",
+      "design_material": "细绒感哑光鞋面与深色鞋底观感",
+      "notes": [
+        "写真第 3 格可见鞋面和系带轮廓，第 9 格补充侧边比例。"
+      ]
     }
   ]
 }

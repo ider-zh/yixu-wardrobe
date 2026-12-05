@@ -26,6 +26,11 @@
         "url": "https://www.whowhatwear.com/what-to-buy-now",
         "published_at": "2026-11-30",
         "summary": "Who What Wear 的当周原创服饰编辑提及轻松轮廓的工装夹克与卡其绿色调，本套以低饱和蓝绿的薄工装衬衫回应工装层叠。"
+      },
+      {
+        "url": "https://automechanika-shanghai.hk.messefrankfurt.com/shanghai/en/programme-events/CustomisingTechArea.html",
+        "published_at": "2026-11-12",
+        "summary": "主办方公布 8.2 号馆 A88 改装 × 科技展区，并列出 12 月 5 日上午的等比例拉力赛车模拟体验。周行远写真演绎该展区的步行动线与车辆展示。"
       }
     ],
     "weather": {
@@ -171,6 +176,144 @@
         "height": 1536,
         "bytes": 125134,
         "sha256": "163d252fa11cec7d46f36cfa0f4a318044ffa732adcc97be4334aa87f50696e9",
+        "visibility": "public"
+      }
+    },
+    {
+      "title": "虹桥·改装展厅的酒红夹克",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "短立领的酒红夹克敞开，暖米白针织翻领提亮脸侧。墨蓝长裤的裤线落到咖啡棕低帮鞋边，停步和跨步时都能看清长裤与鞋的衔接。",
+      "tags": [
+        "上海青浦",
+        "虹桥国家会展中心",
+        "改装科技展区",
+        "酒红",
+        "轻运动"
+      ],
+      "mood": "走进展厅，摊开导览，放慢脚步看车身侧面的开口。转身把纸页递给同伴，听到一句玩笑就笑出了声。",
+      "scene": "取材于上海国际汽车零配件展 8.2 号馆的改装 × 科技展区，写真演绎在展车旁看导览的步行动线。12 月 5 日青浦预报白天阴、夜间小雨，17–26℃，南风小于 3 级。轻薄外套敞穿在短袖针织外，适合展厅内走走停停。",
+      "palette": [
+        "#683C43",
+        "#E0D3BB",
+        "#262E3D",
+        "#4A3B30"
+      ],
+      "details": [
+        "酒红夹克的罗纹短立领与暖米白的小翻领叠在一起，开襟露出针织短门襟。",
+        "墨蓝长裤从大腿垂到鞋面，步幅拉开时，咖啡棕鞋的薄深色鞋底更清楚。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿展厅走来",
+          "emotion": "平视前方，神情专注",
+          "pose": "向前迈步，手臂随步伐自然摆动",
+          "framing": "正面全身，后脚部分被前腿挡住"
+        },
+        {
+          "index": 2,
+          "title": "摊开导览",
+          "emotion": "低头专心读纸页",
+          "pose": "两手在胸前摊开折页",
+          "framing": "腰上，立领、门襟与纸页同框"
+        },
+        {
+          "index": 3,
+          "title": "在围绳旁收步",
+          "emotion": "看向观者，闭唇浅笑",
+          "pose": "半侧面停步，重心落在后腿，单手插袋",
+          "framing": "三分之四全身，双鞋完整"
+        },
+        {
+          "index": 4,
+          "title": "指给你看",
+          "emotion": "转向观者，眉眼抬起，嘴微张",
+          "pose": "抬手摊掌示意身后的车身",
+          "framing": "侧身半身，袖身与车尾色块同框"
+        },
+        {
+          "index": 5,
+          "title": "听得笑出声",
+          "emotion": "仰头张口大笑",
+          "pose": "两脚分开站稳，一手插袋，另一手垂下",
+          "framing": "正面全身，双鞋完整"
+        },
+        {
+          "index": 6,
+          "title": "把导览递过来",
+          "emotion": "直视观者，露齿笑",
+          "pose": "双手将折页递向观者",
+          "framing": "上身近景，翻领与薄针织肌理清晰"
+        },
+        {
+          "index": 7,
+          "title": "端详侧面开口",
+          "emotion": "目光跟随展车侧面，安静凝视",
+          "pose": "单手叉腰，躯干转向车身",
+          "framing": "三分之四侧面半身，敞开门襟清晰"
+        },
+        {
+          "index": 8,
+          "title": "转头应一声",
+          "emotion": "看向观者，轻松含笑",
+          "pose": "肩部侧转，头自然回正",
+          "framing": "胸上近景，眼镜、短立领和内搭翻领同框"
+        },
+        {
+          "index": 9,
+          "title": "沿灰窗廊离开",
+          "emotion": "回望观者，表情放松",
+          "pose": "迈开步幅，一手将折页垂在身侧",
+          "framing": "侧面全身，双鞋完整"
+        }
+      ],
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "酒红短立领拉链夹克"
+        },
+        {
+          "role": "上装",
+          "name": "暖米白短袖针织 Polo 衫"
+        },
+        {
+          "role": "下装",
+          "name": "墨蓝压线直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "咖啡棕低帮系带鞋"
+        }
+      ],
+      "id": 129,
+      "model_id": "male-01",
+      "model_only": true,
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-129-male-01-v2-r1",
+        "file": "assets/looks/2026-12-05/look-129-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 223146,
+        "sha256": "5ff1464f1fe8113756fbce84d3e2d5c7b86b8bd68625a685ee7f8732dd3d06f0",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-129-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-05/look-129-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 185068,
+        "sha256": "ebde204331ef477a9449874233e545e3eb86b67299bddb2a076ac62ab6149ec8",
         "visibility": "public"
       }
     }
