@@ -31191,6 +31191,138 @@
       "notes": [
         "第 5 格可见鞋头与系带，第 3 格补充鞋侧轮廓。"
       ]
+    },
+    {
+      "name": "灰蓝绿翻领工装衬衫",
+      "category": "外套",
+      "subtitle": "低饱和蓝绿配方形翻盖胸袋，敞开的按扣门襟露出陶珊瑚色内搭。",
+      "description": "第 3 格可见尖翻领、单侧翻盖胸袋、外露按扣和袖口。主图补全的内门襟、被头发挡住的肩线及织面细纹为设计推演。",
+      "color_name": "灰蓝绿",
+      "color_hex": "#39545D",
+      "design_material": "轻薄、低反光的细织面观感",
+      "notes": [
+        "单侧方形翻盖胸袋",
+        "尖翻领与按扣门襟",
+        "落在髋侧的直衣身"
+      ],
+      "product_id": "look-128-piece-01",
+      "appearances": [
+        {
+          "look_id": 128,
+          "piece_index": 1,
+          "reference_asset_id": "look-128-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-128-piece-01-r1",
+        "file": "assets/products/look-128/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 62362,
+        "sha256": "53facc3b8cd67f4ff96e9f964f690261b50afac00aea2fcba4d93f2128fbd340",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "陶珊瑚色圆领短袖 T 恤",
+      "category": "上装",
+      "subtitle": "陶珊瑚色素面沿圆领包边展开，衣摆收进裤腰。",
+      "description": "第 9 格可见陶珊瑚色圆领和素面前身。主图里被外衫遮住的肩线、袖长和接缝，以及塞进裤腰的下摆，均为设计推演。",
+      "color_name": "陶珊瑚色",
+      "color_hex": "#A66257",
+      "design_material": "细密、柔哑的针织观感",
+      "notes": [
+        "同色圆领包边",
+        "素面前身",
+        "短袖"
+      ],
+      "product_id": "look-128-piece-02",
+      "appearances": [
+        {
+          "look_id": 128,
+          "piece_index": 2,
+          "reference_asset_id": "look-128-female-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-128-piece-02-r1",
+        "file": "assets/products/look-128/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 57030,
+        "sha256": "7232874b0972c01058c1b0fcbb56709f8c6c1e9cd12e785dcad857ac123bd70a",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "烟褐高腰压线直筒九分裤",
+      "category": "下装",
+      "subtitle": "烟褐长腿沿压线落到踝上，裤脚留出低帮鞋口。",
+      "description": "主图按第 6 格中的直筒裤型、裤长与压线制作。斜插袋口、腰头扣合与车线细节为设计推演。",
+      "color_name": "烟褐",
+      "color_hex": "#4F443D",
+      "design_material": "微有垂坠、低反光的细织面观感",
+      "notes": [
+        "高腰平整正面",
+        "双腿各一道压线",
+        "直筒九分裤脚"
+      ],
+      "product_id": "look-128-piece-03",
+      "appearances": [
+        {
+          "look_id": 128,
+          "piece_index": 3,
+          "reference_asset_id": "look-128-female-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-128-piece-03-r1",
+        "file": "assets/products/look-128/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 48558,
+        "sha256": "3c7c097ac321e9f729fbfa07570bd6e30ef1dc08283546fb0684f12a28c21d82",
+        "visibility": "public"
+      }
+    },
+    {
+      "name": "粉笔白暖灰低帮系带鞋",
+      "category": "鞋履",
+      "subtitle": "粉笔白鞋面接暖灰后跟，浅胶色薄底沿鞋边围合。",
+      "description": "主图沿用第 8 格可见的鞋型、暖灰后跟和浅棕鞋底。鞋面拼接细线和鞋口内侧为设计推演。",
+      "color_name": "粉笔白与暖灰",
+      "color_hex": "#DBD4C4",
+      "design_material": "平滑鞋面与哑光鞋底的观感",
+      "notes": [
+        "粉笔白低帮鞋面",
+        "暖灰后跟拼片",
+        "浅胶色薄底"
+      ],
+      "product_id": "look-128-piece-04",
+      "appearances": [
+        {
+          "look_id": 128,
+          "piece_index": 4,
+          "reference_asset_id": "look-128-female-01-v2-r1",
+          "shot_index": 8
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-128-piece-04-r1",
+        "file": "assets/products/look-128/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 60104,
+        "sha256": "64227d531b4d725b620955fa8b4878e9452af54cf8ac85b65ee5ebc507381026",
+        "visibility": "public"
+      }
     }
   ]
 }

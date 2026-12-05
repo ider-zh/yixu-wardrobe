@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-05-01",
+  "publish_date": "2026-12-05",
+  "published_at": "2026-12-05T08:06:01+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海青浦 · 虹桥国家会展中心",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-05T08:01:02+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.shanghai.gov.cn/nw17239/20261201/b17c91a2f8d74b2786f7a6f09360f290.html",
+        "published_at": "2026-11-30",
+        "summary": "上海市商务委的观展指南列明，上海国际汽车零配件展 12 月 2 日至 5 日在青浦国家会展中心举行，12 月 5 日开放至 15:00。"
+      },
+      {
+        "url": "https://automechanika-shanghai.hk.messefrankfurt.com/shanghai/en/press/press-releases/2026/AMS26_OR.html",
+        "published_at": "2026-12-01",
+        "summary": "法兰克福展览的开幕公告介绍本届展会的汽车用品与改装、轮胎轮毂等展区，写真据此演绎在玻璃展廊观看轮毂样件的片段。"
+      },
+      {
+        "url": "https://www.whowhatwear.com/what-to-buy-now",
+        "published_at": "2026-11-30",
+        "summary": "Who What Wear 的当周原创服饰编辑提及轻松轮廓的工装夹克与卡其绿色调，本套以低饱和蓝绿的薄工装衬衫回应工装层叠。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-05",
+      "checked_at": "2026-12-05T08:01:02+08:00",
+      "summary": "中国天气网上海区县预报显示，12 月 5 日青浦白天阴、最高 26℃，夜间小雨、最低 17℃，南风小于 3 级。",
+      "styling_reason": "展场以内廊步行为主，薄工装衬衫敞穿在圆领短袖外，方便在室内增减。直筒九分裤和低帮平底系带鞋适合长距离步行。"
+    }
+  },
+  "looks": [
+    {
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "title": "虹桥·轮影入廊",
+      "category": "机能街头",
+      "season": "冬季",
+      "description": "灰蓝绿工装衬衫敞穿在陶珊瑚色圆领上，烟褐九分裤露出粉笔白低帮鞋。转身时，衣摆沿着玻璃上的轮影扬起。",
+      "mood": "从玻璃长廊走进会展中心，停下来看轮辐，再回头招呼同伴。",
+      "scene": "灵感来自青浦国家会展中心举行的上海国际汽车零配件展。写真以钢框落地窗、金属轮毂样件和阴天的散射光演绎看展途中。",
+      "tags": [
+        "上海青浦",
+        "国家会展中心",
+        "工装衬衫",
+        "九分裤",
+        "低帮系带鞋"
+      ],
+      "palette": [
+        "#39545D",
+        "#A66257",
+        "#4F443D",
+        "#DBD4C4"
+      ],
+      "details": [
+        "尖翻领与翻盖袋勾勒上身，陶珊瑚色内搭从敞开的门襟露出。",
+        "直筒裤落到踝上，白鞋与浅胶色底在转身时从裤脚下显出来。"
+      ],
+      "edition": "v2",
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿玻璃廊走来",
+          "emotion": "闭唇微笑，目光落向观者",
+          "pose": "朝镜头迈步，双臂自然摆动",
+          "framing": "正面全身，前鞋完整，后鞋部分被前腿遮住"
+        },
+        {
+          "index": 2,
+          "title": "贴近看轮辐",
+          "emotion": "神情专注，视线跟着轮辐",
+          "pose": "向前探身，一手支在展台边缘",
+          "framing": "侧前方中景，翻领与前襟入镜"
+        },
+        {
+          "index": 3,
+          "title": "举手打招呼",
+          "emotion": "露齿笑，直视观者",
+          "pose": "抬手挥掌，肩膀自然放松",
+          "framing": "腰部以上，胸袋与外衫门襟清晰"
+        },
+        {
+          "index": 4,
+          "title": "指给同伴看",
+          "emotion": "俏皮侧头，带浅笑望向观者",
+          "pose": "站在展架旁，抬一只手指向轮辐",
+          "framing": "正面全身，双鞋完整"
+        },
+        {
+          "index": 5,
+          "title": "笑得仰起头",
+          "emotion": "张口大笑，朝向观者",
+          "pose": "微微仰头，一手轻搭在领口下方",
+          "framing": "胸部近景，领口与肩线入镜"
+        },
+        {
+          "index": 6,
+          "title": "门边理袖口",
+          "emotion": "收起笑意，平视观者",
+          "pose": "在门旁站稳，一手轻理另一侧袖口",
+          "framing": "正面全身，裤脚和双鞋完整"
+        },
+        {
+          "index": 7,
+          "title": "抬掌接光",
+          "emotion": "微张嘴，惊讶地向上看",
+          "pose": "抬起手掌，顺着视线看灯影",
+          "framing": "大腿以上，外衫衣摆可见"
+        },
+        {
+          "index": 8,
+          "title": "回身迈步",
+          "emotion": "露齿笑着回望观者",
+          "pose": "侧身迈步时回头，衣摆和长发随动作扬起",
+          "framing": "侧前方全身，双鞋轮廓完整"
+        },
+        {
+          "index": 9,
+          "title": "在门旁拨开头发",
+          "emotion": "神情沉静，带浅笑平视观者",
+          "pose": "抬手将发丝拨到耳侧",
+          "framing": "腰部以上，陶珊瑚色圆领和前身可见"
+        }
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "灰蓝绿翻领工装衬衫"
+        },
+        {
+          "role": "上装",
+          "name": "陶珊瑚色圆领短袖 T 恤"
+        },
+        {
+          "role": "下装",
+          "name": "烟褐高腰压线直筒九分裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "粉笔白暖灰低帮系带鞋"
+        }
+      ],
+      "id": 128,
+      "asset": {
+        "asset_id": "look-128-female-01-v2-r1",
+        "file": "assets/looks/2026-12-05/look-128-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1026,
+        "height": 1539,
+        "bytes": 201072,
+        "sha256": "4124297b02f772e9eaa2791468fd2987873ac7508d65dc07ba7a9567eba758cd",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 6
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-128-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-05/look-128-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 125134,
+        "sha256": "163d252fa11cec7d46f36cfa0f4a318044ffa732adcc97be4334aa87f50696e9",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 128
+}
