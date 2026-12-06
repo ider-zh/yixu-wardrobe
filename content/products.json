@@ -31519,6 +31519,243 @@
       "notes": [
         "写真第 3 格可见鞋面和系带轮廓，第 9 格补充侧边比例。"
       ]
+    },
+    {
+      "product_id": "look-130-piece-01",
+      "name": "金盏黄薄连帽外套",
+      "category": "外套",
+      "subtitle": "帽领沿敞开的拉链落下，松紧袖口收住宽松袖管。",
+      "description": "主图以第 5 格可见的穿着轮廓和配色为依据。帽内收边和侧袋走线按可见衣形推演。",
+      "color_name": "金盏黄",
+      "color_hex": "#AF843C",
+      "design_material": "轻薄哑光织物观感",
+      "notes": [
+        "连帽与全长拉链",
+        "松紧袖口",
+        "及胯直摆"
+      ],
+      "appearances": [
+        {
+          "look_id": 130,
+          "piece_index": 1,
+          "reference_asset_id": "look-130-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-130-piece-01-r1",
+        "file": "assets/products/look-130/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 81630,
+        "sha256": "b238628ce9150c1b337c5636746bc940b8488791686db9de03d199c838256ace",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "帽领与门襟",
+          "caption": "近看帽领顺着门襟折下的轮廓，拉链齿与帽缘收边为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-130-piece-01-detail-r1",
+            "file": "assets/products/look-130/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 128626,
+            "sha256": "5277606563ab791fe24529ffa050ea8b45fa44ca95e646298de4a2ab0ce56a1e",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-130-piece-02",
+      "name": "暖象牙白圆领短袖 T 恤",
+      "category": "上装",
+      "subtitle": "暖白圆领提亮面部，衣身下缘收入半裙腰头。",
+      "description": "主图以第 5 格可见的穿着轮廓和配色为依据。袖长和写真中被裙腰遮住的下摆按基础版型推演。",
+      "color_name": "暖象牙白",
+      "color_hex": "#E5DAC9",
+      "design_material": "柔软细密的针织观感",
+      "notes": [
+        "细罗纹圆领",
+        "素色短袖",
+        "直身轮廓"
+      ],
+      "appearances": [
+        {
+          "look_id": 130,
+          "piece_index": 2,
+          "reference_asset_id": "look-130-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-130-piece-02-r1",
+        "file": "assets/products/look-130/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 31978,
+        "sha256": "aa899a7aa2fb7747255af52245e52ff4b5a63dd413d8cb7b2de2fbb6334a90f1",
+        "visibility": "public"
+      }
+    },
+    {
+      "product_id": "look-130-piece-03",
+      "name": "深橄榄绿贴袋 A 字半裙",
+      "category": "下装",
+      "subtitle": "深橄榄绿裙身沿中缝向下展开，两只方贴袋留在胯侧。",
+      "description": "主图以第 8 格可见的穿着轮廓和配色为依据。腰袢细节与边缘针脚按成片能辨认的轮廓推演。",
+      "color_name": "深橄榄绿",
+      "color_hex": "#474730",
+      "design_material": "哑光紧密织物观感",
+      "notes": [
+        "中长 A 字裙摆",
+        "前中明线",
+        "方形贴袋"
+      ],
+      "appearances": [
+        {
+          "look_id": 130,
+          "piece_index": 3,
+          "reference_asset_id": "look-130-female-01-v2-r1",
+          "shot_index": 8
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-130-piece-03-r1",
+        "file": "assets/products/look-130/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 55040,
+        "sha256": "d1188b7b7e66af065920f6c7cace7e49058540d8d45be9af8bc778f07c4a835e",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "前中线与方贴袋",
+          "caption": "并看前中线与两侧方贴袋，腰袢、袋口收边和针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-130-piece-03-detail-r1",
+            "file": "assets/products/look-130/piece-03-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 197752,
+            "sha256": "6b1bdd0e04b5a80d80df5056f4fab252a1732cd82949a974c5af0923003fd7d8",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-130-piece-04",
+      "name": "米白焦糖胶底低帮系带鞋",
+      "category": "鞋履",
+      "subtitle": "米白拼接鞋面配浅焦糖色外底，转身时能看清低帮轮廓。",
+      "description": "主图以第 4 格可见的穿着轮廓和配色为依据。鞋面拼接细线、鞋孔和鞋口收边按可见轮廓推演。",
+      "color_name": "米白与浅焦糖",
+      "color_hex": "#DDD0B5",
+      "design_material": "哑光鞋面与胶色外底观感",
+      "notes": [
+        "米白低帮",
+        "同色鞋带与圆鞋头",
+        "浅焦糖色外底"
+      ],
+      "appearances": [
+        {
+          "look_id": 130,
+          "piece_index": 4,
+          "reference_asset_id": "look-130-female-01-v2-r1",
+          "shot_index": 4
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-130-piece-04-r1",
+        "file": "assets/products/look-130/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 107074,
+        "sha256": "8b1d1eed43d802ec886544bc0708ba9170def04a2baba660edbc3604b49dfce6",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "鞋带与浅胶色底边",
+          "caption": "从前上方看系带与鞋头，拼片、鞋孔与针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-130-piece-04-detail-r1",
+            "file": "assets/products/look-130/piece-04-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 178254,
+            "sha256": "eb9d7c2419ea540bea5cd8df0deda3ea6fc359dfd93a59f7d626493d52fb3351",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-130-piece-05",
+      "name": "梅褐色织带斜挎包",
+      "category": "包袋",
+      "subtitle": "宽织带从肩头斜落，圆角小包贴近胯侧。",
+      "description": "主图以第 4 格可见的穿着轮廓和配色为依据。带长调节件、拉链头和包面缝线按可见轮廓推演。",
+      "color_name": "梅褐色",
+      "color_hex": "#504047",
+      "design_material": "哑光织物与宽织带观感",
+      "notes": [
+        "圆角矩形包身",
+        "同色宽肩带",
+        "顶部拉链"
+      ],
+      "appearances": [
+        {
+          "look_id": 130,
+          "piece_index": 5,
+          "reference_asset_id": "look-130-female-01-v2-r1",
+          "shot_index": 4
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-130-piece-05-r1",
+        "file": "assets/products/look-130/piece-05-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 181788,
+        "sha256": "bc7ea116df39c24217c30bacc5b44ff2dd420acca11d214961dba738864fc938",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "包口拉链与织带",
+          "caption": "近看包口与宽织带相接处，拉链头和连接处缝线为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-130-piece-05-detail-r1",
+            "file": "assets/products/look-130/piece-05-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 270316,
+            "sha256": "ea7b2a4243c94d9ef4433f62c49558edaf2df2d466c5c0e667b6e9da0d24c83b",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }

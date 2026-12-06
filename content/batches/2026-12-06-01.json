@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-01",
+  "publish_date": "2026-12-06",
+  "published_at": "2026-12-06T08:08:01+08:00",
+  "cover_look_id": 130,
+  "timezone": "Asia/Shanghai",
+  "title": "上海徐汇 · 上海植物园",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-06T08:01:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34604708",
+        "published_at": "2026-12-01",
+        "summary": "上海植物园公告列明，12 月 6 日 13:00 至 14:30 在植物大楼科普教室与四季花卉温室开展南非酢浆草鉴赏活动。"
+      },
+      {
+        "url": "https://www.shobserver.com/sgh/detail?id=4106627",
+        "published_at": "2026-12-05",
+        "summary": "绿色上海记录了近期回暖期间上海冬季花草的物候变化，为本套的温室观察选题提供本地背景。"
+      },
+      {
+        "url": "https://www.shobserver.com/sgh/detail?id=4106612",
+        "published_at": "2026-12-05",
+        "summary": "上海市老年医学中心在近期回暖的健康科普中介绍了便于随温差增减的薄层穿法。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-06",
+      "checked_at": "2026-12-06T08:01:00+08:00",
+      "summary": "中国天气网 05:30 发布的徐汇预报显示，白天小雨、最高 27℃、北风小于 3 级，夜间小雨、最低 17℃、东北风小于 3 级。",
+      "styling_reason": "以温室和有顶通道为动线，在短袖外敞穿薄连帽外套，配便于步行的低帮包脚鞋。"
+    }
+  },
+  "looks": [
+    {
+      "id": 130,
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "title": "徐汇·雨后温室",
+      "category": "机能街头",
+      "season": "冬季",
+      "description": "金盏黄薄外套敞穿在暖白圆领上，深橄榄绿 A 字裙下露出浅焦糖鞋底。梅褐色小包贴着裙侧，沿湿漉漉的花架通道走来。",
+      "mood": "走进温室先低头辨叶，发现一朵粉花便抬头招呼同伴，离开时回身挥手。",
+      "scene": "灵感来自上海植物园当天的南非酢浆草导赏。写真演绎了阴雨午后走过湿砖，在玻璃温室的盆栽旁停步观察的片段。",
+      "tags": [
+        "上海徐汇",
+        "上海植物园",
+        "温室赏花",
+        "连帽外套",
+        "A 字半裙"
+      ],
+      "palette": [
+        "#AF843C",
+        "#E5DAC9",
+        "#474730",
+        "#DDD0B5",
+        "#504047"
+      ],
+      "details": [
+        "短袖外搭轻薄连帽外套，敞开的门襟便于在温室内外增减。",
+        "双贴袋收住裙身上段的轮廓，裙摆在转身时展开。包脚低帮鞋便于园内步行。"
+      ],
+      "edition": "v2",
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿花架走来",
+          "emotion": "露齿笑，望向观者",
+          "pose": "朝镜头迈步，双臂自然摆动",
+          "framing": "正面全身，双鞋入镜"
+        },
+        {
+          "index": 2,
+          "title": "俯身辨叶",
+          "emotion": "神情专注，低头看叶面",
+          "pose": "俯身沿盆栽边缘细看",
+          "framing": "侧前方中景，帽领与肩线可见"
+        },
+        {
+          "index": 3,
+          "title": "发现一朵小花",
+          "emotion": "扬眉微张唇，直视观者",
+          "pose": "抬手指向下方粉花",
+          "framing": "腰部以上，花盆位于画面右下"
+        },
+        {
+          "index": 4,
+          "title": "绕过湿砖",
+          "emotion": "抿嘴含笑，侧身回望观者",
+          "pose": "跨步绕开湿砖，裙摆向后摆动",
+          "framing": "侧面全身，双鞋完整，斜挎包外侧可见"
+        },
+        {
+          "index": 5,
+          "title": "笑开了",
+          "emotion": "张口大笑，望向观者",
+          "pose": "双手握住敞开的外套门襟",
+          "framing": "半身，圆领与松紧袖口可见"
+        },
+        {
+          "index": 6,
+          "title": "迎面挥手",
+          "emotion": "露齿笑，直视观者",
+          "pose": "边走边抬右掌打招呼",
+          "framing": "正面全身，双鞋入镜"
+        },
+        {
+          "index": 7,
+          "title": "拉住肩带",
+          "emotion": "侧头含笑，目光落向观者",
+          "pose": "一手轻拉斜挎包肩带",
+          "framing": "腰部以上，肩带与包口局部可见"
+        },
+        {
+          "index": 8,
+          "title": "在花台边停步",
+          "emotion": "神情沉静，转向花台",
+          "pose": "收步站稳，双臂放松",
+          "framing": "全身，双鞋和裙身正中明线完整"
+        },
+        {
+          "index": 9,
+          "title": "回头道别",
+          "emotion": "浅笑，平视观者",
+          "pose": "抬起左掌轻轻挥手",
+          "framing": "胸部近景，帽领与斜挎肩带入镜"
+        }
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "金盏黄薄连帽外套"
+        },
+        {
+          "role": "上装",
+          "name": "暖象牙白圆领短袖 T 恤"
+        },
+        {
+          "role": "下装",
+          "name": "深橄榄绿贴袋 A 字半裙"
+        },
+        {
+          "role": "鞋履",
+          "name": "米白焦糖胶底低帮系带鞋"
+        },
+        {
+          "role": "包袋",
+          "name": "梅褐色织带斜挎包"
+        }
+      ],
+      "asset": {
+        "asset_id": "look-130-female-01-v2-r1",
+        "file": "assets/looks/2026-12-06/look-130-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1026,
+        "height": 1539,
+        "bytes": 274620,
+        "sha256": "1e5e042251c1aae2f713eb6dffc5825d8acd7dd6ae0b37ead87b5160f80ada98",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 1
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-130-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-06/look-130-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 265444,
+        "sha256": "d01c8e45ec205d98fc4dfbb4bf91d37b53bd5e4082ec57cd382a1dfc607917f3",
+        "visibility": "public"
+      }
+    }
+  ]
+}
