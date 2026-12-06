@@ -31756,6 +31756,170 @@
           }
         }
       ]
+    },
+    {
+      "product_id": "look-131-piece-01",
+      "name": "灰绿薄立领拉链外套",
+      "category": "外套",
+      "subtitle": "沿廊走时，敞开的一层灰绿。",
+      "description": "低立领接深色拉链边，斜袋和收拢的袖口让衣身轮廓更清楚。主图的拉链头与袋口细节为设计演绎。",
+      "color_name": "灰绿",
+      "color_hex": "#59605A",
+      "design_material": "轻薄哑光梭织感，视觉设计描述",
+      "notes": [
+        "矮立领，开襟露出暖白圆领。",
+        "斜插袋和松紧袖口在上身转动时可见。"
+      ],
+      "asset": {
+        "asset_id": "product-look-131-piece-01-r1",
+        "file": "assets/products/look-131/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 56772,
+        "sha256": "d6b9ff5186289d102ec16043f23c0a1ca24d86e27e6e19bd3ea3a77aecb9507a",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "立领与拉链边",
+          "caption": "近看低立领、深色拉链带与肩部的微皱。原写真未显示领内接缝和拉链齿结构，近景包含设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-131-piece-01-detail-r1",
+            "file": "assets/products/look-131/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 97120,
+            "sha256": "274b8622ff89e4c75c6da1d64327c8cb96d220bb9e28e17f6e2d52190bbc616a",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 131,
+          "piece_index": 1,
+          "reference_asset_id": "look-131-male-01-v2-r1",
+          "shot_index": 2
+        }
+      ]
+    },
+    {
+      "product_id": "look-131-piece-02",
+      "name": "暖白圆领短袖",
+      "category": "上装",
+      "subtitle": "从敞襟之间露出一线暖白。",
+      "description": "素色圆领与平直衣摆拉开外套和长裤的明暗。袖长、袖口与肩部结构在写真中被遮挡，主图按素色短袖做设计演绎。",
+      "color_name": "暖白",
+      "color_hex": "#E1DDD5",
+      "design_material": "柔和细针织感，视觉设计描述",
+      "notes": [
+        "圆领贴合颈根。",
+        "平直下摆自然落在裤腰外。"
+      ],
+      "asset": {
+        "asset_id": "product-look-131-piece-02-r1",
+        "file": "assets/products/look-131/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 60960,
+        "sha256": "544174374f04ee2f8ca4b70e2891d0d9d4948d7acca87913be1fc5eaca90dec1",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 131,
+          "piece_index": 2,
+          "reference_asset_id": "look-131-male-01-v2-r1",
+          "shot_index": 3
+        }
+      ]
+    },
+    {
+      "product_id": "look-131-piece-03",
+      "name": "墨蓝直筒九分裤",
+      "category": "下装",
+      "subtitle": "墨蓝裤线停在鞋帮上方。",
+      "description": "墨蓝裤腿从大腿直落到脚踝，跨步时保留活动余量。写真中的腰头和门襟局部被衣摆遮住，主图所示结构为设计演绎。",
+      "color_name": "墨蓝",
+      "color_hex": "#242A3B",
+      "design_material": "轻薄平整梭织感，视觉设计描述",
+      "notes": [
+        "裤腿直落，脚踝处留出鞋帮。",
+        "斜口袋、平腰头和素净裤脚组成平整正面。"
+      ],
+      "asset": {
+        "asset_id": "product-look-131-piece-03-r1",
+        "file": "assets/products/look-131/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 22796,
+        "sha256": "f5647ac5f74485818c4163490df52091d5c3edec12d77f22c3c9534b46dbdde0",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 131,
+          "piece_index": 3,
+          "reference_asset_id": "look-131-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ]
+    },
+    {
+      "product_id": "look-131-piece-04",
+      "name": "雾灰拼色低帮系带鞋",
+      "category": "鞋履",
+      "subtitle": "一双沿雨后廊道慢走的灰白鞋。",
+      "description": "暖白系带衔接浅灰鞋头包边，浅色中底下露出深灰外底边。产品图的网面织纹、针脚与可见鞋底边缘为设计演绎。",
+      "color_name": "雾灰拼暖白",
+      "color_hex": "#B8B5AF",
+      "design_material": "网面感鞋面与哑光拼片，视觉设计描述",
+      "notes": [
+        "低帮圆头，灰白拼色。",
+        "浅色中底和深灰外底边让鞋底层次可辨。"
+      ],
+      "asset": {
+        "asset_id": "product-look-131-piece-04-r1",
+        "file": "assets/products/look-131/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 80788,
+        "sha256": "fe69c0fdee0d61dbbee385797c3f80ab4c6bf0eabbcce3d181a5215734d79ec8",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "鞋头拼片与系带",
+          "caption": "聚焦灰色鞋头包边、浅色鞋带与中底侧缘。网孔、针脚及外底纹理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-131-piece-04-detail-r1",
+            "file": "assets/products/look-131/piece-04-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 186550,
+            "sha256": "3e60a3dd0b1f02c04e9af56feef8937298c0b65801ddad9ff4b497eff4d041cb",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 131,
+          "piece_index": 4,
+          "reference_asset_id": "look-131-male-01-v2-r1",
+          "shot_index": 4
+        }
+      ]
     }
   ]
 }

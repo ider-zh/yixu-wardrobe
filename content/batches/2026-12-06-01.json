@@ -27,6 +27,16 @@
         "url": "https://www.shobserver.com/sgh/detail?id=4106612",
         "published_at": "2026-12-05",
         "summary": "上海市老年医学中心在近期回暖的健康科普中介绍了便于随温差增减的薄层穿法。"
+      },
+      {
+        "url": "https://jtw.sh.gov.cn/xwfb2/20261203/8d82d27f236844e5adb8c0f242b21aed.html",
+        "published_at": "2026-12-03",
+        "summary": "上海市交通委公布 12 月 6 日上海马拉松路线及交通调整，比赛时段为 06:45 至 13:30，路线经过中山南二路。"
+      },
+      {
+        "url": "https://www.chinanews.com/ty/2026/12-04/10742689.shtml",
+        "published_at": "2026-12-04",
+        "summary": "中新网在赛前发布会报道中确认赛事终点调整到中山南二路。周行远写真演绎在徐家汇体育公园的赛道管制区外与朋友会合。"
       }
     ],
     "weather": {
@@ -177,6 +187,144 @@
         "height": 1536,
         "bytes": 265444,
         "sha256": "d01c8e45ec205d98fc4dfbb4bf91d37b53bd5e4082ec57cd382a1dfc607917f3",
+        "visibility": "public"
+      }
+    },
+    {
+      "title": "徐汇·赛后等你",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "灰绿色薄外套敞开在暖白短袖外，墨蓝直筒裤落到浅灰拼色鞋边。雨后地面的冷灰色，让这一套轻薄的层次更分明。",
+      "tags": [
+        "上海徐汇",
+        "上海马拉松",
+        "灰绿",
+        "薄立领外套",
+        "低帮步行鞋"
+      ],
+      "mood": "沿场馆外廊走近，认出朋友就抬手。绕过矮台，在柱旁指一指会合的方向，碰个拳再一起往前走。",
+      "scene": "取材于 12 月 6 日上海马拉松终点附近的亲友会合动线，写真演绎徐家汇体育公园赛道管制区外的雨后廊下。当天徐汇预报 17–27℃、有小雨。薄外套敞穿在短袖外，适合步行和短暂停留。",
+      "palette": [
+        "#59605A",
+        "#E1DDD5",
+        "#242A3B",
+        "#B8B5AF"
+      ],
+      "details": [
+        "低立领与深色拉链收住灰绿色外层的边缘，暖白圆领从敞襟中露出。",
+        "裤腿直落到脚踝，跨上矮台时能看清灰白鞋面的色块和深灰外底边。"
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "灰绿薄立领拉链外套"
+        },
+        {
+          "role": "上装",
+          "name": "暖白圆领短袖"
+        },
+        {
+          "role": "下装",
+          "name": "墨蓝直筒九分裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "雾灰拼色低帮系带鞋"
+        }
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿廊走近",
+          "emotion": "看向观者，闭唇浅笑",
+          "pose": "踏步走近，双臂自然摆动",
+          "framing": "正面全身，后脚部分被前腿挡住"
+        },
+        {
+          "index": 2,
+          "title": "听见廊外动静",
+          "emotion": "嘴唇微张，头和视线一起转向侧前方",
+          "pose": "一手拢住敞开的外套前襟",
+          "framing": "胸腰近景，细看立领与拉链"
+        },
+        {
+          "index": 3,
+          "title": "认出你了",
+          "emotion": "直视观者露齿笑",
+          "pose": "抬起右手招呼，左手插袋",
+          "framing": "腰上，暖白短袖衣身从敞襟露出"
+        },
+        {
+          "index": 4,
+          "title": "跨上矮台",
+          "emotion": "低头专注于落脚位置",
+          "pose": "前脚踏上矮台，后脚留在下方",
+          "framing": "侧面全身，双鞋完整"
+        },
+        {
+          "index": 5,
+          "title": "忍不住笑出声",
+          "emotion": "朝观者张口大笑",
+          "pose": "肩背舒展，一手自然停在腹前",
+          "framing": "腰上，短立领与内搭圆领同框"
+        },
+        {
+          "index": 6,
+          "title": "会合点在这边",
+          "emotion": "看向观者，笑着示意",
+          "pose": "立在柱旁，一手摊掌指向廊下",
+          "framing": "全身，裤脚和双鞋完整"
+        },
+        {
+          "index": 7,
+          "title": "朝赛道轻拍两下",
+          "emotion": "目光朝侧前方，闭唇含笑",
+          "pose": "双手抬到胸前轻拍",
+          "framing": "半身，露出收拢的外套袖口"
+        },
+        {
+          "index": 8,
+          "title": "来碰个拳",
+          "emotion": "直视观者，抿嘴轻笑",
+          "pose": "一手伸拳，另一手插袋",
+          "framing": "近全身，前鞋贴画面下缘"
+        },
+        {
+          "index": 9,
+          "title": "并肩走出廊下",
+          "emotion": "看向观者露齿笑",
+          "pose": "交错迈步，双臂随步伐摆动",
+          "framing": "三分之四全身，双鞋完整"
+        }
+      ],
+      "id": 131,
+      "model_id": "male-01",
+      "model_only": true,
+      "edition": "v2",
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "asset": {
+        "asset_id": "look-131-male-01-v2-r1",
+        "file": "assets/looks/2026-12-06/look-131-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 192096,
+        "sha256": "6305e7a2c5588cd1ac71d66198864b7114aa6ece0c33c8f50f2b5a0e135c5eb4",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 6
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-131-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-06/look-131-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 179768,
+        "sha256": "fe3b3984b28dc8e88219b8286d4df30252037942f41ec744017d908bcaf9d754",
         "visibility": "public"
       }
     }
