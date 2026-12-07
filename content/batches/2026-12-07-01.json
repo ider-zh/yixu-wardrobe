@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-07-01",
+  "publish_date": "2026-12-07",
+  "published_at": "2026-12-07T08:07:02+08:00",
+  "cover_look_id": 132,
+  "timezone": "Asia/Shanghai",
+  "title": "上海静安 · 久光百货",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-07T08:02:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.jingan.gov.cn/rmtzx/003001/20261119/8a39a511-6596-449d-b128-c44f407d593a.html",
+        "published_at": "2026-11-19",
+        "summary": "静安区融媒体中心记录了久光百货三楼中庭的童话纹样展陈，展期为 11 月 19 日至 12 月 20 日，取材于自然插画。"
+      },
+      {
+        "url": "https://www.shio.gov.cn/TrueCMS/shxwbgs/ywts/content/63787c08-3b1d-4722-8385-790b18e0eb9a.html",
+        "published_at": "2026-12-02",
+        "summary": "上海市政府新闻办网站刊载的现场走访记录显示，久光百货参与了 12 月 1 日起的服装鞋帽等品类岁末商圈活动。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-07",
+      "checked_at": "2026-12-07T08:02:00+08:00",
+      "summary": "中国天气网 12 月 6 日 18:00 发布的静安分区预报显示，7 日白天阴，最高 21℃，夜间小雨，最低 10℃，昼夜北风均小于 3 级。",
+      "styling_reason": "白天短程步行后进入室内，薄短外套敞穿在细针织衫外，搭配垂坠长裤和闭口低跟鞋。"
+    }
+  },
+  "looks": [
+    {
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "title": "静安·纸叶之间",
+      "category": "轻雅日常",
+      "season": "冬季",
+      "description": "芥末橄榄色翻领短外套敞开，杏粉细针织衫在大翻领之间露出来。深巧克力色宽裤管摆动时，莓红玛丽珍鞋的细横带从裤脚下闪过。",
+      "mood": "穿过玻璃门，俯身看纸叶的薄边。她抬手指向高处，又在石柱边停下，回头笑着向同伴招手。",
+      "scene": "取材于上海静安久光百货当日展出的童话纹样。写真以纸艺枝叶、木台和奶油色拱门演绎从南京西路入室观展的片段。",
+      "tags": [
+        "上海静安",
+        "南京西路",
+        "冬日展陈",
+        "短外套",
+        "玛丽珍鞋"
+      ],
+      "palette": [
+        "#766742",
+        "#C6A298",
+        "#3E302A",
+        "#66312F"
+      ],
+      "details": [
+        "短外套的圆角贴袋落在胯侧，杏粉细竖纹从敞开的门襟和袖口露出。",
+        "宽直裤脚停在细横带上方，抬步时能看到圆鞋头与低方跟。"
+      ],
+      "edition": "v2",
+      "shots": [
+        {
+          "index": 1,
+          "title": "走过玻璃门",
+          "emotion": "正视观者，露齿笑",
+          "pose": "迎面迈步，双手随步幅摆动",
+          "framing": "正面全身，后脚部分被裤腿挡住"
+        },
+        {
+          "index": 2,
+          "title": "俯看纸叶",
+          "emotion": "垂眼专注，嘴唇微张",
+          "pose": "俯身轻触纸叶，另一手扶木台边沿",
+          "framing": "侧前方中景，针织袖口和外套翻领可见"
+        },
+        {
+          "index": 3,
+          "title": "指给你看",
+          "emotion": "抬眉张唇，惊喜地望着观者",
+          "pose": "抬手指向侧边的纸艺枝叶",
+          "framing": "腰上中景，杏粉圆领露出"
+        },
+        {
+          "index": 4,
+          "title": "拱门下回眸",
+          "emotion": "闭唇含笑，回望观者",
+          "pose": "横过拱廊，一脚向后抬起",
+          "framing": "侧面全身，前后脚入镜"
+        },
+        {
+          "index": 5,
+          "title": "被一句话逗笑",
+          "emotion": "眯眼张口大笑，望向观者",
+          "pose": "放松双肩，抬起下巴",
+          "framing": "腰上近景，针织领口与细竖纹清楚"
+        },
+        {
+          "index": 6,
+          "title": "在矮凳边理裤脚",
+          "emotion": "低头凝神",
+          "pose": "坐下俯身，双手捏起垂落的裤脚",
+          "framing": "斜前方全身，双鞋及细横带完整可见"
+        },
+        {
+          "index": 7,
+          "title": "石柱旁停步",
+          "emotion": "神情沉静，直视观者",
+          "pose": "靠柱抱臂，一脚斜跨到另一脚前",
+          "framing": "全身，裤腿与圆头鞋入镜"
+        },
+        {
+          "index": 8,
+          "title": "抬掌打招呼",
+          "emotion": "抬眉露齿笑，直视观者",
+          "pose": "侧头并举起手掌",
+          "framing": "腰上中景，外套大翻领、圆角贴袋和细罗纹袖口可见"
+        },
+        {
+          "index": 9,
+          "title": "在门边道别",
+          "emotion": "偏头浅笑，望向观者",
+          "pose": "停在玻璃门边，抬手轻扶边框",
+          "framing": "正面全身，宽直裤管和双鞋入镜"
+        }
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "芥末橄榄色大翻领短外套"
+        },
+        {
+          "role": "上装",
+          "name": "杏粉色圆领细罗纹针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "深巧克力色前褶宽直长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "深莓红圆头玛丽珍鞋"
+        }
+      ],
+      "id": 132,
+      "asset": {
+        "asset_id": "look-132-female-01-v2-r1",
+        "file": "assets/looks/2026-12-07/look-132-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 218660,
+        "sha256": "ed17cd300a3e1ded722cc781231beec371a15ad227177ccd40bfa426a7172006",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 9
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-132-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-07/look-132-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 156706,
+        "sha256": "4c0705ffb0747951fbf3f20d4e988cc25f41a03dc1423af002a453d6a1156666",
+        "visibility": "public"
+      }
+    }
+  ]
+}

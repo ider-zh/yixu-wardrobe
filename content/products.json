@@ -31920,6 +31920,156 @@
           "shot_index": 4
         }
       ]
+    },
+    {
+      "product_id": "look-132-piece-01",
+      "name": "芥末橄榄色大翻领短外套",
+      "category": "外套",
+      "subtitle": "大翻领向两侧敞开，两只圆角贴袋压住衣摆。",
+      "description": "正面平铺图依据第 8 格的大翻领与圆角贴袋，并参照第 4、9 格确认袖长和及胯衣摆。领内可见处与局部车线为设计推演。",
+      "color_name": "芥末橄榄色",
+      "color_hex": "#857440",
+      "design_material": "哑光细密平织",
+      "notes": [
+        "箱型齐胯衣摆",
+        "尖角大翻领",
+        "双圆角贴袋"
+      ],
+      "appearances": [
+        {
+          "look_id": 132,
+          "piece_index": 1,
+          "reference_asset_id": "look-132-female-01-v2-r1",
+          "shot_index": 8
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-132-piece-01-r1",
+        "file": "assets/products/look-132/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 85526,
+        "sha256": "2e319136aad4c11e190b1df54f51eb0edd68dd76ed76efdd636c3866df9ea254",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "圆角贴袋与双道走线",
+          "caption": "近看平直袋口、圆角袋底与贴袋边缘。写真可辨贴袋轮廓，双道走线和局部纹理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-132-piece-01-pocket-r1",
+            "file": "assets/products/look-132/piece-01-pocket-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 316520,
+            "sha256": "c2f9e756f5559e58007fabba27765e95a9c40d902ed5c4a2a1677714510abaad",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-132-piece-02",
+      "name": "杏粉色圆领细罗纹针织衫",
+      "category": "上装",
+      "subtitle": "杏粉细竖纹从敞襟之间露出，圆领贴近颈根。",
+      "description": "主图依据第 5 格可见的圆领、杏粉色和细罗纹，第 6、8 格的腕部用来核对长袖。被外套和裤腰遮住的袖形、领后内侧与下摆收边为设计推演。",
+      "color_name": "杏粉色",
+      "color_hex": "#CBA99F",
+      "design_material": "细密纵向罗纹针织",
+      "notes": [
+        "贴颈圆领",
+        "连续细竖罗纹",
+        "长袖"
+      ],
+      "appearances": [
+        {
+          "look_id": 132,
+          "piece_index": 2,
+          "reference_asset_id": "look-132-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-132-piece-02-r1",
+        "file": "assets/products/look-132/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 181346,
+        "sha256": "6fa5aedc773b5f2530c44f6498363d0982a90e620309322f4985d29816a98650",
+        "visibility": "public"
+      }
+    },
+    {
+      "product_id": "look-132-piece-03",
+      "name": "深巧克力色前褶宽直长裤",
+      "category": "下装",
+      "subtitle": "高腰收住裤身上沿，前褶沿宽直裤管垂落。",
+      "description": "主图依第 9 格可见的腰线、前褶和裤筒轮廓绘制，外套遮挡的腰头及闭合处为设计推演。",
+      "color_name": "深巧克力色",
+      "color_hex": "#3E302A",
+      "design_material": "哑光垂坠平织",
+      "notes": [
+        "高腰",
+        "左右各一道前褶",
+        "宽直全长裤筒"
+      ],
+      "appearances": [
+        {
+          "look_id": 132,
+          "piece_index": 3,
+          "reference_asset_id": "look-132-female-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-132-piece-03-r1",
+        "file": "assets/products/look-132/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 79598,
+        "sha256": "f4b502c6a85c3c6e80e3d106f3d65bc46333bf67c391095ed0a5eac32762cf6a",
+        "visibility": "public"
+      }
+    },
+    {
+      "product_id": "look-132-piece-04",
+      "name": "深莓红圆头玛丽珍鞋",
+      "category": "鞋履",
+      "subtitle": "细横带从圆鞋头后方跨过脚背，配深色低方跟。",
+      "description": "主图以第 6 格为参考呈现圆头、细横带和低方跟，鞋口内侧与线迹为设计推演。",
+      "color_name": "深莓红",
+      "color_hex": "#66312F",
+      "design_material": "微亮平滑鞋面",
+      "notes": [
+        "圆头",
+        "细横带和银色小扣",
+        "深色低方跟"
+      ],
+      "appearances": [
+        {
+          "look_id": 132,
+          "piece_index": 4,
+          "reference_asset_id": "look-132-female-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-132-piece-04-r1",
+        "file": "assets/products/look-132/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 37772,
+        "sha256": "c4442db22e28b1f0cf2a84319c5dcd241299f319f7904e0a733118c0d681771e",
+        "visibility": "public"
+      }
     }
   ]
 }
