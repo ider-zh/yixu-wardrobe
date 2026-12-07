@@ -22,6 +22,16 @@
         "url": "https://www.shio.gov.cn/TrueCMS/shxwbgs/ywts/content/63787c08-3b1d-4722-8385-790b18e0eb9a.html",
         "published_at": "2026-12-02",
         "summary": "上海市政府新闻办网站刊载的现场走访记录显示，久光百货参与了 12 月 1 日起的服装鞋帽等品类岁末商圈活动。"
+      },
+      {
+        "url": "https://swfc-shanghai.com/up_pdf/1795704383_97761.pdf#page=2",
+        "published_at": "2026-11-26",
+        "summary": "上海环球金融中心公布一楼办公大厅的巡乐雪境美陈从 11 月 23 日延续至 12 月 25 日，访客可试弹现场数码钢琴。"
+      },
+      {
+        "url": "https://www.51ldb.com/shsldb/ms/content/01a21188f2c6c001000066d533acd97d.html",
+        "published_at": "2026-11-25",
+        "summary": "劳动报报道大厅里的落雪树、水晶球与访客钢琴，印证了展期和室内参观动线。"
       }
     ],
     "weather": {
@@ -167,6 +177,144 @@
         "height": 1536,
         "bytes": 156706,
         "sha256": "4c0705ffb0747951fbf3f20d4e988cc25f41a03dc1423af002a453d6a1156666",
+        "visibility": "public"
+      }
+    },
+    {
+      "title": "陆家嘴·试一段旋律",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "烟茄紫无领大衣敞在烟青色针织 Polo 外，暖灰褶裤垂到深咖踝靴。走过玻璃门时能看见大衣的直线，坐到琴边，开领的青色便成了近景。",
+      "tags": [
+        "上海浦东",
+        "巡乐雪境",
+        "烟茄紫",
+        "无领大衣",
+        "切尔西靴"
+      ],
+      "mood": "在玻璃门内碰面，看到大厅的钢琴便走过去试一个音。笑过以后起身，让同伴再看一眼玻璃球。",
+      "scene": "取材于上海环球金融中心一楼大厅的「巡乐雪境」冬季美陈。落雪树、水晶球和访客可试弹的钢琴串起这一套写真。12 月 7 日浦东预报 12–22℃，白天阴，夜间小雨，北风小于 3 级。午间短程步行入内，敞穿大衣和长袖针织。",
+      "palette": [
+        "#362B34",
+        "#3C5150",
+        "#746B60",
+        "#45342D"
+      ],
+      "details": [
+        "无领直襟、单颗深色扣与大腿中部的衣摆，给开领针织衫留出连贯的色块。",
+        "单褶裤沿直线落在深咖踝靴上，侧身迈步能看清靴帮的松紧片与低跟。"
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "烟茄紫无领大衣"
+        },
+        {
+          "role": "上装",
+          "name": "烟青色开领长袖针织 Polo 衫"
+        },
+        {
+          "role": "下装",
+          "name": "暖灰单褶直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "深咖圆杏头切尔西踝靴"
+        }
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "穿过玻璃门",
+          "emotion": "平视前方，神情专注",
+          "pose": "向前迈步，双臂交替摆动",
+          "framing": "正面全身，前脚落地，后靴部分遮挡"
+        },
+        {
+          "index": 2,
+          "title": "原来你在这儿",
+          "emotion": "看向观者，眉毛抬起，惊喜微张口",
+          "pose": "转向收步，摊开一只手掌",
+          "framing": "三分之四全身，双靴落在画面内"
+        },
+        {
+          "index": 3,
+          "title": "先打个招呼",
+          "emotion": "直视观者露齿笑",
+          "pose": "一只手轻拢大衣敞襟",
+          "framing": "腰上，针织开领与无领直襟同框"
+        },
+        {
+          "index": 4,
+          "title": "转身去看琴",
+          "emotion": "头和视线一起转向钢琴",
+          "pose": "侧身迈步，外套随腿摆动",
+          "framing": "侧面全身，可见裤褶、双靴和侧面松紧片"
+        },
+        {
+          "index": 5,
+          "title": "试这个音？",
+          "emotion": "朝观者微张嘴，带着一点询问",
+          "pose": "坐在琴凳，手停在琴键上",
+          "framing": "三分之四坐姿，见开领与弯屈时的裤褶"
+        },
+        {
+          "index": 6,
+          "title": "听琴声落下",
+          "emotion": "专注看琴键，神情收静",
+          "pose": "侧坐抬手按键",
+          "framing": "侧面中景，肩背和袖口随坐姿自然落下"
+        },
+        {
+          "index": 7,
+          "title": "一开口就笑了",
+          "emotion": "看向观者张口大笑",
+          "pose": "坐在凳边，双手自然落在膝前",
+          "framing": "中景，敞开的衣襟露出烟青色针织"
+        },
+        {
+          "index": 8,
+          "title": "从琴凳旁走出",
+          "emotion": "看向观者，闭唇浅笑",
+          "pose": "离开琴凳，放松摆臂走向前方",
+          "framing": "全身，双靴与地面留在画面里"
+        },
+        {
+          "index": 9,
+          "title": "再看一眼雪景",
+          "emotion": "看向观者，轻轻微笑",
+          "pose": "在水晶球旁伸手示意",
+          "framing": "腰上，近看无领襟线和深色扣"
+        }
+      ],
+      "id": 133,
+      "model_id": "male-01",
+      "model_only": true,
+      "edition": "v2",
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "asset": {
+        "asset_id": "look-133-male-01-v2-r1",
+        "file": "assets/looks/2026-12-07/look-133-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 261562,
+        "sha256": "e13db021423b49a52680ddf919e3d0c960dd687ff6d138b23371de5fc23262f9",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 2
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-133-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-07/look-133-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 181472,
+        "sha256": "2cd2ae6f75442f78e39dd8e07da9010c0b8cb8a5d7402437f8e159acbf52b5f3",
         "visibility": "public"
       }
     }
