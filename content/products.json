@@ -32216,6 +32216,105 @@
           "shot_index": 4
         }
       ]
+    },
+    {
+      "product_id": "look-134-piece-01",
+      "name": "暗油青三粒扣翻领大衣",
+      "category": "外套",
+      "subtitle": "翻驳领向两侧打开，低位嵌线袋顺着及大腿的衣摆落下。",
+      "description": "展示翻驳领、三粒扣、低位双嵌线袋与前摆。主图补全了写真中分开露出的门襟扣合方式与袖口，细部为设计推演。",
+      "color_name": "暗油青",
+      "color_hex": "#233639",
+      "design_material": "细密哑光毛呢观感",
+      "notes": [
+        "三粒深色扣",
+        "翻驳领",
+        "低位嵌线袋"
+      ],
+      "appearances": [
+        {
+          "look_id": 134,
+          "piece_index": 1,
+          "reference_asset_id": "look-134-female-01-v2-r1",
+          "shot_index": 4
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-134-piece-01-r1",
+        "file": "assets/products/look-134/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 113528,
+        "sha256": "815d5a77b921f5231e6f2af573dac42ee121866dcd1a980c10f8a66d426bc12b",
+        "visibility": "public"
+      }
+    },
+    {
+      "product_id": "look-134-piece-02",
+      "name": "莓红圆领细罗纹连衣裙",
+      "category": "连衣裙",
+      "subtitle": "细竖罗纹沿着裙身垂到膝下，圆领从外套之间露出。",
+      "description": "以写真中的莓红色、细罗纹圆领与及膝以下直身裙摆为依据。大衣遮挡的肩线、袖型、袖口和腰身为设计推演。",
+      "color_name": "莓红",
+      "color_hex": "#67383D",
+      "design_material": "细罗纹针织观感",
+      "notes": [
+        "细竖罗纹",
+        "圆领",
+        "膝下裙摆"
+      ],
+      "appearances": [
+        {
+          "look_id": 134,
+          "piece_index": 2,
+          "reference_asset_id": "look-134-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-134-piece-02-r1",
+        "file": "assets/products/look-134/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 103054,
+        "sha256": "613ac0d166a52c0eb1e2dff402a7520021a62cbca326a23fa88525c8e0467f06",
+        "visibility": "public"
+      }
+    },
+    {
+      "product_id": "look-134-piece-03",
+      "name": "黑色圆头粗跟长靴",
+      "category": "鞋履",
+      "subtitle": "靴筒衔接长裙下摆，圆头和低粗跟在侧跨步时清晰可见。",
+      "description": "以写真可见的黑色长靴外轮廓、圆头与宽跟为依据；靴口收边、侧面拼线和表面细纹为设计推演。",
+      "color_name": "黑色",
+      "color_hex": "#29282A",
+      "design_material": "平滑微光鞋面观感",
+      "notes": [
+        "圆头",
+        "近膝靴筒",
+        "低粗跟"
+      ],
+      "appearances": [
+        {
+          "look_id": 134,
+          "piece_index": 3,
+          "reference_asset_id": "look-134-female-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-134-piece-03-r1",
+        "file": "assets/products/look-134/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 53516,
+        "sha256": "44b902a0143ad08f2f52085bed0f5d47bb3961187ae7b53401b0fec4250404c7",
+        "visibility": "public"
+      }
     }
   ]
 }

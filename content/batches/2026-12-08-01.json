@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-08-01",
+  "publish_date": "2026-12-08",
+  "published_at": "2026-12-08T08:07:43+08:00",
+  "cover_look_id": 134,
+  "timezone": "Asia/Shanghai",
+  "title": "上海黄浦 · 人民广场",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-08T08:03:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://whlyj.sh.gov.cn/yshd/20260820/7b05214f7fbb419a9f37039111cff3d5.html",
+        "published_at": "2026-08-20",
+        "summary": "上海市文化和旅游局公布上海大剧院演出季，《剧院魅影》四十周年上海告别季从 9 月 29 日演至 12 月 27 日。"
+      },
+      {
+        "url": "https://shanghaiconcerts.com/concerts/phantom-of-the-opera-40th-shanghai-farewell",
+        "published_at": "2026-12-01",
+        "summary": "上海乐历 12 月 1 日核对演出季安排，记录大剧场演期与周二至周四平日晚场。"
+      },
+      {
+        "url": "https://www.motianlun.cn/show-detail/show-detail/69fd97aeb180810001e5568d?showId=69fd97aeb180810001e5568d",
+        "published_at": "2026-12-08",
+        "summary": "票务平台 12 月 8 日查询结果列出上海大剧院大剧场当日起的场次窗口。页面未标发布日期，此处日期为查询日。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-08",
+      "checked_at": "2026-12-08T08:03:00+08:00",
+      "summary": "中国天气网 12 月 8 日 05:30 发布的黄浦分区预报为昼夜小雨，最高 11℃、最低 8℃，北风小于 3 级。",
+      "styling_reason": "雨中短程步行后进剧院，选挺括大衣叠穿针织连衣裙，配闭口低粗跟长靴，进门厅可敞开大衣。"
+    }
+  },
+  "looks": [
+    {
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "title": "人民广场·雨夜赴剧院",
+      "category": "轻雅日常",
+      "season": "冬季",
+      "description": "暗油青大衣敞着，莓红细罗纹连衣裙垂到膝下。黑色圆头长靴接住裙摆，沾了雨的石地映出门厅的琥珀色灯光。",
+      "mood": "拐进雨棚时伸手试了试雨，见同伴还在柱旁，便笑着小跑过去。进门后，她抹去领边的雨珠，在石凳上抬手招呼。",
+      "scene": "取材于上海黄浦人民广场的上海大剧院及《剧院魅影》四十周年上海告别季。写真以雨棚、湿石地面与暖光玻璃门厅演绎演出前的短程步行。",
+      "tags": [
+        "上海黄浦",
+        "人民广场",
+        "雨天看剧",
+        "长大衣",
+        "针织裙",
+        "长靴"
+      ],
+      "palette": [
+        "#233639",
+        "#67383D",
+        "#29282A",
+        "#C29C70"
+      ],
+      "details": [
+        "大衣翻驳领与低位嵌线袋保持线条利落，莓红圆领与细竖纹从敞襟之间露出。",
+        "裙摆落到膝下，侧跨一步时露出黑色长靴的圆头与低粗跟。"
+      ],
+      "edition": "v2",
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿雨棚走来",
+          "emotion": "看向观者露齿笑",
+          "pose": "沿湿石地面迎面迈步，手臂随步幅摆动",
+          "framing": "全身，后靴被前腿部分遮挡"
+        },
+        {
+          "index": 2,
+          "title": "伸手接雨",
+          "emotion": "抬眉微张唇，惊讶地看向观者",
+          "pose": "一手向外翻掌接雨",
+          "framing": "三分之二身，翻驳领与大衣门襟可见"
+        },
+        {
+          "index": 3,
+          "title": "小跑过石柱",
+          "emotion": "眼睛弯起，望向观者张口大笑",
+          "pose": "屈肘跑向檐下，衣摆随步幅打开",
+          "framing": "全身，双靴完整"
+        },
+        {
+          "index": 4,
+          "title": "推门进厅",
+          "emotion": "闭唇侧看，神情平静",
+          "pose": "单手推开玻璃门",
+          "framing": "中全身，翻领、嵌线袋与前摆可见"
+        },
+        {
+          "index": 5,
+          "title": "在暖光里站定",
+          "emotion": "直视观者，自然露齿笑",
+          "pose": "停步站定，手臂放松垂落",
+          "framing": "正面全身，三层轮廓和双靴完整"
+        },
+        {
+          "index": 6,
+          "title": "抹去领边雨珠",
+          "emotion": "低头凝神",
+          "pose": "用指尖轻拂翻领边缘",
+          "framing": "腰上近景，发顶、雨珠和罗纹领口可见"
+        },
+        {
+          "index": 7,
+          "title": "坐下向你招手",
+          "emotion": "闭唇含笑，直视观者",
+          "pose": "坐在石凳上抬掌问候",
+          "framing": "正面全身，双靴完整"
+        },
+        {
+          "index": 8,
+          "title": "经过长廊回头",
+          "emotion": "回眸看向观者，露齿轻笑",
+          "pose": "转身行进时从肩后回望",
+          "framing": "侧后方中景，大衣随转身摆动"
+        },
+        {
+          "index": 9,
+          "title": "朝座席方向转步",
+          "emotion": "闭唇看向观者，神情沉静",
+          "pose": "侧跨一步，带动裙摆与大衣下沿",
+          "framing": "侧前方全身，双靴、圆鞋头与宽跟完整"
+        }
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "暗油青三粒扣翻领大衣"
+        },
+        {
+          "role": "连衣裙",
+          "name": "莓红圆领细罗纹连衣裙"
+        },
+        {
+          "role": "鞋履",
+          "name": "黑色圆头粗跟长靴"
+        }
+      ],
+      "id": 134,
+      "asset": {
+        "asset_id": "look-134-female-01-v2-r1",
+        "file": "assets/looks/2026-12-08/look-134-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 225302,
+        "sha256": "0caa52c5106968bb131c33ef5411267420b70707af82a0a195cffd0e0131167f",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-134-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-08/look-134-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 200192,
+        "sha256": "6ca2ae7f4567b106daa84c582b65bc239b04a0264df60582d690c51e24555ccd",
+        "visibility": "public"
+      }
+    }
+  ]
+}
