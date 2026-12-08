@@ -27,6 +27,21 @@
         "url": "https://www.motianlun.cn/show-detail/show-detail/69fd97aeb180810001e5568d?showId=69fd97aeb180810001e5568d",
         "published_at": "2026-12-08",
         "summary": "票务平台 12 月 8 日查询结果列出上海大剧院大剧场当日起的场次窗口。页面未标发布日期，此处日期为查询日。"
+      },
+      {
+        "url": "https://www1.meet-in-shanghai.net/cn/news/qingxi-water-forest-has-become-popular-and-miracle-garden-is-open-for-free-the-weekly-cultural-and-tourism-lifestyle-shanghai-mini-tour-guide-is-here%E2%86%92-130970/",
+        "published_at": "2026-12-07",
+        "summary": "乐游上海文旅指南列出曲水园第五届寒兰展持续至 12 月 13 日，展出七十余盆寒兰及寒兰盆景。"
+      },
+      {
+        "url": "https://w.hmlan.com/video/item-36364.htm",
+        "published_at": "2026-12-07",
+        "summary": "兰花资讯作者小鹤在《微兰闻》第 210 期报道曲水园寒兰展。12 月 8 日访问时显示发布于约 22 小时前。"
+      },
+      {
+        "url": "https://m.itouchtv.cn/article/719e4d244d4553531352444c8feafb8c",
+        "published_at": "2026-12-03",
+        "summary": "绿色青浦记者在同园得月轩报道同期书画展和到场观众，作为园内日间游览的独立现场资料。"
       }
     ],
     "weather": {
@@ -169,6 +184,144 @@
         "height": 1536,
         "bytes": 200192,
         "sha256": "6ca2ae7f4567b106daa84c582b65bc239b04a0264df60582d690c51e24555ccd",
+        "visibility": "public"
+      }
+    },
+    {
+      "title": "青浦·廊下看寒兰",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "赭棕短夹克敞穿在浅灰白罗纹针织衫外，墨蓝直筒裤落在黑色系带鞋上。廊里停步看兰，短衣摆和直裤线在湿石板的反光里很清楚。",
+      "tags": [
+        "上海青浦",
+        "曲水园",
+        "寒兰展",
+        "赭棕短夹克",
+        "黑色德比鞋"
+      ],
+      "mood": "沿廊走到兰盆前，认出迎面来的同伴。跨过低门槛，坐下问他先看哪一盆，等他一句话逗笑了才起身。",
+      "scene": "取材于上海青浦曲水园第五届寒兰展。12 月 8 日青浦预报 7–14℃、昼夜小雨、北风小于 3 级。把步行动线放在带顶廊下，外层选短夹克，内搭细罗纹针织，过低门槛时放慢步幅。",
+      "palette": [
+        "#7E6442",
+        "#C4BDB0",
+        "#232A35",
+        "#202225"
+      ],
+      "details": [
+        "赭棕短夹克的尖领和斜插袋围住浅灰白针织，敞开的拉链让细罗纹从圆领连到下摆。",
+        "墨蓝裤腿自然盖在黑色低跟系带鞋上，侧身跨阶时露出鞋头、鞋帮和鞋底轮廓。"
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "赭棕尖领拉链短夹克"
+        },
+        {
+          "role": "上装",
+          "name": "浅灰白圆领细罗纹针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "墨蓝平前直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "黑色圆头系带德比鞋"
+        }
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿廊进来",
+          "emotion": "低头看前方石板，神情专注",
+          "pose": "往前走，前脚鞋底抬起，双臂自然摆动",
+          "framing": "正向全身，后鞋被前腿遮住一部分"
+        },
+        {
+          "index": 2,
+          "title": "碰见熟人",
+          "emotion": "认出迎面的人，抬眉微张嘴",
+          "pose": "停步转向观者，两脚分开落地，双手自然垂下",
+          "framing": "三分之四全身，双鞋完整入镜"
+        },
+        {
+          "index": 3,
+          "title": "拢一下衣襟",
+          "emotion": "看向观者露齿笑",
+          "pose": "一只手轻拢敞开的夹克衣襟",
+          "framing": "腰上，圆领、罗纹和翻领同框"
+        },
+        {
+          "index": 4,
+          "title": "跨过低门槛",
+          "emotion": "头眼朝向台阶，留意落脚",
+          "pose": "侧身跨阶，一脚踩在高一级石面，另一脚仍在下方",
+          "framing": "侧面全身，双鞋完整可见"
+        },
+        {
+          "index": 5,
+          "title": "先看这盆？",
+          "emotion": "抬眉看向观者，微张嘴询问",
+          "pose": "坐在长凳上，摊开手掌指向兰盆",
+          "framing": "坐姿中景，可见袖口、夹克衣摆和裤腿弯折"
+        },
+        {
+          "index": 6,
+          "title": "细看兰叶",
+          "emotion": "头与目光都转向兰叶，安静专注",
+          "pose": "站在兰架前，双手落在身侧",
+          "framing": "三分之四中景，夹克短下摆与内搭同框"
+        },
+        {
+          "index": 7,
+          "title": "在廊下笑开",
+          "emotion": "看向观者张口大笑",
+          "pose": "站直放下双手，肩背自然舒展",
+          "framing": "腰上，可看清圆领及针织纹理"
+        },
+        {
+          "index": 8,
+          "title": "沿廊走回来",
+          "emotion": "看向观者闭唇浅笑",
+          "pose": "迎面稳步向前，一脚在前，一脚跟进",
+          "framing": "正面全身，双鞋和湿石板同时可见"
+        },
+        {
+          "index": 9,
+          "title": "请你再看一眼",
+          "emotion": "看向观者，嘴角轻扬",
+          "pose": "侧身抬起手掌，示意身旁的兰盆",
+          "framing": "三分之四中景，保留翻领和斜插袋位置"
+        }
+      ],
+      "id": 135,
+      "model_id": "male-01",
+      "model_only": true,
+      "edition": "v2",
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "asset": {
+        "asset_id": "look-135-male-01-v2-r1",
+        "file": "assets/looks/2026-12-08/look-135-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 265598,
+        "sha256": "ba9abd20168137f35ca799a6a401efd73a2818b77fbeb3d938c34a15137e06a9",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 2
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-135-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-08/look-135-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 271646,
+        "sha256": "110ca9019c830ace51b643cdece859dd5d5124cf911b106217ed25e820ad6520",
         "visibility": "public"
       }
     }

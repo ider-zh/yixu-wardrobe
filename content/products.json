@@ -32315,6 +32315,148 @@
         "sha256": "44b902a0143ad08f2f52085bed0f5d47bb3961187ae7b53401b0fec4250404c7",
         "visibility": "public"
       }
+    },
+    {
+      "product_id": "look-135-piece-01",
+      "name": "赭棕尖领拉链短夹克",
+      "category": "外套",
+      "subtitle": "短衣摆与斜插袋",
+      "description": "第 6 格可见小尖领、银色中线拉链、斜插袋和直下摆。主图以合襟呈现全貌，领后内侧与完整袖口为设计推演。",
+      "color_name": "烟草赭棕",
+      "color_hex": "#7E6442",
+      "design_material": "夹克外层呈哑光细纹。",
+      "notes": [
+        "正面用拉链连起领口与短衣摆。斜插袋的位置以原写真为准。"
+      ],
+      "asset": {
+        "asset_id": "product-look-135-piece-01-r1",
+        "file": "assets/products/look-135/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 98292,
+        "sha256": "d15059fd53396c27d9b4f77041f0d1b3dea9b620bb81388f7cec30aaa9519c61",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "斜插袋与直下摆",
+          "caption": "第 6 格可见斜插袋、直下摆与银色拉链。近看图中的袋口和下摆针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-135-piece-01-detail-r1",
+            "file": "assets/products/look-135/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 425870,
+            "sha256": "b31a33025b8e207dfb81fced4c050654c27cefd0d127a223a260349b42b9ed47",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 135,
+          "piece_index": 1,
+          "reference_asset_id": "look-135-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ]
+    },
+    {
+      "product_id": "look-135-piece-02",
+      "name": "浅灰白圆领细罗纹针织衫",
+      "category": "上装",
+      "subtitle": "细罗纹从圆领垂至下摆",
+      "description": "第 7 格可见窄圆领、细密纵向罗纹与同色下摆。主图的肩袖接缝、袖形、袖口和领后收边为设计推演。",
+      "color_name": "浅灰白",
+      "color_hex": "#C4BDB0",
+      "design_material": "针织表面呈细纵向罗纹。",
+      "notes": [
+        "浅灰白从敞开的夹克中露出，圆领贴着颈线。"
+      ],
+      "asset": {
+        "asset_id": "product-look-135-piece-02-r1",
+        "file": "assets/products/look-135/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 191880,
+        "sha256": "ab3994e1184e26d74600fbe8c0555dee0c9e4910091eb88280e610512d81708c",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 135,
+          "piece_index": 2,
+          "reference_asset_id": "look-135-male-01-v2-r1",
+          "shot_index": 7
+        }
+      ]
+    },
+    {
+      "product_id": "look-135-piece-03",
+      "name": "墨蓝平前直筒长裤",
+      "category": "下装",
+      "subtitle": "墨蓝直筒裤腿",
+      "description": "第 2 格可见平整前片、直垂裤腿和无翻边裤口。裤腰与门襟多被上衣遮挡，主图的腰袢、闭合结构与插袋开口为设计推演。",
+      "color_name": "墨蓝",
+      "color_hex": "#232A35",
+      "design_material": "裤面呈低光泽织物质感。",
+      "notes": [
+        "裤脚平落在鞋面。站姿能看到外侧与前片的直线。"
+      ],
+      "asset": {
+        "asset_id": "product-look-135-piece-03-r1",
+        "file": "assets/products/look-135/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 58542,
+        "sha256": "6d6266fa39777174e1c157d6be035b8e025611c23a2db704a1df53cc85d69c6a",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 135,
+          "piece_index": 3,
+          "reference_asset_id": "look-135-male-01-v2-r1",
+          "shot_index": 2
+        }
+      ]
+    },
+    {
+      "product_id": "look-135-piece-04",
+      "name": "黑色圆头系带德比鞋",
+      "category": "鞋履",
+      "subtitle": "圆头、系带与低跟围边",
+      "description": "第 4 格可看见双鞋的圆头、系带和低跟鞋底。鞋口内缘与系带孔排布在写真中未完整可辨，主图按可见鞋型推演。",
+      "color_name": "黑色",
+      "color_hex": "#202225",
+      "design_material": "鞋面呈低光泽、细微皮纹。",
+      "notes": [
+        "从低台阶侧面可以看清鞋头和低跟轮廓。"
+      ],
+      "asset": {
+        "asset_id": "product-look-135-piece-04-r1",
+        "file": "assets/products/look-135/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 48016,
+        "sha256": "ff50b4f7ac5b14e1720121e3b86a1447cfaaa6eb467aebaf72eae6c41b423d80",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 135,
+          "piece_index": 4,
+          "reference_asset_id": "look-135-male-01-v2-r1",
+          "shot_index": 4
+        }
+      ]
     }
   ]
 }
