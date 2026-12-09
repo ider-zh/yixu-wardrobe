@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-09-01",
+  "publish_date": "2026-12-09",
+  "published_at": "2026-12-09T00:07:13.335+00:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海徐汇 · 武康路看展",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-09T08:03:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34611078",
+        "published_at": "2026-12-03",
+        "summary": "澎湃新闻「上海书评」采访翟永明，并记录她在武康路 E.SCAPE 艺术空间展览现场。"
+      },
+      {
+        "url": "https://www1.meet-in-shanghai.net/cn/news/new-arrival-the-last-big-exhibition-of-the-year-is-here-486457/",
+        "published_at": "2026-12-02",
+        "summary": "上海市文旅推广网在年末新展指南中列出武康路画展《渐次展开的意象》，展至 12 月 9 日。"
+      },
+      {
+        "url": "https://www.arthots.com/article/%E6%96%B0%E5%B1%95%E9%A2%84%E5%91%8A-%E7%BF%9F%E6%B0%B8%E6%98%8E%E4%B8%8A%E6%B5%B7%E9%A6%96%E5%9C%BA%E7%BB%98%E7%94%BB%E4%B8%AA%E5%B1%95-%E6%B8%90%E6%AC%A1%E5%B1%95%E5%BC%80%E7%9A%84%E6%84%8F%E8%B1%A1-11%E6%9C%8810%E6%97%A5%E5%8D%B3%E5%B0%86%E5%90%AF%E5%B9%95",
+        "published_at": "2026-11-09",
+        "summary": "联合出品方白夜谭的预告确认展期为 11 月 10 日至 12 月 9 日，地址为武康路 40 弄 3 号，呈现翟永明五个绘画系列。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-09",
+      "checked_at": "2026-12-09T08:03:00+08:00",
+      "summary": "中国天气网 12 月 9 日 05:30 徐汇分区预报：白天阴，10℃，北风小于 3 级；夜间阴，5℃，西北风小于 3 级。",
+      "styling_reason": "从弄堂短程步行看展，用轻绗缝短外套叠穿高领针织，进展厅可敞襟，平稳的低跟踝靴适合街巷和门槛。"
+    }
+  },
+  "looks": [
+    {
+      "id": 136,
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "model_only": false,
+      "title": "武康路·画展闭幕日",
+      "category": "轻雅日常",
+      "season": "冬季",
+      "description": "雾蓝夹克上的窄竖绗线顺着敞襟落到胯边，浅燕麦色贴近颈口，炭紫直筒裤盖过深咖踝靴的靴口。",
+      "mood": "她跨过弄堂门槛，认出站在门边的同伴，挥手后转身笑起来。看过画，她在石凳边伸手招呼，又回身指了指门口。",
+      "scene": "取材于上海徐汇武康路 E.SCAPE 艺术空间的翟永明个展《渐次展开的意象》闭幕日。写真以砖墙弄堂、门框和安静的浅色展厅演绎看展动线。",
+      "tags": [
+        "上海徐汇",
+        "武康路",
+        "日间看展",
+        "绗缝夹克",
+        "直筒长裤",
+        "低跟踝靴"
+      ],
+      "palette": [
+        "#626D85",
+        "#C4B6A1",
+        "#423B43",
+        "#3C2D28"
+      ],
+      "details": [
+        "雾蓝竖向绗线与燕麦色针织的细罗纹同向，在领口和袖口各露一层。",
+        "炭紫长裤留出平直裤脚，迈过门槛时可看清靴头和低跟。"
+      ],
+      "edition": "v2",
+      "shots": [
+        {
+          "index": 1,
+          "title": "跨进门框",
+          "emotion": "露齿笑，直视观者",
+          "pose": "从砖墙边迈过门槛，双臂自然摆动",
+          "framing": "全身，双靴可见"
+        },
+        {
+          "index": 2,
+          "title": "挥手问候",
+          "emotion": "双眉抬起，嘴唇微圆，直视观者",
+          "pose": "张开手掌向观者挥手",
+          "framing": "腰上近景"
+        },
+        {
+          "index": 3,
+          "title": "转身笑出声",
+          "emotion": "张口大笑，看向观者",
+          "pose": "侧身转步，夹克前摆扬起",
+          "framing": "全身，双靴可见"
+        },
+        {
+          "index": 4,
+          "title": "在门侧探看",
+          "emotion": "平静侧望，双唇微张",
+          "pose": "单手捏住敞开的拉链边，侧身看进展厅",
+          "framing": "侧面中景"
+        },
+        {
+          "index": 5,
+          "title": "在廊里站定",
+          "emotion": "闭唇含笑，直视观者",
+          "pose": "一手插入夹克口袋，两脚错开站定",
+          "framing": "全身，内搭、裤线与双靴可见"
+        },
+        {
+          "index": 6,
+          "title": "拨开额边发丝",
+          "emotion": "挑眉抿嘴，直视观者",
+          "pose": "抬手拂过鬓角",
+          "framing": "胸上近景"
+        },
+        {
+          "index": 7,
+          "title": "坐下等你",
+          "emotion": "露齿笑，直视观者",
+          "pose": "坐在石凳上，掌心朝上向观者伸手",
+          "framing": "正面全身，双靴可见"
+        },
+        {
+          "index": 8,
+          "title": "抻平袖口",
+          "emotion": "低眉专注",
+          "pose": "低头拂平夹克袖口，露出针织罗纹",
+          "framing": "腰上中景"
+        },
+        {
+          "index": 9,
+          "title": "回身指路",
+          "emotion": "回眸带笑，看向观者",
+          "pose": "背身迈步，抬掌指向门外",
+          "framing": "全身，后脚靠近画幅下沿"
+        }
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "雾蓝立领竖绗夹克"
+        },
+        {
+          "role": "上装",
+          "name": "燕麦色半高领针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "炭紫压线直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "深咖圆头低跟踝靴"
+        }
+      ],
+      "asset": {
+        "asset_id": "look-136-female-01-v2-r1",
+        "file": "assets/looks/2026-12-09/look-136-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 173710,
+        "sha256": "1c04fa35f9189add7049417605af77187458ec6a2f1b716795691705234344f4",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-136-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-09/look-136-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 125408,
+        "sha256": "9c619ad6d8e892e33978775043eb10f6597f2e94bc90c55950c3599e0552f868",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 136
+}

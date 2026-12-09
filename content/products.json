@@ -32457,6 +32457,148 @@
           "shot_index": 4
         }
       ]
+    },
+    {
+      "product_id": "look-136-piece-01",
+      "name": "雾蓝立领竖绗夹克",
+      "category": "外套",
+      "subtitle": "短立领、敞拉链与窄竖绗线",
+      "description": "第 4 格露出短立领、拉链边与竖向绗线，第 5 格可见两侧竖嵌线袋。主图的拉链闭合外观、领后收边及五金细部为设计推演。",
+      "color_name": "雾蓝",
+      "color_hex": "#626D85",
+      "design_material": "低光泽面料，竖向绗缝轻微起伏。",
+      "notes": [
+        "衣摆到胯，进展厅敞开前襟，露出浅色针织。"
+      ],
+      "asset": {
+        "asset_id": "product-look-136-piece-01-r1",
+        "file": "assets/products/look-136/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 106004,
+        "sha256": "f40d1e4c9080ccfb78bde2fd78d52170c0611720fdee86abbd25a2a7410040bc",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "短立领与竖绗线",
+          "caption": "取近景看短立领、拉链与竖向绗线。领内收边、拉片和拉链齿为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-136-piece-01-detail-r1",
+            "file": "assets/products/look-136/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1120,
+            "height": 1400,
+            "bytes": 233058,
+            "sha256": "294d813ce6565a211be72ed5720f3f32637b125746d6b78979ab31af482ede26",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 136,
+          "piece_index": 1,
+          "reference_asset_id": "look-136-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-136-piece-02",
+      "name": "燕麦色半高领针织衫",
+      "category": "上装",
+      "subtitle": "浅燕麦色细罗纹",
+      "description": "第 2 格抬手时可见半高领、细竖纹与同色罗纹袖口。肩袖接缝、全袖及下摆全宽为设计推演。",
+      "color_name": "燕麦色",
+      "color_hex": "#C4B6A1",
+      "design_material": "织面有细竖纹，表面呈柔和的毛绒感。",
+      "notes": [
+        "袖口略长于外套，半高领在开襟上方露出。"
+      ],
+      "asset": {
+        "asset_id": "product-look-136-piece-02-r1",
+        "file": "assets/products/look-136/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 171878,
+        "sha256": "727d6864dde13d0d30b0c5ccbbdbae449159830688f09e5c009e880e7ff5cf4b",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 136,
+          "piece_index": 2,
+          "reference_asset_id": "look-136-female-01-v2-r1",
+          "shot_index": 2
+        }
+      ]
+    },
+    {
+      "product_id": "look-136-piece-03",
+      "name": "炭紫压线直筒长裤",
+      "category": "下装",
+      "subtitle": "前压线落到平直裤脚",
+      "description": "第 5 格可见两条裤腿的直线和微露的中缝。裤腰大半被针织遮住，主图中的腰头与门襟为设计推演。",
+      "color_name": "炭紫",
+      "color_hex": "#423B43",
+      "design_material": "裤面低光泽，有垂感。",
+      "notes": [
+        "全长裤脚略搭靴面，站立时保持直线轮廓。"
+      ],
+      "asset": {
+        "asset_id": "product-look-136-piece-03-r1",
+        "file": "assets/products/look-136/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 57092,
+        "sha256": "08b2d2a8b7b87ca002ee4564fa178dbd01df5feb38706ee0c934e3186ce2d668",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 136,
+          "piece_index": 3,
+          "reference_asset_id": "look-136-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-136-piece-04",
+      "name": "深咖圆头低跟踝靴",
+      "category": "鞋履",
+      "subtitle": "圆靴头配低跟深色外底",
+      "description": "第 3 格转步时可见圆头、平滑鞋面和低跟。被裤口遮住的完整靴筒及靴口为设计推演。",
+      "color_name": "深咖",
+      "color_hex": "#3C2D28",
+      "design_material": "鞋面平滑，带细微光泽。",
+      "notes": [
+        "深咖鞋身接住炭紫裤脚，低跟适合短程步行。"
+      ],
+      "asset": {
+        "asset_id": "product-look-136-piece-04-r1",
+        "file": "assets/products/look-136/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 40520,
+        "sha256": "dcde0bda10afe3b88de084375de39c4266b5259888efc0461ee9f12a14e60cde",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 136,
+          "piece_index": 4,
+          "reference_asset_id": "look-136-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ]
     }
   ]
 }
