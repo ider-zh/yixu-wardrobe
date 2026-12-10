@@ -32983,6 +32983,148 @@
           "shot_index": 6
         }
       ]
+    },
+    {
+      "product_id": "look-139-piece-01",
+      "name": "焦橙尖领按扣夹克",
+      "category": "外套",
+      "subtitle": "尖领、按扣与斜插袋",
+      "description": "焦橙夹克敞穿至髋部，哑光衣面衬出银色按扣。斜插袋随手部动作显露。主图闭合展示的按扣扣面、领后走线和内缘为设计推演。",
+      "color_name": "焦橙",
+      "color_hex": "#A45F3F",
+      "design_material": "哑光细织纹，有轻微磨砂观感。",
+      "notes": [
+        "第七格收起折页时，斜插袋开口和正面按扣同时可见。"
+      ],
+      "asset": {
+        "asset_id": "product-look-139-piece-01-r1",
+        "file": "assets/products/look-139/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 172826,
+        "sha256": "638a5503a148997032c225665cdcab198541a52cd1d12e8c8543400f898ddf30",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "role": "detail",
+          "design_study": true,
+          "title": "斜插袋与下摆",
+          "caption": "斜插袋的方向和直下摆取自写真第 7 格。按扣正面和近看走线为设计推演。",
+          "asset": {
+            "asset_id": "product-look-139-piece-01-detail-r1",
+            "file": "assets/products/look-139/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 329166,
+            "sha256": "20f7dc0eaff7e58858271422c3eb0e643f66db995606efdfa266b8f227acf3b2",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 139,
+          "piece_index": 1,
+          "reference_asset_id": "look-139-male-01-v2-r1",
+          "shot_index": 7
+        }
+      ]
+    },
+    {
+      "product_id": "look-139-piece-02",
+      "name": "墨蓝细针织半高领衫",
+      "category": "上装",
+      "subtitle": "墨蓝针织与窄罗纹领",
+      "description": "半高领贴颈，细针织的墨蓝色从夹克中间露出。原写真遮住的肩袖接缝、袖口及衣摆罗纹、领后为设计推演。",
+      "color_name": "墨蓝",
+      "color_hex": "#192235",
+      "design_material": "哑光细针织，领口有窄罗纹。",
+      "notes": [
+        "第五格近景展示半高领高度以及与尖领夹克的叠穿关系。"
+      ],
+      "asset": {
+        "asset_id": "product-look-139-piece-02-r1",
+        "file": "assets/products/look-139/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 140226,
+        "sha256": "55226f2320004484439e433e3e575898c8a455efa5a2422fdc85f4d326ce1155",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 139,
+          "piece_index": 2,
+          "reference_asset_id": "look-139-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-139-piece-03",
+      "name": "岩灰平前直筒长裤",
+      "category": "下装",
+      "subtitle": "平整前片和直垂裤腿",
+      "description": "岩灰裤腿平直垂落，裤口落在系带鞋上方。写真中被上装遮住的腰头、裤袢、门襟与袋口细节为设计推演。",
+      "color_name": "岩灰",
+      "color_hex": "#505157",
+      "design_material": "低光泽细斜纹观感。",
+      "notes": [
+        "第三格正面全身能看清宽度、裤长和鞋口衔接。"
+      ],
+      "asset": {
+        "asset_id": "product-look-139-piece-03-r1",
+        "file": "assets/products/look-139/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 164956,
+        "sha256": "08a2090c440144dcc1a36d40832ca6f072dc8e34a4a83d5f6643d70f3c64cf7b",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 139,
+          "piece_index": 3,
+          "reference_asset_id": "look-139-male-01-v2-r1",
+          "shot_index": 3
+        }
+      ]
+    },
+    {
+      "product_id": "look-139-piece-04",
+      "name": "深棕圆头低帮系带鞋",
+      "category": "鞋履",
+      "subtitle": "深棕圆头与薄深色沿边",
+      "description": "圆头低帮系带鞋，鞋面呈细绒哑光，深色低底沿边贴近地面。写真遮挡的鞋口内部、部分鞋眼与侧帮和跟后接缝为设计推演。",
+      "color_name": "深棕",
+      "color_hex": "#47392F",
+      "design_material": "带细绒感的哑光鞋面。",
+      "notes": [
+        "第六格侧面行走展示前后脚的完整鞋型和低底比例。"
+      ],
+      "asset": {
+        "asset_id": "product-look-139-piece-04-r1",
+        "file": "assets/products/look-139/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 137670,
+        "sha256": "148f1648b6edf90a1dfc7723a38a15fa6dea9975e0c73198dc6d1fba459b6dbd",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 139,
+          "piece_index": 4,
+          "reference_asset_id": "look-139-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ]
     }
   ]
 }

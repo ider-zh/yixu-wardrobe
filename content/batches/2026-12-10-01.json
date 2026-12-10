@@ -180,6 +180,144 @@
         "sha256": "991c3856ab1b41798cfa5ea5c264317ff30b77b67ad64c650f4d5280d86094fe",
         "visibility": "public"
       }
+    },
+    {
+      "id": 139,
+      "model_id": "male-01",
+      "model_only": true,
+      "title": "浦东·顺着黄线走",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "焦橙按扣夹克敞穿，露出墨蓝半高领。岩灰直筒裤连着深棕低帮鞋，从龙阳路的雨棚一路走进玻璃展廊。",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "焦橙尖领按扣夹克"
+        },
+        {
+          "role": "上装",
+          "name": "墨蓝细针织半高领衫"
+        },
+        {
+          "role": "下装",
+          "name": "岩灰平前直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "深棕圆头低帮系带鞋"
+        }
+      ],
+      "tags": [
+        "上海浦东",
+        "新国际博览中心",
+        "轨道交通展",
+        "按扣夹克",
+        "冬日叠穿"
+      ],
+      "mood": "从黄线旁走来，摊开折页认路。进了玻璃门和同伴打招呼，走到展门边笑起来，随后抬手示意下一段路。",
+      "scene": "取材于 12 月 9 日至 11 日在上海新国际博览中心举办的上海国际先进轨道交通技术展。玻璃展门和导向线为写真场景演绎。12 月 10 日上海天气预报为 9–10℃、小雨、北风 3 级，户外短行用夹克和半高领叠穿，低帮系带鞋便于在展馆步行。",
+      "palette": [
+        "#A45F3F",
+        "#192235",
+        "#505157",
+        "#47392F"
+      ],
+      "details": [
+        "敞开的焦橙门襟让墨蓝半高领从颈侧延伸到胸前。",
+        "岩灰裤腿在转向时仍保留直筒轮廓，深棕鞋沿边与裤口之间只有窄窄的间隙。"
+      ],
+      "edition": "v2",
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "asset": {
+        "asset_id": "look-139-male-01-v2-r1",
+        "file": "assets/looks/2026-12-10/look-139-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 200064,
+        "sha256": "99385398a02882e21ed70231b5a02f5aaf06d354656128f7860fdfaab4526556",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-139-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-10/look-139-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 130618,
+        "sha256": "6990ae7fb82e53abfd6c99400659ae460e6c0c1df025b83e99cb763eda019f33",
+        "visibility": "public"
+      },
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿雨棚下的黄线走来",
+          "emotion": "目视前方，神情专注",
+          "pose": "双臂随步幅交替摆动，前脚伸出",
+          "framing": "全身，双鞋完整"
+        },
+        {
+          "index": 2,
+          "title": "展开折页",
+          "emotion": "低头看折页，轻轻敛眉",
+          "pose": "两手在腹前展开导览",
+          "framing": "腰上，折页与衣领同框"
+        },
+        {
+          "index": 3,
+          "title": "进门打招呼",
+          "emotion": "平视同伴露齿笑",
+          "pose": "向门内迈出一步，手自然下垂",
+          "framing": "正面全身，双鞋完整"
+        },
+        {
+          "index": 4,
+          "title": "给导览指个方向",
+          "emotion": "侧脸看向指尖旁的位置，若有所思",
+          "pose": "一手托住折页，另一手点在纸上",
+          "framing": "侧面中景，双手与折页同框"
+        },
+        {
+          "index": 5,
+          "title": "在玻璃旁听你说",
+          "emotion": "平视镜头，闭唇轻笑",
+          "pose": "稍作停顿，放松肩背",
+          "framing": "正面胸像，两层领口可见"
+        },
+        {
+          "index": 6,
+          "title": "经过玻璃展门",
+          "emotion": "头眼一起转向同伴，张口笑",
+          "pose": "迈开一步，手臂自然下垂摆动",
+          "framing": "侧向全身，双鞋完整"
+        },
+        {
+          "index": 7,
+          "title": "把折页收好",
+          "emotion": "抬眼看同伴，眉稍扬起，嘴微张",
+          "pose": "一手把折页滑入外套斜袋",
+          "framing": "三分之四中景，斜插袋可见"
+        },
+        {
+          "index": 8,
+          "title": "示意从这边走",
+          "emotion": "望向同伴，带一点笑意",
+          "pose": "站住转身，伸出一手掌心向上",
+          "framing": "全身，双鞋完整"
+        },
+        {
+          "index": 9,
+          "title": "倚着栏杆等一会",
+          "emotion": "平视同伴，神情放松",
+          "pose": "一侧前臂自然搭住横杆",
+          "framing": "半身近景，领口和袖口可见"
+        }
+      ]
     }
   ],
   "cover_look_id": 138
