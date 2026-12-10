@@ -448,6 +448,11 @@ try{
  apiCatalog=structuredClone(catalog);await navigate();await wait('document.getElementById("hero-image-0").naturalWidth>0');assert.equal(await evaluate('document.getElementById("catalog-status").textContent'),'');
  for(const look of catalog.looks.filter(item=>item.model_only)){
   const profile='#/models/'+look.model_id,detail='#look-'+look.id;
+  // Start each outfit in a fresh document so the growing catalog does not
+  // exhaust Chromium's same-document navigation budget during the sweep.
+  const fixtureSearch='?regression-model-look='+look.id;
+  await navigate(origin+'/'+fixtureSearch+'#/models');
+  await wait(`location.search===${JSON.stringify(fixtureSearch)} && document.readyState==="complete" && !document.getElementById("models-page")?.hidden`);
   const linked=catalog.products.filter(p=>p.appearances.some(a=>a.look_id===look.id));
   const exclusive=linked.filter(p=>p.appearances.every(a=>!indexedIds.has(a.look_id)));
   const tiers=[{width:390,height:844},{width:1440,height:900}];
