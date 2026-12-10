@@ -32741,6 +32741,248 @@
           "shot_index": 5
         }
       ]
+    },
+    {
+      "product_id": "look-138-piece-01",
+      "name": "深孔雀蓝宽翻领直身大衣",
+      "category": "外套",
+      "subtitle": "宽翻领与敞开的三扣前襟",
+      "description": "第 5 格跨步时，两片前襟分开，能看清中长衣摆、宽翻领和纵向深色圆扣。主图中衣装遮挡处的领内结构为设计推演。",
+      "color_name": "深孔雀蓝",
+      "color_hex": "#26383A",
+      "design_material": "表面低光泽，呈浅绒哑光织面观感。",
+      "notes": [
+        "衣摆约至膝上，敞穿时露出内搭的浅色罗纹。"
+      ],
+      "asset": {
+        "asset_id": "product-look-138-piece-01-r1",
+        "file": "assets/products/look-138/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 91888,
+        "sha256": "4c3fba1b931902525f483311395c25f7358976a92f592f53fb42475f6bb65544",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "宽翻领与上方圆扣",
+          "caption": "近看哑光织面的宽翻领与深色圆扣。领内被头发遮挡的结构为设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-138-piece-01-detail-r1",
+            "file": "assets/products/look-138/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 176030,
+            "sha256": "75883bbd6e919426d8e266c1b7a37f82aa9689c8609c11692fe5852ac2c19406",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 138,
+          "piece_index": 1,
+          "reference_asset_id": "look-138-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-138-piece-02",
+      "name": "燕麦色细罗纹半高领针织衫",
+      "category": "上装",
+      "subtitle": "浅色细罗纹沿着半高领往下走",
+      "description": "第 4 格抬手时，敞开的外套之间仍能看见半高领和纵向细罗纹。整件单品图中，肩袖接缝、袖口和被收进裤腰的下摆为设计推演。",
+      "color_name": "燕麦色",
+      "color_hex": "#C1B39C",
+      "design_material": "细罗纹针织表面，带轻微软绒感。",
+      "notes": [
+        "浅色内搭收进炭灰高腰裤，在深色大衣内侧留下一段亮色。"
+      ],
+      "asset": {
+        "asset_id": "product-look-138-piece-02-r1",
+        "file": "assets/products/look-138/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 205382,
+        "sha256": "d058cff8e1c22483f28ecdcd2b68aa791754a24c66e40a7afcdf2814cd1ce9d5",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "半高领与竖向罗纹",
+          "caption": "近看半高领的收边，以及从领口延伸至前身的细罗纹。",
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-138-piece-02-detail-r1",
+            "file": "assets/products/look-138/piece-02-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 301878,
+            "sha256": "a32fc4fe180835c1016fc2f815dc43ebadbcf9232dd80b82c4d347e45c45af93",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 138,
+          "piece_index": 2,
+          "reference_asset_id": "look-138-female-01-v2-r1",
+          "shot_index": 4
+        }
+      ]
+    },
+    {
+      "product_id": "look-138-piece-03",
+      "name": "炭灰细条灯芯绒直筒裤",
+      "category": "下装",
+      "subtitle": "细条绒纹顺着裤腿落到踝部",
+      "description": "第 7 格坐下时，膝部和小腿上的纵向绒条清楚，两条裤脚平直。主图腰头、门襟和裤袋的完整结构为设计推演。",
+      "color_name": "炭灰",
+      "color_hex": "#3D3939",
+      "design_material": "细条灯芯绒的视觉肌理，绒条随光线显出暗亮变化。",
+      "notes": [
+        "裤脚留出靴筒，坐下时能看到绒纹在膝上的折线。"
+      ],
+      "asset": {
+        "asset_id": "product-look-138-piece-03-r1",
+        "file": "assets/products/look-138/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 95006,
+        "sha256": "0b721299567161b5118d2eca7d72ccc8c3fd32656175c8889adc2d4f3d1ca440",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "腰线与细条绒纹",
+          "caption": "沿前片腰线观察纵向细绒条。写真中被大衣遮挡的裤袋开口为设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-138-piece-03-detail-r1",
+            "file": "assets/products/look-138/piece-03-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 244472,
+            "sha256": "ea392b2a438a085a06aeec89ac5bf68954f325c8b317d8aa2b865dd4d1eb1cf1",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 138,
+          "piece_index": 3,
+          "reference_asset_id": "look-138-female-01-v2-r1",
+          "shot_index": 7
+        }
+      ]
+    },
+    {
+      "product_id": "look-138-piece-04",
+      "name": "暗酒红切尔西短靴",
+      "category": "鞋履",
+      "subtitle": "杏仁靴头、同色松紧片与低跟",
+      "description": "第 5 格跨步时能看见暗酒红鞋面、近黑低跟和一侧的松紧片。主图中被裤腿遮挡的完整靴口为设计推演。",
+      "color_name": "暗酒红",
+      "color_hex": "#4B3030",
+      "design_material": "鞋面呈细腻皮面观感，深色鞋底的光泽更低。",
+      "notes": [
+        "低跟与略收的靴头轮廓适合摊位之间的短程步行。"
+      ],
+      "asset": {
+        "asset_id": "product-look-138-piece-04-r1",
+        "file": "assets/products/look-138/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 48830,
+        "sha256": "c343b6f19d318c1c18d58a0a9af60cec586b31706bc7ba1fa1676c64b02de7d2",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "同色松紧片与低跟",
+          "caption": "从侧面看暗酒红鞋身的松紧片、近黑外底和低跟。",
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-138-piece-04-detail-r1",
+            "file": "assets/products/look-138/piece-04-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 96470,
+            "sha256": "0e0f2c7fd18fa1bf443c9aa85ca33dd8e40193a513034cb79accc3d7e3affb8f",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 138,
+          "piece_index": 4,
+          "reference_asset_id": "look-138-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-138-piece-05",
+      "name": "赭金色弯月肩包",
+      "category": "包袋",
+      "subtitle": "短宽肩带接住柔软月牙包身",
+      "description": "第 6 格一手扶住宽肩带，能看清同色肩带和侧身处柔软弯曲的包身。主图完整包口和边缘收缝为设计推演。",
+      "color_name": "赭金色",
+      "color_hex": "#A97A47",
+      "design_material": "包身呈低光泽的细绒观感，肩带为同色调。",
+      "notes": [
+        "短肩带让包身贴近上臂，赭金色呼应摊位的暖灯。"
+      ],
+      "asset": {
+        "asset_id": "product-look-138-piece-05-r1",
+        "file": "assets/products/look-138/piece-05-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 84614,
+        "sha256": "c61b54bcf40622f141fe921b9b9a0bc973ba904f8c0f9cedbfe83830a9d1fe58",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "肩带与包身的接缝",
+          "caption": "近看同色宽肩带接入弯月包身的位置，以及边缘的收缝。",
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-138-piece-05-detail-r1",
+            "file": "assets/products/look-138/piece-05-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 173826,
+            "sha256": "e153df350e4c1b7f448c63a11742beabdb22d18c92664eeceeca81460a6b8b04",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 138,
+          "piece_index": 5,
+          "reference_asset_id": "look-138-female-01-v2-r1",
+          "shot_index": 6
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-10-01",
+  "publish_date": "2026-12-10",
+  "published_at": "2026-12-10T00:10:34.646Z",
+  "timezone": "Asia/Shanghai",
+  "title": "上海静安 · 戏幕市集",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-10T08:03:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.jiemian.com/article/15415900.html",
+        "published_at": "2026-12-07",
+        "summary": "界面新闻刊载静安嘉里中心开市消息，戏幕市集在南广场从 12 月 4 日开放至 2027 年 1 月 1 日，摊位围绕马戏装置分布。"
+      },
+      {
+        "url": "https://sh.people.com.cn/n2/2026/1207/c134768-41771792.html",
+        "published_at": "2026-12-07",
+        "summary": "上观新闻走访跨年迎新季首个周末，记录静安嘉里中心南广场成排的复古帐篷和开市后的冬日游逛场景。"
+      },
+      {
+        "url": "https://www.jingan.gov.cn/rmtzx/003001/20261120/bdc1e44c-2c77-4c22-85a2-91468c047307.html",
+        "published_at": "2026-11-20",
+        "summary": "静安区融媒体中心记录南广场冬季亮灯与复古马戏装置，确认南广场与室内连廊都属于活动动线。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-10",
+      "checked_at": "2026-12-10T08:03:00+08:00",
+      "summary": "中国天气网静安分区 12 月 10 日预报为白天阴、10℃、西北风小于 3 级，夜间阴、6℃、北风小于 3 级。",
+      "styling_reason": "从室内走到南广场时，长外套和半高领针织可以一起穿。炭灰灯芯绒和低跟短靴适合在摊位间走动或停坐。"
+    }
+  },
+  "looks": [
+    {
+      "id": 138,
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "model_only": false,
+      "title": "静安·帷幕亮灯时",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "深孔雀蓝的宽翻领敞开，露出燕麦色细罗纹；炭灰灯芯绒裤落到暗酒红靴筒边，赭金月牙包在身侧随步摆动。",
+      "mood": "沿石板路走进市集，她指给同伴看棚沿的灯，在木台边笑起来，又回身伸手招呼。",
+      "scene": "取材于上海静安嘉里中心南广场冬日戏幕市集。写真以酒红与奶白的条纹棚、暖色串灯和石板路演绎傍晚逛市集的片段。",
+      "tags": [
+        "上海静安",
+        "戏幕市集",
+        "冬日灯光",
+        "宽翻领大衣",
+        "灯芯绒",
+        "切尔西短靴"
+      ],
+      "palette": [
+        "#26383A",
+        "#C1B39C",
+        "#3D3939",
+        "#4B3030",
+        "#A97A47"
+      ],
+      "details": [
+        "燕麦色半高领和细罗纹从敞开的宽翻领之间露出。",
+        "赭金肩包贴在深孔雀蓝衣侧，暗酒红低跟靴接住炭灰直筒裤脚。"
+      ],
+      "edition": "v2",
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿石板路走来",
+          "emotion": "闭唇浅笑，直视观者",
+          "pose": "迎着镜头迈步，双臂自然放松",
+          "framing": "全身，双靴入镜"
+        },
+        {
+          "index": 2,
+          "title": "捏住翻领",
+          "emotion": "眉头轻皱，直视观者",
+          "pose": "单手捏住敞开的翻领，肩包落在身侧",
+          "framing": "腰上近景，领口和肩带清晰"
+        },
+        {
+          "index": 3,
+          "title": "在柜台边停下",
+          "emotion": "露齿笑，直视观者",
+          "pose": "一侧前臂搭在木台边，另一手放在衣袋里",
+          "framing": "中景"
+        },
+        {
+          "index": 4,
+          "title": "指给你看灯",
+          "emotion": "睁眼微张嘴，循着灯光抬眼",
+          "pose": "单手指着棚沿的灯泡，另一手插袋",
+          "framing": "腰上中景"
+        },
+        {
+          "index": 5,
+          "title": "笑着穿过广场",
+          "emotion": "露齿笑，直视观者",
+          "pose": "跨步时衣摆向两侧打开，肩包随步摆动",
+          "framing": "全身，双靴和前襟可见"
+        },
+        {
+          "index": 6,
+          "title": "扶着肩带笑出声",
+          "emotion": "张口大笑，面朝观者",
+          "pose": "头微仰，抬手搭住肩带",
+          "framing": "腰上近景"
+        },
+        {
+          "index": 7,
+          "title": "坐在石凳上等",
+          "emotion": "托腮侧望，神情安静",
+          "pose": "坐下稍稍前倾，一手托腮，一手落在膝上",
+          "framing": "坐姿全身，近侧鞋尖贴下沿"
+        },
+        {
+          "index": 8,
+          "title": "隔着灯光挥手",
+          "emotion": "抿嘴俏笑，直视观者",
+          "pose": "抬起张开的手掌，朝镜头挥手",
+          "framing": "胸上近景"
+        },
+        {
+          "index": 9,
+          "title": "回身招呼",
+          "emotion": "回眸露齿笑，直视观者",
+          "pose": "朝摊位迈步，身后伸手邀观者跟上",
+          "framing": "背面回身全身，后跟抬起"
+        }
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "深孔雀蓝宽翻领直身大衣"
+        },
+        {
+          "role": "上装",
+          "name": "燕麦色细罗纹半高领针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "炭灰细条灯芯绒直筒裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "暗酒红切尔西短靴"
+        },
+        {
+          "role": "包袋",
+          "name": "赭金色弯月肩包"
+        }
+      ],
+      "asset": {
+        "asset_id": "look-138-female-01-v2-r1",
+        "file": "assets/looks/2026-12-10/look-138-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1026,
+        "height": 1539,
+        "bytes": 227572,
+        "sha256": "cad08b67cf527b627abbef8d72d558ba63b7ea061bed7f9464eacf2a01f15bfb",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-138-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-10/look-138-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 175662,
+        "sha256": "991c3856ab1b41798cfa5ea5c264317ff30b77b67ad64c650f4d5280d86094fe",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 138
+}
