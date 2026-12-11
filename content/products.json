@@ -33125,6 +33125,202 @@
           "shot_index": 6
         }
       ]
+    },
+    {
+      "product_id": "look-140-piece-01",
+      "name": "烟草棕翻领直身大衣",
+      "category": "外套",
+      "subtitle": "翻领、敞开的衣摆与斜插袋",
+      "description": "第 5 格的一侧手插入斜袋，烟草棕衣身从肩头直落至膝上。主图将前襟合拢展示，遮挡处的门襟闭合与内领结构为设计推演。",
+      "color_name": "烟草棕",
+      "color_hex": "#6D523E",
+      "design_material": "低光泽、有浅绒感的哑光织面。",
+      "notes": [
+        "敞穿时能看见内搭，斜袋位于前片两侧。"
+      ],
+      "asset": {
+        "asset_id": "product-look-140-piece-01-r1",
+        "file": "assets/products/look-140/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 80378,
+        "sha256": "c725c1dced1ee39380b3694b97e266cf15248f1c6ec6fdd741d69e6cc2f62aa3",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "斜插袋与短绒表面",
+          "caption": "写真可见斜插袋的位置与走向。袋唇边缘和短绒纹理为设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-140-piece-01-detail-r1",
+            "file": "assets/products/look-140/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 220498,
+            "sha256": "467438702844b309cee5e8cb4309a29df6d28fa7bb66221132a3760301b99b01",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 140,
+          "piece_index": 1,
+          "reference_asset_id": "look-140-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-140-piece-02",
+      "name": "灰紫色半高领细针织衫",
+      "category": "上装",
+      "subtitle": "从翻领间露出的同色罗纹",
+      "description": "第 7 格近看灰紫半高领与平整的针织表面，第 8 格能看到袖口。主图中被外套和裤腰遮挡的完整袖型、下摆罗纹与背面轮廓为设计推演。",
+      "color_name": "灰紫",
+      "color_hex": "#887985",
+      "design_material": "细针目织面，领口与腕口呈细罗纹观感。",
+      "notes": [
+        "细罗纹沿领口竖向排列，袖口长度刚及腕部。"
+      ],
+      "asset": {
+        "asset_id": "product-look-140-piece-02-r1",
+        "file": "assets/products/look-140/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 235978,
+        "sha256": "9d1e84f8b202f31963a68f25959a872b1958375d21591b1d4188ce2f4faeb154",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "半高领的细罗纹",
+          "caption": "写真可见半高领的细罗纹。针目和领身连接处的织法为设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-140-piece-02-detail-r1",
+            "file": "assets/products/look-140/piece-02-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 362298,
+            "sha256": "79bd0202197d835788829c58a4bfb2d95163268c16a555723b32afac313b82ba",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 140,
+          "piece_index": 2,
+          "reference_asset_id": "look-140-female-01-v2-r1",
+          "shot_index": 7
+        }
+      ]
+    },
+    {
+      "product_id": "look-140-piece-03",
+      "name": "石板蓝灰浅褶直筒裤",
+      "category": "下装",
+      "subtitle": "高腰、双前褶与直落裤脚",
+      "description": "第 5 格的大衣敞开，露出灰蓝高腰和左右前褶，宽松裤脚停在靴筒上方。主图中的腰头搭接、门襟缝线和遮挡处的口袋开口为设计推演。",
+      "color_name": "石板蓝灰",
+      "color_hex": "#494F59",
+      "design_material": "哑光织面观感，裤腿有自然垂坠。",
+      "notes": [
+        "浅前褶从腰头垂向大腿，裤脚与靴筒衔接。"
+      ],
+      "asset": {
+        "asset_id": "product-look-140-piece-03-r1",
+        "file": "assets/products/look-140/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 54506,
+        "sha256": "66c7e9a4639f0ba2afaccd2e4e9a99f2d110d4e9513a5d4816d85192470ef1ad",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "腰头与前褶",
+          "caption": "近看腰头与左右各一道前褶。写真中外套遮挡的口袋开口和门襟缝线为设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-140-piece-03-detail-r1",
+            "file": "assets/products/look-140/piece-03-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 202042,
+            "sha256": "b6ecd4063e265db5a8eb725c5ace3c0d2635a98d7e762be93cf6f21c110d9b70",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 140,
+          "piece_index": 3,
+          "reference_asset_id": "look-140-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-140-piece-04",
+      "name": "暖灰褐圆头系带短靴",
+      "category": "鞋履",
+      "subtitle": "圆头、交叉系带与低跟轮廓",
+      "description": "第 8 格坐姿露出完整双靴，能看到圆头、交叉鞋带和深色低跟。主图的靴口、鞋眼数量、拼缝与外底边缘为设计推演。",
+      "color_name": "暖灰褐",
+      "color_hex": "#807063",
+      "design_material": "低光泽平滑鞋面，鞋底呈深色橡胶观感。",
+      "notes": [
+        "圆头与鞋带同为暖灰褐，低跟和外底为深色。"
+      ],
+      "asset": {
+        "asset_id": "product-look-140-piece-04-r1",
+        "file": "assets/products/look-140/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 77032,
+        "sha256": "481a431beecfbec31777318439c92a1165d5ee0f3710b4c9d5293fd473056bb3",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "圆头与交叉鞋带",
+          "caption": "近看圆头与交叉系带。鞋眼数量、鞋面细纹、拼缝与外底边齿为设计推演。",
+          "design_study": true,
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-140-piece-04-detail-r1",
+            "file": "assets/products/look-140/piece-04-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 197614,
+            "sha256": "9603e9c805fcaa1836a6716a475aacaa05b94ef245552687cd20e3d197ee5ad4",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 140,
+          "piece_index": 4,
+          "reference_asset_id": "look-140-female-01-v2-r1",
+          "shot_index": 8
+        }
+      ]
     }
   ]
 }

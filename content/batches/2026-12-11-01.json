@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-11-01",
+  "publish_date": "2026-12-11",
+  "published_at": "2026-12-11T08:08:32+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海静安 · 苏州河摄影展",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-11T08:03:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www1.meet-in-shanghai.net/en/news/picture-perfect-prix-pictet-storm-comes-to-fotografiska-shanghai-490818/",
+        "published_at": "2026-12-09",
+        "summary": "上海市文旅推广网记录百达摄影奖《风暴》12 月 11 日登陆 Fotografiska 上海，列出公开展厅时段。"
+      },
+      {
+        "url": "https://www.cphoto.net/article-207559-1.html",
+        "published_at": "2026-12-07",
+        "summary": "中国摄影网的影像简报在当周展讯中记录上海巡展将于 12 月 11 日开展，呈现十二位入围摄影艺术家的作品。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-11",
+      "checked_at": "2026-12-11T08:01:00+08:00",
+      "summary": "中国天气网 12 月 10 日 11:30 发布的静安分区预报为 12 月 11 日白天小雨、11℃，夜间小雨、6℃，昼夜东北风小于 3 级。",
+      "styling_reason": "有顶门廊和室内展厅为主要停留处。大衣叠长袖针织为河边短程步行留出保暖余量，低跟系带靴可从湿路面穿入展厅。"
+    }
+  },
+  "looks": [
+    {
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "model_only": false,
+      "title": "苏州河·从雨里进展厅",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "烟草棕大衣敞在灰紫针织衫外，石板蓝灰直筒裤的裤脚落在灰褐系带短靴上。由湿石面走进暖光展厅，衣摆随步伐展开。",
+      "mood": "她在砖拱下抬手打招呼，绕过一小片积水。进了展厅，她指给同伴看一幅影像，在长凳边笑了起来。",
+      "scene": "取材于上海静安苏州河畔 Fotografiska 影像艺术中心 12 月 11 日面向公众开展的百达摄影奖《风暴》。写真以砖拱门廊、湿石面和黑白展墙演绎从河边进入室内的片段。静安当日预报 6–11℃、小雨，东北风小于 3 级。",
+      "tags": [
+        "上海静安",
+        "苏州河",
+        "摄影展",
+        "烟草棕大衣",
+        "灰紫针织",
+        "系带短靴"
+      ],
+      "palette": [
+        "#6D523E",
+        "#887985",
+        "#494F59",
+        "#807063"
+      ],
+      "details": [
+        "灰紫半高领在大衣敞开的翻领之间露出，短罗纹袖口在抬手时显出。",
+        "石板蓝灰裤身沿浅褶向下垂落，卡在靴筒上方，露出圆头和鞋带。"
+      ],
+      "edition": "v2",
+      "shots": [
+        {
+          "index": 1,
+          "title": "从砖拱下走来",
+          "emotion": "闭唇浅笑，望向观者",
+          "pose": "从门廊迎面走来，双臂放松",
+          "framing": "全身，后脚被前腿挡住一部分"
+        },
+        {
+          "index": 2,
+          "title": "抬手问好",
+          "emotion": "露齿笑，直视观者",
+          "pose": "抬起一只手，掌心向外打招呼",
+          "framing": "腰上中景，领口和腕口可见"
+        },
+        {
+          "index": 3,
+          "title": "绕开水光",
+          "emotion": "垂眼专注",
+          "pose": "伸开双臂平衡，侧步避开积水，衣摆扬起",
+          "framing": "全身，双靴完整入镜"
+        },
+        {
+          "index": 4,
+          "title": "突然听见你",
+          "emotion": "睁眼微张嘴，望向观者",
+          "pose": "在相框旁转头，肩膀仍朝另一侧",
+          "framing": "胸上近景"
+        },
+        {
+          "index": 5,
+          "title": "在展墙前停步",
+          "emotion": "闭唇浅笑，直视观者",
+          "pose": "站定，一只手插进大衣斜袋",
+          "framing": "斜角全身，四件衣装和双靴可见"
+        },
+        {
+          "index": 6,
+          "title": "指给你看细节",
+          "emotion": "稍抿唇，若有所思",
+          "pose": "侧身伸手指向画面一角，指尖停在展墙前",
+          "framing": "腰上中景"
+        },
+        {
+          "index": 7,
+          "title": "扶胸笑出声",
+          "emotion": "张口大笑，望向观者",
+          "pose": "微歪头，一只手轻放胸前",
+          "framing": "胸上近景，半高领和针织表面清晰"
+        },
+        {
+          "index": 8,
+          "title": "坐下理袖口",
+          "emotion": "露齿笑，直视观者",
+          "pose": "坐在长凳上挽整一侧袖口，两脚错开落地",
+          "framing": "坐姿全身，双靴完整入镜"
+        },
+        {
+          "index": 9,
+          "title": "回身招呼",
+          "emotion": "回眸浅笑，直视观者",
+          "pose": "走向砖拱门廊，回头勾手招呼同伴",
+          "framing": "中景，背侧衣摆垂下"
+        }
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "烟草棕翻领直身大衣"
+        },
+        {
+          "role": "上装",
+          "name": "灰紫色半高领细针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "石板蓝灰浅褶直筒裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "暖灰褐圆头系带短靴"
+        }
+      ],
+      "id": 140,
+      "asset": {
+        "asset_id": "look-140-female-01-v2-r1",
+        "file": "assets/looks/2026-12-11/look-140-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 169980,
+        "sha256": "aeb8b8cc0c1d3afa999ebbdab13096be29bb2ba8f3cfe749b27f289959abb0c6",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-140-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-11/look-140-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 117178,
+        "sha256": "03d6fb9f27e0f67682decc98267442053b64dc75bbf7ac45b0bf2397da844a10",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 140
+}
