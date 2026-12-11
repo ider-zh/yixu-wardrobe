@@ -221,7 +221,7 @@ test('real content API hydrates the actual gallery with source URLs, v2-only dat
   window.matchMedia=()=>({matches:false,addEventListener(){}});
   window.scrollTo=()=>{};
   window.WardrobeTryOn={setCatalog:data=>{accepted=data;},setContext(){},track(){}};
-  const location={protocol:'https:',href:'https://localhost/#/looks',hash:'#/looks'};
+  const location={protocol:'https:',href:'https://localhost/#/looks?q=001',hash:'#/looks?q=001'};
   const history={pushState(_state,_title,hash){location.hash=hash;},replaceState(_state,_title,hash){location.hash=hash;}};
   const source = fs.readFileSync(path.join(root,'app.js'),'utf8').replace("}catch{$('catalog-status')", "}catch(error){window.__hydrationError=String(error);$('catalog-status')");
   const context=vm.createContext({
