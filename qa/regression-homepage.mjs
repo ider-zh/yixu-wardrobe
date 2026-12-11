@@ -504,7 +504,7 @@ try{
  }
  if(catalog.looks.some(look=>look.model_only))console.log('PASS model page discovery on desktop and mobile, with current global indexes preserved');
  await navigate(pathToFileURL(path.join(output,'index.html')).href);await wait('document.getElementById("hero-image-0").naturalWidth>0');assert.equal(await evaluate('document.getElementById("hero-title").textContent'),featured.title);await route('#/looks');assert.equal(await evaluate('document.querySelector("#gallery [data-look-card]").dataset.lookCard'),String(indexedOrder[0]));await noOverflow('Offline archive');
- const offlineSource='#/looks?q=1',offlineTag='针织'; // Frozen historical fixture survives future daily hero changes.
+ const offlineSource='#/looks?q=001',offlineTag='针织'; // Use the displayed ID to keep look 001 on the first results page.
  await route(offlineSource);await evaluate(`document.querySelector('#gallery [data-open="1"]').click()`);await wait('document.getElementById("detail-dialog").open');
  const offlineLink=await evaluate(`document.querySelector('#detail-tags a[href="${'#/looks?'+new URLSearchParams({q:offlineTag})}"]').getAttribute('href')`);
  await evaluate(`document.querySelector('#detail-tags a[href="${offlineLink}"]').click()`);await wait('!document.getElementById("detail-dialog").open');
