@@ -33321,6 +33321,202 @@
           "shot_index": 8
         }
       ]
+    },
+    {
+      "product_id": "look-141-piece-01",
+      "name": "墨青色兜帽长外套",
+      "category": "外套",
+      "subtitle": "低垂兜帽与窄拉链门襟",
+      "description": "墨青色衣身直落至大腿中段，敞开的窄拉链门襟露出浅黄针织。斜插袋贴近衣片，兜帽自然落在肩后。写真未清楚显示的帽内接缝、门襟内缘与拉链头为设计推演。",
+      "color_name": "墨青",
+      "color_hex": "#344144",
+      "design_material": "低光泽布面，近看有细密的织纹。",
+      "notes": [
+        "第四格侧身停在展柜前，可见兜帽垂落、斜插袋的走向和衣摆长度。"
+      ],
+      "asset": {
+        "asset_id": "product-look-141-piece-01-r1",
+        "file": "assets/products/look-141/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 47528,
+        "sha256": "0951bf4e97bc238ebfcdc671de05f7dc3cb4a80bd4f6f65e55b2006ff306e68a",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "斜插袋与门襟",
+          "caption": "近看斜插袋和衣摆在拉链旁的收边。写真未能辨认的袋口压线、拉链齿与拉链头细节为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-141-piece-01-detail-r1",
+            "file": "assets/products/look-141/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1120,
+            "height": 1400,
+            "bytes": 219508,
+            "sha256": "e1a168a47171a478656fa900829a001b3e028ebc55f51148b867725ab75d545f",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 141,
+          "piece_index": 1,
+          "reference_asset_id": "look-141-male-01-v2-r1",
+          "shot_index": 4
+        }
+      ]
+    },
+    {
+      "product_id": "look-141-piece-02",
+      "name": "淡黄油色圆领细针织衫",
+      "category": "上装",
+      "subtitle": "浅黄细针纹与贴颈窄罗纹",
+      "description": "领边收成柔和的圆弧，细密的纵向针纹在深色外套之间连成一片浅黄。下摆在腰胯间略收。写真被外套遮住的肩袖接缝、袖口和后领构造为设计推演。",
+      "color_name": "淡黄油色",
+      "color_hex": "#EDD8A4",
+      "design_material": "细密的纵向针纹，领边呈更紧的罗纹。",
+      "notes": [
+        "第七格近景同时显示圆领的宽度、肩前的垂坠和胸前细针纹。"
+      ],
+      "asset": {
+        "asset_id": "product-look-141-piece-02-r1",
+        "file": "assets/products/look-141/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 141566,
+        "sha256": "b7d22a6ef7f30ace4ceca84b30ea3a6521ec585dcd551e8a9ba6efd995ed61a9",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "圆领与胸前针纹",
+          "caption": "细密的纵向针纹在圆领处收进窄罗纹。写真中未见的后领内侧和领口接缝为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-141-piece-02-detail-r1",
+            "file": "assets/products/look-141/piece-02-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1120,
+            "height": 1400,
+            "bytes": 246778,
+            "sha256": "5fb6b0be83fb05582980db787b75a8ddb5c606987e66684bf2c6cd6c6894961b",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 141,
+          "piece_index": 2,
+          "reference_asset_id": "look-141-male-01-v2-r1",
+          "shot_index": 7
+        }
+      ]
+    },
+    {
+      "product_id": "look-141-piece-03",
+      "name": "炭棕浅褶直筒长裤",
+      "category": "下装",
+      "subtitle": "浅褶与平整裤口",
+      "description": "炭棕裤腿从髋部直落，裤脚平整地垂到短靴上方。写真遮住的完整腰头、门襟和斜插袋开口为设计推演。",
+      "color_name": "炭棕",
+      "color_hex": "#413B37",
+      "design_material": "低光泽、细密而平整的织面观感。",
+      "notes": [
+        "第 3 格正面全身可见裤腿的直筒比例，以及两侧裤口与靴筒的衔接。"
+      ],
+      "asset": {
+        "asset_id": "product-look-141-piece-03-r1",
+        "file": "assets/products/look-141/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 41210,
+        "sha256": "4c51a5870117c82b44fbfe86de89534680fd673df525fb5b262228efb831cdfe",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "腰头与浅褶",
+          "caption": "近看腰下一侧浅褶、斜插袋开口与门襟。写真中这些位置被针织和外套遮挡，走线和织面近观为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-141-piece-03-detail-r1",
+            "file": "assets/products/look-141/piece-03-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1120,
+            "height": 1400,
+            "bytes": 209342,
+            "sha256": "84a2d7c41d2e9da46d395c86ef9c0988fb558a75b9ee66e97abf7faddf013be4",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 141,
+          "piece_index": 3,
+          "reference_asset_id": "look-141-male-01-v2-r1",
+          "shot_index": 3
+        }
+      ]
+    },
+    {
+      "product_id": "look-141-piece-04",
+      "name": "深栗红圆头系带短靴",
+      "category": "鞋履",
+      "subtitle": "圆鞋头、同色鞋带与深色低跟",
+      "description": "两只短靴均为深栗红圆头，顺着鞋面的柔和光泽能看到同色鞋带与贴地的深色底边。写真遮住的靴口内缘、鞋眼细部和一部分鞋帮拼接属于设计推演。",
+      "color_name": "深栗红",
+      "color_hex": "#4D302D",
+      "design_material": "平滑、略带柔光的皮面观感。",
+      "notes": [
+        "第 6 格下阶时可见完整双靴，前脚的鞋头和后脚的跟部呈现不同角度。"
+      ],
+      "asset": {
+        "asset_id": "product-look-141-piece-04-r1",
+        "file": "assets/products/look-141/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1120,
+        "height": 1400,
+        "bytes": 67402,
+        "sha256": "22a538936270ace27538a4a4d3ff6d53de4b708126c112d3e2bc724d6cf0716c",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "圆头与同色系带",
+          "caption": "近看圆鞋头、交叠鞋带和深色沿边。写真未清楚显示鞋眼收边、鞋帮细缝和微纹，细节为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-141-piece-04-detail-r1",
+            "file": "assets/products/look-141/piece-04-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1120,
+            "height": 1400,
+            "bytes": 182840,
+            "sha256": "86489537fcdcc66e6fad331955c94c9ac1813c819ea82496809d9218df86b2be",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 141,
+          "piece_index": 4,
+          "reference_asset_id": "look-141-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ]
     }
   ]
 }

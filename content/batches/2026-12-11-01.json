@@ -170,6 +170,144 @@
         "sha256": "03d6fb9f27e0f67682decc98267442053b64dc75bbf7ac45b0bf2397da844a10",
         "visibility": "public"
       }
+    },
+    {
+      "id": 141,
+      "model_id": "male-01",
+      "model_only": true,
+      "title": "黄浦·循着模型走",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "深雾青连帽长外套敞开，露出浅奶黄色圆领针织衫。炭褐直筒裤落到栗红系带短靴上，从雨幕外走进安静的建筑展厅。",
+      "tags": [
+        "上海黄浦",
+        "上海当代艺术博物馆",
+        "建筑展",
+        "冬日叠穿",
+        "小雨"
+      ],
+      "mood": "从玻璃门外走来，抬手指向楼梯。对着建筑模型比划一段路，下了矮阶，再回头听同伴的问题。",
+      "scene": "取材于上海当代艺术博物馆 7 楼的「刘家琨：明月构想」。台阶、玻璃长窗和建筑模型为写真演绎。12 月 11 日上海黄浦区预报为小雨、6–11℃、东北风小于 3 级。通勤走有顶入口，入馆后敞开连帽外套，让圆领针织承接室内外温差。",
+      "palette": [
+        "#263C40",
+        "#DECA8E",
+        "#403A35",
+        "#4D2C2D"
+      ],
+      "details": [
+        "深雾青外套的帽兜垂在肩背上，敞开的拉链门襟压出两道竖线。",
+        "浅奶黄色针织衫从领口和门襟露出，炭褐裤脚垂到栗红短靴的鞋口。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "玻璃门外走来",
+          "emotion": "平视行进路线，神情专注",
+          "pose": "迈出前脚，双臂随步幅交替摆动",
+          "framing": "正向全身，后脚被步幅遮住"
+        },
+        {
+          "index": 2,
+          "title": "楼梯就在这边",
+          "emotion": "望向同伴，抬眉微张口",
+          "pose": "转过上身，抬起一手向楼梯摊掌",
+          "framing": "三分之四中景，帽兜和袖口可见"
+        },
+        {
+          "index": 3,
+          "title": "在阶前站住",
+          "emotion": "平视同伴，闭唇轻笑",
+          "pose": "双手轻扶敞开的门襟，脚步停下",
+          "framing": "正面全身，双鞋完整"
+        },
+        {
+          "index": 4,
+          "title": "看模型的街巷",
+          "emotion": "侧脸垂眼，神情沉静",
+          "pose": "沿模型柜站住，近侧手臂放松下垂",
+          "framing": "侧身中全身，外套全长可见"
+        },
+        {
+          "index": 5,
+          "title": "把这一段指给你看",
+          "emotion": "转眼看同伴，露齿一笑",
+          "pose": "一侧前臂抬起，摊掌示意展柜",
+          "framing": "腰上，模型及领口同框"
+        },
+        {
+          "index": 6,
+          "title": "下一级台阶",
+          "emotion": "头眼一同转向落脚处",
+          "pose": "前脚迈下矮阶，后脚落在上一级",
+          "framing": "三分之四全身，双鞋完整"
+        },
+        {
+          "index": 7,
+          "title": "听见一句玩笑",
+          "emotion": "看向同伴，张口大笑",
+          "pose": "站稳，放松双肩，笑时微抬下巴",
+          "framing": "胸像，针织领口清楚"
+        },
+        {
+          "index": 8,
+          "title": "在雨窗边等你",
+          "emotion": "平视同伴，闭唇微笑",
+          "pose": "前后脚自然错开，摊开一手迎人",
+          "framing": "正面全身，双鞋完整"
+        },
+        {
+          "index": 9,
+          "title": "回头问一句",
+          "emotion": "与同伴对视，扬眉圆唇",
+          "pose": "转身到三分侧面，一手抬起回应",
+          "framing": "中景，侧袋与衣面可见"
+        }
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "墨青色兜帽长外套"
+        },
+        {
+          "role": "上装",
+          "name": "淡黄油色圆领细针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "炭棕浅褶直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "深栗红圆头系带短靴"
+        }
+      ],
+      "edition": "v2",
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "asset": {
+        "asset_id": "look-141-male-01-v2-r1",
+        "file": "assets/looks/2026-12-11/look-141-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 204084,
+        "sha256": "753a929436eee700dcabd5cefa740e9d78cf60f6183b500d831315f184bc2411",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-141-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-11/look-141-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 158396,
+        "sha256": "aca770e09c0933698546cfd62b9a1898a681bf256329087c2a9af4be713c4552",
+        "visibility": "public"
+      }
     }
   ],
   "cover_look_id": 140
