@@ -33744,6 +33744,202 @@
           "shot_index": 8
         }
       ]
+    },
+    {
+      "product_id": "look-143-piece-01",
+      "name": "墨蓝菱格绗缝翻领短夹克",
+      "category": "外套",
+      "subtitle": "平翻领、菱格绗线与低位贴袋",
+      "description": "墨蓝外套直落至胯部，低蓬松的菱格贯穿衣身与袖面。平翻领采用同色平整布面，细小的暗金属按扣沿窄门襟排列。左右贴袋压低重心。主图中被写真遮挡的另一侧袋形、闭合门襟、领内接缝和袖口收边为设计推演。",
+      "color_name": "墨蓝",
+      "color_hex": "#272930",
+      "design_material": "哑光布面带浅起伏的绗缝轮廓，翻领表面平整。",
+      "notes": [
+        "第 6 格侧身翻看展布，可见翻领前角、袖面绗线和贴袋下缘。"
+      ],
+      "asset": {
+        "asset_id": "product-look-143-piece-01-r1",
+        "file": "assets/products/look-143/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 84756,
+        "sha256": "8f3d127672155554a5e4c179ec055de0d0286abfe4bbb5bc9a9475417c2cfcb0",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "绗缝菱格与低位贴袋",
+          "caption": "袋面延续衣身的菱格，弧形袋角贴近直下摆。写真未清楚显示的贴袋压线和开口收边为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-143-piece-01-detail-r1",
+            "file": "assets/products/look-143/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 290032,
+            "sha256": "df92eb96692754f3fe1b777f0301585dc97805caa2c9596e1ed06c839821185f",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 143,
+          "piece_index": 1,
+          "reference_asset_id": "look-143-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ]
+    },
+    {
+      "product_id": "look-143-piece-02",
+      "name": "赭金色半高领细针织衫",
+      "category": "上装",
+      "subtitle": "赭金色细纵纹与短半高领",
+      "description": "暖赭金从墨蓝外套的敞襟露出。短半高领贴近颈根，细小的纵纹延续至平直衣身，腰部以较密的窄罗纹收束。写真只露出少量袖口，主图的完整袖型、袖口收边及被夹克遮挡的衣身两侧为设计推演。",
+      "color_name": "赭金",
+      "color_hex": "#A67434",
+      "design_material": "细针织表面有顺直纵纹，领口和下摆的罗纹略密。",
+      "notes": [
+        "第 8 格倚在展台旁笑，敞开的夹克露出领高、细纵纹和下摆窄罗纹。"
+      ],
+      "asset": {
+        "asset_id": "product-look-143-piece-02-r1",
+        "file": "assets/products/look-143/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 256826,
+        "sha256": "412e9060d71196228bb5a3f63d0f9344f47ca52c7c725d7dbd89e74e11a8e0b1",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "半高领与细纵纹",
+          "caption": "窄罗纹从颈口垂直排列，接入更细的衣身纹理。写真未能辨认的领口接缝和具体针路为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-143-piece-02-detail-r1",
+            "file": "assets/products/look-143/piece-02-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 331850,
+            "sha256": "cf57f7096c3b5c0c7e6d78c9c833a237cde72bc33b7f8bec71220ef614919fb8",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 143,
+          "piece_index": 2,
+          "reference_asset_id": "look-143-male-01-v2-r1",
+          "shot_index": 8
+        }
+      ]
+    },
+    {
+      "product_id": "look-143-piece-03",
+      "name": "暖灰褐单褶直筒长裤",
+      "category": "下装",
+      "subtitle": "浅褶顺着直筒裤腿垂落",
+      "description": "暖灰褐裤腿自胯部直落，平整的裤口在低帮鞋面上方形成浅折。写真里被上衣遮住的完整腰头、门襟和斜插袋开口为设计推演。",
+      "color_name": "暖灰褐",
+      "color_hex": "#625951",
+      "design_material": "哑光、细密的织面观感，近看带浅细斜纹。",
+      "notes": [
+        "第 1 格站姿全身可见裤腿从髋部到裤脚的直筒比例，裤脚略搭在鞋面。"
+      ],
+      "asset": {
+        "asset_id": "product-look-143-piece-03-r1",
+        "file": "assets/products/look-143/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 78728,
+        "sha256": "74b5af76204a2345e30b03b90874d2254d4cc92ffe9adf749262ed124b1dce84",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "腰头、前褶与斜插袋",
+          "caption": "近看浅褶从腰头落下的位置，以及旁侧斜插袋。写真中腰头、袋口和门襟部分被叠穿遮住，局部结构、走线和细斜纹为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-143-piece-03-detail-r1",
+            "file": "assets/products/look-143/piece-03-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 331250,
+            "sha256": "67852b450075a9a281741036aeda64ac893ce427dca9092263b39048901a3132",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 143,
+          "piece_index": 3,
+          "reference_asset_id": "look-143-male-01-v2-r1",
+          "shot_index": 1
+        }
+      ]
+    },
+    {
+      "product_id": "look-143-piece-04",
+      "name": "石墨灰圆头系带低帮步行鞋",
+      "category": "鞋履",
+      "subtitle": "同色鞋带与分段底缘",
+      "description": "石墨灰低帮鞋以宽圆鞋头、同色系带和贴地的深色底缘组成。写真里看不清的鞋眼收边、鞋口内缘和鞋面细缝为设计推演。",
+      "color_name": "石墨灰",
+      "color_hex": "#3B3938",
+      "design_material": "低光泽的细纹鞋面观感，搭配哑光深色底缘。",
+      "notes": [
+        "第 5 格坐姿可见两只鞋的圆头和系带，以及前掌处与地面接触的深色底缘。"
+      ],
+      "asset": {
+        "asset_id": "product-look-143-piece-04-r1",
+        "file": "assets/products/look-143/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 56778,
+        "sha256": "b25e39c303b7e57f18c0b9d1f92fd0a49dff3e9718ab87b1fba76ec8e602a880",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "圆头、同色系带与前掌底缘",
+          "caption": "近看圆鞋头与前掌侧缘的分段轮廓。写真未清楚显示鞋眼收边、鞋头双线和鞋面微纹，这些细节为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-143-piece-04-detail-r1",
+            "file": "assets/products/look-143/piece-04-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 171102,
+            "sha256": "dcbd94e29519b2cbd44556bb24c73ec0b0a2e90a6a48588bce030849cd3cd3b2",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 143,
+          "piece_index": 4,
+          "reference_asset_id": "look-143-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
     }
   ]
 }
