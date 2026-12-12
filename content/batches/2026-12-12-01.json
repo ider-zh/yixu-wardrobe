@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-12-01",
+  "publish_date": "2026-12-12",
+  "published_at": "2026-12-12T08:10:41+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海长宁 · 第七届上海朋克音乐节",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-12T08:03:15+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.smartshanghai.com/articles/arts-and-stage/editor-s-picks-live-music-this-week-12-9-13",
+        "published_at": "2026-12-10",
+        "summary": "Will Griffith 的本地音乐专栏列出 12 月 12 日在育音堂小镇 C 厅举行的第七届上海朋克音乐节。"
+      },
+      {
+        "url": "https://www.vogue.it/article/come-abbinare-maglione-rosso-outfit-inverno",
+        "published_at": "2026-12-08",
+        "summary": "Emma Bocchi 为 Vogue Italia 整理冬季红色针织搭配，以红色针织和深色半裙的色调关系为参考。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-12",
+      "checked_at": "2026-12-12T08:03:15+08:00",
+      "summary": "中国天气网当日 05:30 发布的长宁区预报为白天小雨、12℃、东风小于 3 级，夜间中雨、10℃、东北风小于 3 级。",
+      "styling_reason": "短夹克叠长袖针织，半裙配不透光连裤袜。厚底系带靴配合有檐短程步行和入场后站立。"
+    }
+  },
+  "looks": [
+    {
+      "id": 142,
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "model_only": false,
+      "title": "长宁·灯亮前的第一拍",
+      "category": "机能街头",
+      "season": "冬季",
+      "description": "敞开的烟黑短夹克露出一片深番茄红。炭灰格纹半裙随步子摆开，黑色连裤袜和厚底系带靴接住裙摆下的线条。",
+      "mood": "她扶着雨棚下的栏杆等人，跨过门槛时听见低音。门厅的灯映上一层淡粉，她回头招呼同伴。",
+      "scene": "取材于 12 月 12 日在上海长宁育音堂小镇 C 厅举行的第七届上海朋克音乐节。带檐通道、湿地面与粉紫门厅为写真场景演绎。长宁当日预报 10–12℃，白天小雨、东风小于 3 级，夜间中雨、东北风小于 3 级。",
+      "tags": [
+        "上海长宁",
+        "育音堂小镇",
+        "朋克音乐节",
+        "冬日叠穿",
+        "格纹半裙"
+      ],
+      "palette": [
+        "#292628",
+        "#8B272B",
+        "#484447",
+        "#221F22"
+      ],
+      "details": [
+        "烟黑夹克下摆止于高胯，银灰拉链与深番茄红圆领之间留出窄窄的竖线。",
+        "炭灰细格半裙的双褶在过门槛时张开，露出不透光的黑袜和系带靴。"
+      ],
+      "edition": "v2",
+      "shots": [
+        {
+          "index": 1,
+          "title": "在栏杆边等你",
+          "emotion": "闭唇浅笑，望向观者",
+          "pose": "扶栏停下，两脚自然分开",
+          "framing": "正面全身，两只系带靴完整入镜"
+        },
+        {
+          "index": 2,
+          "title": "抬手打个招呼",
+          "emotion": "露齿笑，直视观者",
+          "pose": "举起一只手，掌心朝外",
+          "framing": "腰上中景，敞开的拉链和抬手的袖口可见"
+        },
+        {
+          "index": 3,
+          "title": "跨过门槛",
+          "emotion": "垂眼专注",
+          "pose": "跨下矮门槛，两臂张开平衡，裙摆略扬",
+          "framing": "全身，两只靴子完整入镜"
+        },
+        {
+          "index": 4,
+          "title": "刚听见第一拍",
+          "emotion": "睁眼微张嘴，望向观者",
+          "pose": "肩膀朝侧面，转头朝向镜头",
+          "framing": "胸上近景"
+        },
+        {
+          "index": 5,
+          "title": "在门厅短暂停步",
+          "emotion": "闭唇浅笑，望向观者",
+          "pose": "一手轻捏门襟，交错双脚站定",
+          "framing": "全身，后侧靴被前脚遮挡一部分"
+        },
+        {
+          "index": 6,
+          "title": "把头发别到耳后",
+          "emotion": "唇微抿，若有所思",
+          "pose": "抬手把一缕长发收到耳后，望向侧面",
+          "framing": "腰上侧身，红色圆领与纵向罗纹清楚"
+        },
+        {
+          "index": 7,
+          "title": "在灯下笑出声",
+          "emotion": "张口大笑，望向观者",
+          "pose": "微歪头，双肩略抬",
+          "framing": "胸上近景"
+        },
+        {
+          "index": 8,
+          "title": "坐下听一拍",
+          "emotion": "露齿笑，望向观者",
+          "pose": "坐在长凳边向前探身，双手靠近膝间",
+          "framing": "坐姿全身，两只系带靴完整入镜"
+        },
+        {
+          "index": 9,
+          "title": "张开手等你跟上",
+          "emotion": "露齿笑，直视观者",
+          "pose": "半转身，朝观者伸出摊开的手掌",
+          "framing": "腰上中景"
+        }
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "烟黑立领拉链飞行夹克"
+        },
+        {
+          "role": "上装",
+          "name": "深番茄红圆领细罗纹针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "炭灰细窗格双褶半裙"
+        },
+        {
+          "role": "袜履",
+          "name": "哑黑不透光连裤袜"
+        },
+        {
+          "role": "鞋履",
+          "name": "哑黑圆头厚底系带中帮靴"
+        }
+      ],
+      "asset": {
+        "asset_id": "look-142-female-01-v2-r1",
+        "file": "assets/looks/2026-12-12/look-142-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 182512,
+        "sha256": "96ac4570b079b6de7b6895aaeb0a18e969d9aec5733d49349d822d7e64a0eb9f",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 1
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-142-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-12/look-142-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 218760,
+        "sha256": "e7857799735de7bafc67c780b3497895698f10088714217935e125d74b018530",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 142
+}

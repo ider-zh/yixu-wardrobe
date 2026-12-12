@@ -33517,6 +33517,233 @@
           "shot_index": 6
         }
       ]
+    },
+    {
+      "product_id": "look-142-piece-01",
+      "name": "烟黑立领拉链飞行夹克",
+      "category": "外套",
+      "subtitle": "短衣身、银灰拉链和罗纹袖口",
+      "description": "第 2 格抬手时，可以同时看清敞开的银灰拉链和贴腕罗纹。主图为闭合展示，肩领连接、门襟闭合和斜袋完整形态为设计推演。",
+      "color_name": "烟黑",
+      "color_hex": "#292628",
+      "design_material": "哑光平织表面配深色短罗纹。",
+      "notes": [
+        "搭配时短夹克敞开，深红针织沿门襟露出。"
+      ],
+      "asset": {
+        "asset_id": "product-look-142-piece-01-r1",
+        "file": "assets/products/look-142/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 45182,
+        "sha256": "532727ef0f53d8417f96f9b619dd4558a96fced7972baea91b0b2a6c27eb25f6",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "罗纹袖口",
+          "caption": "烟黑袖料在同色罗纹口处收拢。袖口内缘、拼接针脚与近景纹理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-142-piece-01-detail-r1",
+            "file": "assets/products/look-142/piece-01-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 121426,
+            "sha256": "537af78684086a060af9cb33f58edd80bc16f18f3dc8624bcd71351782c868fe",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 142,
+          "piece_index": 1,
+          "reference_asset_id": "look-142-female-01-v2-r1",
+          "shot_index": 2
+        }
+      ]
+    },
+    {
+      "product_id": "look-142-piece-02",
+      "name": "深番茄红圆领细罗纹针织衫",
+      "category": "上装",
+      "subtitle": "圆领下连贯的深红细罗纹",
+      "description": "第 6 格可以看清圆领和胸前细密的纵向罗纹。主图中被夹克和裙腰遮住的袖口、下摆与衣长为设计推演。",
+      "color_name": "深番茄红",
+      "color_hex": "#8B272B",
+      "design_material": "深红色细罗纹织面。",
+      "notes": [
+        "红色针织下摆收入格纹裙腰，在敞开的夹克中保留整块颜色。"
+      ],
+      "asset": {
+        "asset_id": "product-look-142-piece-02-r1",
+        "file": "assets/products/look-142/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 170112,
+        "sha256": "6d844550cd9fb2cd3aa81f1c8ca171e09a529e952068915b46ffdc961fdc5d1c",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "圆领与纵向细罗纹",
+          "caption": "近看圆领和胸前的细罗纹。近景针目与领身连接方式为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-142-piece-02-detail-r1",
+            "file": "assets/products/look-142/piece-02-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 344758,
+            "sha256": "159dc4ed98d4664a349a4ccc3c8dade72f569822faf60971a8c152926a737187",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 142,
+          "piece_index": 2,
+          "reference_asset_id": "look-142-female-01-v2-r1",
+          "shot_index": 6
+        }
+      ]
+    },
+    {
+      "product_id": "look-142-piece-03",
+      "name": "炭灰细窗格双褶半裙",
+      "category": "下装",
+      "subtitle": "高腰、细窗格和两道前褶",
+      "description": "第 1 格可见正面细窗格、两道前褶和接近膝部的裙摆。单品主图补齐被上装遮挡的腰头边缘，完整腰头、格距及其微观织纹为设计推演。",
+      "color_name": "炭灰细格",
+      "color_hex": "#484447",
+      "design_material": "低光泽、带浅灰细窗格的深炭灰织面。",
+      "notes": [
+        "短夹克止于裙腰附近，双褶从裙身前侧落下。"
+      ],
+      "asset": {
+        "asset_id": "product-look-142-piece-03-r1",
+        "file": "assets/products/look-142/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 141136,
+        "sha256": "4f0e8b9d20131314c822d5d900423e0c07f4674c4de26dea8b7742273f940014",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "裙腰、细窗格与前褶",
+          "caption": "取景对准正面腰头和两道前褶。被遮住的完整腰头边缘与针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-142-piece-03-detail-r1",
+            "file": "assets/products/look-142/piece-03-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 339760,
+            "sha256": "0ee170ad8ae26fc29b3ca28aeb7f6a7c1e2c7d2f0db40acdc9ed79fa37ed34b4",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 142,
+          "piece_index": 3,
+          "reference_asset_id": "look-142-female-01-v2-r1",
+          "shot_index": 1
+        }
+      ]
+    },
+    {
+      "product_id": "look-142-piece-04",
+      "name": "哑黑不透光连裤袜",
+      "category": "袜履",
+      "subtitle": "半裙与中帮靴之间的哑黑腿段",
+      "description": "第 1 格露出的袜身不透光，颜色从裙摆下延续到靴口。写真遮住了连裤袜的腰头、臀部和足部，主图中的完整轮廓为设计推演。",
+      "color_name": "哑黑",
+      "color_hex": "#242225",
+      "design_material": "光泽很低、视觉均匀的深黑针织表面。",
+      "notes": [
+        "穿着参考展示膝下至靴筒上缘的实际比例。"
+      ],
+      "asset": {
+        "asset_id": "product-look-142-piece-04-r1",
+        "file": "assets/products/look-142/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 26314,
+        "sha256": "15bf6788a287357dad3368b7959a3978a1cb19f309a6702056fbb24a98c2a0d5",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 142,
+          "piece_index": 4,
+          "reference_asset_id": "look-142-female-01-v2-r1",
+          "shot_index": 1
+        }
+      ]
+    },
+    {
+      "product_id": "look-142-piece-05",
+      "name": "哑黑圆头厚底系带中帮靴",
+      "category": "鞋履",
+      "subtitle": "圆头、交叉鞋带与厚底外缘",
+      "description": "第 8 格可以看清双靴的圆鞋头、交叉鞋带和厚底外缘。主图的侧面拼缝、鞋眼造型和鞋面颗粒为设计推演。",
+      "color_name": "哑黑",
+      "color_hex": "#201F22",
+      "design_material": "低光泽黑色鞋面，鞋底外缘有粗齿轮廓。",
+      "notes": [
+        "中帮靴口贴近脚踝上方，搭配不透光黑袜。"
+      ],
+      "asset": {
+        "asset_id": "product-look-142-piece-05-r1",
+        "file": "assets/products/look-142/piece-05-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 58688,
+        "sha256": "2b03d894b75992ba781ebf08639f2be2dc9f49450dd3bfad6582b82629781fa3",
+        "visibility": "public"
+      },
+      "gallery": [
+        {
+          "title": "圆头、系带与厚底外缘",
+          "caption": "近看圆头、交叉鞋带和厚底前缘。写真缺少鞋眼和表面细节，近景纹理与拼缝为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-142-piece-05-detail-r1",
+            "file": "assets/products/look-142/piece-05-detail-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 152644,
+            "sha256": "30ab9c96e9bb250301f31a941334b70a447231c8e68e65bf4a36d08011042a6a",
+            "visibility": "public"
+          }
+        }
+      ],
+      "appearances": [
+        {
+          "look_id": 142,
+          "piece_index": 5,
+          "reference_asset_id": "look-142-female-01-v2-r1",
+          "shot_index": 8
+        }
+      ]
     }
   ]
 }
