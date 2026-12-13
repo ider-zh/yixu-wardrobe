@@ -34136,6 +34136,207 @@
           }
         }
       ]
+    },
+    {
+      "product_id": "look-145-piece-01",
+      "name": "蓝灰磨绒尖领单排扣夹克",
+      "category": "外套",
+      "subtitle": "尖领、深色圆扣与低位横口袋",
+      "description": "混色蓝灰在略带绒感的衣面上呈现深浅变化。尖领接入单排深色圆扣，低位横口袋与平直衣摆呼应。写真里夹克敞穿，主图的扣合门襟、完整袋口与遮挡处收边为设计推演。",
+      "color_name": "暮蓝灰",
+      "color_hex": "#565966",
+      "design_material": "带细短绒感的混色织物外观",
+      "notes": [
+        "图文展动线中以敞襟展示，沙米色圆领和纵纹从门襟间露出。",
+        "单品图据写真可见的配色、线条和轮廓制作。"
+      ],
+      "asset": {
+        "asset_id": "product-look-145-piece-01-r1",
+        "file": "assets/products/look-145/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 210606,
+        "sha256": "0fc2a3d5afa42e1d0e502438e350b6827cef0da2f534e363fdc04b89ef742a1c",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 145,
+          "piece_index": 1,
+          "reference_asset_id": "look-145-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "gallery": [
+        {
+          "title": "尖领、门襟与深色圆扣",
+          "caption": "近看尖领与磨绒表面，深色圆扣压低了门襟的明暗对比。写真未清楚显示的扣眼与领缘细线为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-145-piece-01-detail-01-r1",
+            "file": "assets/products/look-145/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 267818,
+            "sha256": "83b9972e3e0345f975b4c592f8f5bcbed0f5089f7054062480e68d5ee23c781a",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-145-piece-02",
+      "name": "沙米色圆领细罗纹针织衫",
+      "category": "上装",
+      "subtitle": "贴颈窄圆领与细密竖纹",
+      "description": "沙米色衣面有细密的垂直罗纹，窄圆领贴近颈根，从蓝灰夹克的敞襟中露出。写真遮挡了袖身、袖口、衣身侧面和完整下摆，主图中的这些部位为设计推演。",
+      "color_name": "沙米色",
+      "color_hex": "#AC9778",
+      "design_material": "细罗纹针织外观",
+      "notes": [
+        "第 5 格可辨认领圈与衣身纵纹。",
+        "单品主图以完整平铺展示叠穿中被遮住的轮廓。"
+      ],
+      "asset": {
+        "asset_id": "product-look-145-piece-02-r1",
+        "file": "assets/products/look-145/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 250454,
+        "sha256": "26b7321ab787a5120e71db69af7518a85a150b9c903c55abdcdc3f68f41c911b",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 145,
+          "piece_index": 2,
+          "reference_asset_id": "look-145-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "gallery": [
+        {
+          "title": "窄圆领与衣身细罗纹",
+          "caption": "沿略有凸起的圆领边缘，可看到短纹进入衣身纵纹的交界。写真未能辨认的具体针路和接缝为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-145-piece-02-detail-01-r1",
+            "file": "assets/products/look-145/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 367256,
+            "sha256": "e43ad40b80c81711753f6b84e5b112f0870f3588117905140e6e0b340d722509",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-145-piece-03",
+      "name": "暖炭灰浅褶直筒长裤",
+      "category": "下装",
+      "subtitle": "浅褶接出笔直裤线，平口裤脚垂到鞋面。",
+      "description": "写真第 2 格可见暖炭灰裤管直落，前幅浅褶接出裤线，平整裤脚轻触鞋面。写真中遮住的腰头、裤袢、门襟和袋口为主图的设计推演。",
+      "color_name": "暖炭灰",
+      "color_hex": "#36312F",
+      "design_material": "哑光细纹布面观感",
+      "notes": [
+        "浅前褶",
+        "直筒裤管",
+        "平口裤脚"
+      ],
+      "asset": {
+        "asset_id": "product-look-145-piece-03-r1",
+        "file": "assets/products/look-145/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 109726,
+        "sha256": "9199deaeb8412f27553cceecc1e2c536d3b9bdafd371599acc2a27969a089c2d",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 145,
+          "piece_index": 3,
+          "reference_asset_id": "look-145-male-01-v2-r1",
+          "shot_index": 2
+        }
+      ],
+      "gallery": [
+        {
+          "title": "裤线与平口裤脚",
+          "caption": "裤线沿直筒裤管延伸，在无翻边裤脚处收住。",
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-145-piece-03-detail-01-r1",
+            "file": "assets/products/look-145/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 133768,
+            "sha256": "420547ad26b93131d37a229326478fd2f90a5bbf4f9b67fdc7e1d750babfc3fb",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-145-piece-04",
+      "name": "深酒红圆头低帮系带鞋",
+      "category": "鞋履",
+      "subtitle": "深酒红圆鞋头微微反光，黑底托起低跟。",
+      "description": "写真第 6 格的侧向步态露出深酒红鞋面、圆鞋头和黑色低跟。鞋孔数量、穿带方式、沿边针脚和鞋口内侧为主图的设计推演。",
+      "color_name": "深酒红",
+      "color_hex": "#542D26",
+      "design_material": "微光皮面观感",
+      "notes": [
+        "素面圆头",
+        "同调系带",
+        "黑色低跟"
+      ],
+      "asset": {
+        "asset_id": "product-look-145-piece-04-r1",
+        "file": "assets/products/look-145/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 88990,
+        "sha256": "8a90901acd2b3472f5fa25d910364d0944fff384017ae367259d76bbf8bd1f39",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 145,
+          "piece_index": 4,
+          "reference_asset_id": "look-145-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "gallery": [
+        {
+          "title": "圆头与系带",
+          "caption": "近看圆头、系带和黑色底边。写真未辨清鞋孔数量、穿带方式及沿边针脚，图中这些细节为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-145-piece-04-detail-01-r1",
+            "file": "assets/products/look-145/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 150810,
+            "sha256": "c897201ae0e288fadf127bb0c91a65c9bd15ae00adffcd11e89a665b6de68021",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }
