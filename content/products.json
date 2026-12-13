@@ -33940,6 +33940,202 @@
           "shot_index": 5
         }
       ]
+    },
+    {
+      "product_id": "look-144-piece-01",
+      "name": "深梅紫斜袋连帽夹克",
+      "category": "外套",
+      "subtitle": "深梅紫哑面和顺着衣身落下的斜袋",
+      "description": "连帽夹克直落至胯部，敞襟处露出奶油黄针织。深色拉链沿门襟落下，两侧斜袋与下摆保留利落的线条。主图的帽片拼缝、闭合门襟、袖口袢与袋口压线为设计推演。",
+      "color_name": "深梅紫",
+      "color_hex": "#4B343F",
+      "design_material": "低反光、略带折痕的细织表面。",
+      "notes": [
+        "敞开穿着时，深色门襟从两侧框住奶油黄内搭。"
+      ],
+      "asset": {
+        "asset_id": "product-look-144-piece-01-r1",
+        "file": "assets/products/look-144/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 58816,
+        "sha256": "4c3e8c5adc64576878992283411e300c1e5cb43f2046cf865946e72a3db1ddef",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 144,
+          "piece_index": 1,
+          "reference_asset_id": "look-144-female-01-v2-r1",
+          "shot_index": 2
+        }
+      ],
+      "gallery": [
+        {
+          "title": "斜插袋与拉链下摆",
+          "caption": "主图局部。斜插袋的位置可在写真中辨认，袋口压线和拉链底端为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-144-piece-01-detail-01-r1",
+            "file": "assets/products/look-144/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 488,
+            "height": 610,
+            "bytes": 15412,
+            "sha256": "2c2d1e099feed64fc6a0a2c4785b87cc3ba7cc5845c16e920b66a7281609dcd1",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-144-piece-02",
+      "name": "奶油黄圆领绞花针织衫",
+      "category": "上装",
+      "subtitle": "粗绞花从罗纹圆领落到腰间",
+      "description": "奶油黄针织衫用厚罗纹收住圆领和下摆，胸前竖排绞花在敞开的夹克里保留完整的一片浅色。写真中被夹克遮住的袖型、袖口罗纹和完整针目排列为设计推演。",
+      "color_name": "奶油黄",
+      "color_hex": "#E3CC98",
+      "design_material": "立体粗绞花与罗纹并置的织面。",
+      "notes": [
+        "针织下摆自然垂至高胯，腰部轮廓仍能分辨。"
+      ],
+      "asset": {
+        "asset_id": "product-look-144-piece-02-r1",
+        "file": "assets/products/look-144/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 205882,
+        "sha256": "a640ba8e38dab26243923ec519415ba714c2ea38c94ab972949850244eeab390",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 144,
+          "piece_index": 2,
+          "reference_asset_id": "look-144-female-01-v2-r1",
+          "shot_index": 2
+        }
+      ],
+      "gallery": [
+        {
+          "title": "罗纹圆领与纵向绞花",
+          "caption": "主图局部。罗纹领口接到胸前的纵向绞花，绞花列数和具体针目为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-144-piece-02-detail-01-r1",
+            "file": "assets/products/look-144/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 560,
+            "height": 700,
+            "bytes": 116958,
+            "sha256": "a5a274ca471b75fd1614cccdbb42f6c6971f1b3c6b02361e1468ff97da9aa829",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-144-piece-03",
+      "name": "墨青收脚圆弧长裤",
+      "category": "下装",
+      "subtitle": "裤腿微鼓，在脚踝上方收窄",
+      "description": "墨青长裤在膝部留出圆弧，到脚踝处轻轻收窄，裤口停在靴面上方。腰头、门襟、纽扣、袢带、斜插袋、前褶起点与细斜纹依据照片中可见轮廓作设计推演。",
+      "color_name": "墨青",
+      "color_hex": "#233D43",
+      "design_material": "墨青色哑面，带细浅斜纹观感。",
+      "notes": [
+        "窄下摆与浓咖色靴口保持清楚的高低层次。"
+      ],
+      "asset": {
+        "asset_id": "product-look-144-piece-03-r1",
+        "file": "assets/products/look-144/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 146648,
+        "sha256": "69b39d8d62e2497b677e66ac060908b4ce31489017e1254c81f03e9bba44bd23",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 144,
+          "piece_index": 3,
+          "reference_asset_id": "look-144-female-01-v2-r1",
+          "shot_index": 8
+        }
+      ],
+      "gallery": [
+        {
+          "title": "腰头与前褶",
+          "caption": "主图局部。叠穿遮住的腰头、纽扣、门襟、袢带、斜插袋与前褶起点，以及写真未显示的细斜纹为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-144-piece-03-detail-01-r1",
+            "file": "assets/products/look-144/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 632,
+            "height": 790,
+            "bytes": 90778,
+            "sha256": "d9a006f4d53f21b0d6e0ba97cf1678f4da66bec3d5ae88d0dcceece5823e9c60",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-144-piece-04",
+      "name": "浓咖色圆头弹力侧片短靴",
+      "category": "鞋履",
+      "subtitle": "浓咖圆头、侧松紧与低齿底",
+      "description": "浓咖色圆头短靴以深色弹力侧片衔接短靴筒，低矮的深色齿底贴近湿石地面。靴口收边、松紧边缝、鞋面微纹和底缘齿形为设计推演。",
+      "color_name": "浓咖色",
+      "color_hex": "#493930",
+      "design_material": "低光泽平滑鞋面、深色松紧面和细齿底的视觉组合。",
+      "notes": [
+        "坐姿写真露出靴筒、两只圆鞋头和深色底缘。"
+      ],
+      "asset": {
+        "asset_id": "product-look-144-piece-04-r1",
+        "file": "assets/products/look-144/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 95900,
+        "sha256": "c9690746c9045a5e92e074fa33b7590538d8b2304244ef245104d77ba258def6",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 144,
+          "piece_index": 4,
+          "reference_asset_id": "look-144-female-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "gallery": [
+        {
+          "title": "侧松紧与靴口",
+          "caption": "主图局部。裤口遮住的靴口收边和写真中难以辨认的松紧边缝、鞋面微纹及底缘齿形为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-144-piece-04-detail-01-r1",
+            "file": "assets/products/look-144/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 480,
+            "height": 600,
+            "bytes": 48906,
+            "sha256": "cd77bf25559ee0a0d5ae9031fdf9aeaa93ba50a29dffbaf0d752c7c3e9978105",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }

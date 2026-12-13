@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-13-01",
+  "publish_date": "2026-12-13",
+  "published_at": "2026-12-13T08:07:52+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海普陀 · 巧克力甜品节",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-13T08:05:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://sww.sh.gov.cn/swdt/20261210/39367741588f444396f8827969a29639.html",
+        "published_at": "2026-12-09",
+        "summary": "上海普陀发布消息，确认「啊巧！」巧克力甜品节于 12 月 11 日至 13 日在中海真如环宇城 MAX 银杏广场举行。"
+      },
+      {
+        "url": "https://www.51ldb.com/shsldb/cj/content/01a264262eecc001000066d533acd97d.html",
+        "published_at": "2026-12-11",
+        "summary": "《劳动报》陆燕婷的现场图文报道记录了巧克力摊位及商场银杏大道的冬日布置。"
+      }
+    ],
+    "weather": {
+      "url": "https://sh.weather.com.cn/indexOnline.shtml",
+      "forecast_date": "2026-12-13",
+      "checked_at": "2026-12-13T08:05:00+08:00",
+      "summary": "中国天气网 12 月 13 日 05:30 发布的普陀区预报为中雨转小雨，8–13℃，风力小于 3 级。",
+      "styling_reason": "有檐通道衔接室内，连帽夹克和厚绞花针织便于叠穿。收脚裤露出短靴，裤口远离湿地。"
+    }
+  },
+  "looks": [
+    {
+      "id": 144,
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "model_only": false,
+      "title": "真如·雨棚下的可可香",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "深梅紫连帽外套敞开，露出奶油黄的绞花针织。墨青圆弧裤在脚踝收窄，留出一截浓咖色短靴。",
+      "mood": "她沿着有檐通道走向摊位，在柜台前俯身挑一块巧克力。等屋檐滴下雨水，她举起纸杯，招呼你尝一口。",
+      "scene": "取材于 12 月 11 日至 13 日在上海普陀中海真如环宇城 MAX 银杏广场举行的「啊巧！」巧克力甜品节。写真以湿地、木质摊台和玻璃廊道演绎逛市集的片段。12 月 13 日普陀预报 8–13℃，中雨转小雨，风力小于 3 级。",
+      "tags": [
+        "上海普陀",
+        "真如银杏广场",
+        "巧克力甜品节",
+        "雨天叠穿",
+        "绞花针织"
+      ],
+      "palette": [
+        "#4B343F",
+        "#E3CC98",
+        "#233D43",
+        "#493930"
+      ],
+      "details": [
+        "梅紫外套内侧的深色拉链沿前襟自然垂下，奶油黄针织的粗绞花从圆领延伸到罗纹下摆。",
+        "墨青裤腿在膝侧留出余量，到裤口收窄，浓咖色短靴的深色侧片露出一截。"
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "深梅紫斜袋连帽夹克"
+        },
+        {
+          "role": "上装",
+          "name": "奶油黄圆领绞花针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "墨青收脚圆弧长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "浓咖色圆头弹力侧片短靴"
+        }
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿着雨棚走来",
+          "emotion": "闭唇浅笑，望向观者",
+          "pose": "双臂自然向两边打开，向前迈步",
+          "framing": "正面全身，前脚清楚，后脚被步态遮挡"
+        },
+        {
+          "index": 2,
+          "title": "到这边来",
+          "emotion": "露齿笑，直视观者",
+          "pose": "举起一只手，张开掌心打招呼",
+          "framing": "腰上中景，连帽外套和绞花正面清楚"
+        },
+        {
+          "index": 3,
+          "title": "挑一块可可",
+          "emotion": "垂眼专注",
+          "pose": "双手靠后，俯身看木台上的巧克力",
+          "framing": "侧身全景，两只短靴都在画面内"
+        },
+        {
+          "index": 4,
+          "title": "尝到一点惊喜",
+          "emotion": "睁眼张嘴，望向观者",
+          "pose": "用两指将一小块巧克力举到脸侧",
+          "framing": "胸上近景，圆领和胸前绞花清晰"
+        },
+        {
+          "index": 5,
+          "title": "手心里的热杯",
+          "emotion": "安静浅笑，望向观者",
+          "pose": "坐在木凳上，双手捧纸杯，两脚落地",
+          "framing": "坐姿全身，两只短靴与侧片可见"
+        },
+        {
+          "index": 6,
+          "title": "看看玻璃外的雨",
+          "emotion": "神情平静，望向窗外",
+          "pose": "把一缕长发拢到耳后",
+          "framing": "侧身中景，夹克袖口和雨滴都入镜"
+        },
+        {
+          "index": 7,
+          "title": "在木台前笑出声",
+          "emotion": "张口大笑，笑得眯起眼",
+          "pose": "一手贴近锁骨，侧头笑起来",
+          "framing": "胸上近景"
+        },
+        {
+          "index": 8,
+          "title": "伸手试一滴雨",
+          "emotion": "侧望雨幕，闭唇微笑",
+          "pose": "一手插袋，另一手掌心朝上探出屋檐",
+          "framing": "全身，裤腿轮廓与两只短靴完整入镜"
+        },
+        {
+          "index": 9,
+          "title": "也给你暖一暖手",
+          "emotion": "微偏嘴角，直视观者",
+          "pose": "把素色纸杯递向镜头",
+          "framing": "胸上中近景，纸杯在前景"
+        }
+      ],
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-144-female-01-v2-r1",
+        "file": "assets/looks/2026-12-13/look-144-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 254452,
+        "sha256": "56c3d8f3abf63c09e0d56e1b348e35c453487f60c1ed8fe468a8a85735e72476",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 8
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-144-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-13/look-144-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 279214,
+        "sha256": "44a3e3d0d8b20d54cfaf1ce2bbd43dfc5fa8ee0d68611b45a9e584c16ad44aa9",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 144
+}
