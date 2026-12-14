@@ -26,6 +26,16 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_34652248",
         "published_at": "2026-12-09",
         "summary": "澎湃新闻的上海街头图片记录了降温后厚冬装的实际穿着。"
+      },
+      {
+        "url": "https://english.shanghai.gov.cn/en-UpcomingExpos/20261130/f3ea0ad90f9a47eaa7cac320f7b94701.html",
+        "published_at": "2026-11-30",
+        "summary": "上海市政府发布上海男士生活方式博览会的举办时间、长宁会场和男装、户外等主题。"
+      },
+      {
+        "url": "https://www.jfdaily.com/sgh/detail?id=4110972",
+        "published_at": "2026-12-12",
+        "summary": "上观新闻记者李嵩楠的现场报道记录四大主题展区，以及东华大学在现场展示的面料研发与原创男装成果。"
       }
     ],
     "weather": {
@@ -174,6 +184,144 @@
         "sha256": "bfd6bd1fa3b03e46b68945086eb88a44739c96efed67a6ffe55014e26f4ef1f5",
         "visibility": "public"
       }
+    },
+    {
+      "id": 147,
+      "model_id": "male-01",
+      "model_only": true,
+      "title": "长宁·把布样递近",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "黑樱桃红中长外套敞开，露出燕麦色半高领的细罗纹。墨蓝单褶长裤微收，裤脚落在深咖色圆头德比鞋上方。",
+      "mood": "他从雨棚下走进展厅，在样布台前拣起一片深灰布样递给你看。听完一句玩笑，他笑着把布样放回桌上，又在玻璃门边招呼你一起走。",
+      "scene": "取材于上海长宁世贸商城的 2026 中国（上海）国际男士生活方式博览会暨上海男士时尚周。玻璃门廊和样布台为写真场景演绎。中国天气网 12 月 14 日 05:30 预报长宁 5–8℃，白天小雨、北风小于 3 级，夜间阴、西北风小于 3 级。长外套和针织适合檐下短程步行，进展厅后可敞襟。",
+      "tags": [
+        "上海长宁",
+        "上海世贸商城",
+        "男士生活方式博览会",
+        "冬日叠穿",
+        "雨天看展"
+      ],
+      "palette": [
+        "#563039",
+        "#C7B9A4",
+        "#222D43",
+        "#382A26"
+      ],
+      "details": [
+        "外套的宽尖领和哑光衣面形成平直的外轮廓，燕麦色短立领沿门襟露出，细罗纹顺着胸前垂下。",
+        "墨蓝裤前留出一道褶量，收窄的裤口让低帮德比鞋的圆头和开放式系带更清楚。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "从雨棚下走来",
+          "emotion": "看向观者，闭唇微笑",
+          "pose": "一手放在口袋里，另一臂随步摆动，前脚踏在湿石面上",
+          "framing": "正面全身，后鞋有部分遮挡"
+        },
+        {
+          "index": 2,
+          "title": "扶住玻璃门",
+          "emotion": "专注地望向入场方向",
+          "pose": "身体侧转，抬手握住竖门把",
+          "framing": "侧身中景，展示外套翻领与袖身"
+        },
+        {
+          "index": 3,
+          "title": "绕过样布台",
+          "emotion": "看向观者，露齿笑",
+          "pose": "双臂自然落下，错步从低展台旁走过",
+          "framing": "正面全身，两只鞋完整可见"
+        },
+        {
+          "index": 4,
+          "title": "把布样递近",
+          "emotion": "看着观者，略张嘴像在询问",
+          "pose": "指尖捏住一角，把布样抬到胸前",
+          "framing": "胸上近景，布样与半高领同框"
+        },
+        {
+          "index": 5,
+          "title": "在展台边笑出声",
+          "emotion": "望向观者，张口大笑",
+          "pose": "停在桌边，手落向台面的布样",
+          "framing": "三分之四中景，神情与手势可辨"
+        },
+        {
+          "index": 6,
+          "title": "把布样放回去",
+          "emotion": "垂眼看着布样落下，神情平静",
+          "pose": "站稳后伸手把布样递回台面",
+          "framing": "三分之四全身，两只鞋与外套衣摆可见"
+        },
+        {
+          "index": 7,
+          "title": "在玻璃边停一停",
+          "emotion": "与观者对视，神情舒缓",
+          "pose": "在有雨点的玻璃边静下来，肩放松",
+          "framing": "正面头肩近景，短立领与翻领并置"
+        },
+        {
+          "index": 8,
+          "title": "扶着长凳起身",
+          "emotion": "抬眼望向观者，闭唇浅笑",
+          "pose": "一手扶凳沿，屈膝起身，两脚踏稳",
+          "framing": "中全身，两只鞋完整可见"
+        },
+        {
+          "index": 9,
+          "title": "招呼你一同出门",
+          "emotion": "直视观者，轻轻露齿笑",
+          "pose": "站在玻璃门旁，伸出空手示意同行",
+          "framing": "正面中景，手掌和敞襟入镜"
+        }
+      ],
+      "edition": "v2",
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "asset": {
+        "asset_id": "look-147-male-01-v2-r1",
+        "file": "assets/looks/2026-12-14/look-147-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 191298,
+        "sha256": "2ac2ff2e6f519036a5d48172538102c196e3074ab31972bbc8a826b75c9992ea",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-147-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-14/look-147-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 110638,
+        "sha256": "796a344c61b12a0986788dc575b8c193539731244958df1d1df32294efa49906",
+        "visibility": "public"
+      },
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "黑樱桃红尖领中长外套"
+        },
+        {
+          "role": "上装",
+          "name": "燕麦色半高领细罗纹针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "墨蓝单褶微收长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "深咖色圆头系带德比鞋"
+        }
+      ]
     }
   ],
   "cover_look_id": 146
