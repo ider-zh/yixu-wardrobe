@@ -144,4 +144,5 @@ window.WardrobeLookbookDesigns = {
   143: {"layout":"left","mood":"stripe","type":"hei","frame":"inset","ink":"#263142","paper":"#F1EBDE","accent":"#735328","glow":"#BFA98A","scale":1.07,"tracking":0.024,"portraitWeight":1.38,"titleMeasure":8.3},
   144: {"layout":"right","mood":"light","type":"song","frame":"mat","ink":"#382831","paper":"#F2E9D9","accent":"#604153","glow":"#AD8963","scale":1.08,"tracking":0.065,"portraitWeight":1.27,"titleMeasure":8.9},
   145: {"layout":"split","mood":"grid","type":"modern","frame":"line","ink":"#2B3734","paper":"#EFEBE2","accent":"#684541","glow":"#B8AAA1","scale":1.04,"tracking":0.025,"portraitWeight":1.3,"titleMeasure":8.35},
+  146: {"layout": "left", "mood": "stripe", "type": "song", "frame": "line", "ink": "#30313A", "paper": "#F3EBDB", "accent": "#784235", "glow": "#C7A079", "scale": 1.06, "tracking": 0.033, "portraitWeight": 1.32, "titleMeasure": 8.15},
 };

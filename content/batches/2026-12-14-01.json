@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-14-01",
+  "publish_date": "2026-12-14",
+  "published_at": "2026-12-14T08:08:31+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海冬日穿搭",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-14T08:07:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.jingan.gov.cn/rmtzx/003001/20261207/94e0a41a-f9e7-4be9-932d-46f952c7bccf.html?type=2",
+        "published_at": "2026-12-07",
+        "summary": "静安区融媒体中心报道嘉里中心南广场的帐篷装置与戏幕市集，市集从 12 月 4 日持续至 2027 年 1 月 1 日。"
+      },
+      {
+        "url": "https://sh.people.com.cn/n2/2026/1207/c134768-41771792.html",
+        "published_at": "2026-12-07",
+        "summary": "人民网转载上观新闻现场报道，记录了南广场层叠的复古帐篷与冬日市集动线。"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34652248",
+        "published_at": "2026-12-09",
+        "summary": "澎湃新闻的上海街头图片记录了降温后厚冬装的实际穿着。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-14",
+      "checked_at": "2026-12-14T08:07:00+08:00",
+      "summary": "中国天气网 12 月 14 日 05:30 发布的静安区预报为 5–8℃，白天小雨、北风小于 3 级，夜间阴、西北风小于 3 级。",
+      "styling_reason": "广场和门廊之间有短程步行，绗缝夹克配针织可随室内外温差开合。直筒绒面长裤遮住腿部，低跟系带短靴适合走过潮湿石面。"
+    }
+  },
+  "looks": [
+    {
+      "id": 146,
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "model_only": false,
+      "title": "静安·走到帐篷灯下",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "砖红绗缝夹克敞开，露出墨蓝细罗纹针织。暖象牙白灯芯绒直筒裤垂到靴口，脚下是一双石墨黑圆头系带短靴。",
+      "mood": "她从玻璃门边走来，抬头看亮起的小灯，伸手招呼你一起走近。转身离开前，她还回头挥了挥手。",
+      "scene": "取材于上海静安嘉里中心南广场的「戏梦冬日」。写真以复古帐篷装置、低处暖灯和玻璃门廊演绎冬日散步。12 月 14 日静安预报 5–8℃，白天小雨、夜间阴，北风转西北风，均小于 3 级。",
+      "tags": [
+        "上海静安",
+        "嘉里中心南广场",
+        "戏梦冬日",
+        "冬日叠穿",
+        "灯芯绒"
+      ],
+      "palette": [
+        "#764639",
+        "#253549",
+        "#E1D6C2",
+        "#2D3033"
+      ],
+      "details": [
+        "宽翻领和横向绗缝撑起夹克轮廓，敞开的门襟露出墨蓝针织的纵向罗纹。",
+        "暖象牙白裤腿沿细绒条直落，裤口在靴帮上方留出系带和圆头的轮廓。"
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "砖红宽翻领横绗夹克"
+        },
+        {
+          "role": "上装",
+          "name": "墨蓝圆领细罗纹针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "暖象牙白细条灯芯绒直筒裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "石墨黑圆头系带短靴"
+        }
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "从玻璃门边走来",
+          "emotion": "闭唇浅笑，直视观者",
+          "pose": "一手插袋，另一臂随步伐自然摆动",
+          "framing": "正面全身，后脚被步态部分遮挡"
+        },
+        {
+          "index": 2,
+          "title": "先听见广场的动静",
+          "emotion": "抬眉侧望，带一点好奇",
+          "pose": "指尖贴到耳边，把头发顺到一旁",
+          "framing": "腰上中景，宽翻领和横绗清楚"
+        },
+        {
+          "index": 3,
+          "title": "招呼你靠近",
+          "emotion": "露齿笑，直视观者",
+          "pose": "伸手，掌心朝上邀请观者",
+          "framing": "全身，两只短靴完整入镜"
+        },
+        {
+          "index": 4,
+          "title": "抬头看见灯",
+          "emotion": "微张嘴，惊喜地看向侧上方",
+          "pose": "一手在翻领旁收拢长发",
+          "framing": "胸上近景，翻领和领口入镜"
+        },
+        {
+          "index": 5,
+          "title": "边走边笑出声",
+          "emotion": "张口大笑，望向观者",
+          "pose": "双臂自然打开，向镜头迈步",
+          "framing": "正面全身，后脚被步态部分遮挡"
+        },
+        {
+          "index": 6,
+          "title": "指向脚边的暖灯",
+          "emotion": "俏皮眨眼，抿嘴笑着望向观者",
+          "pose": "一手插袋，另一手向斜下方指灯",
+          "framing": "大腿上方中景，针织下摆和细绒条清楚"
+        },
+        {
+          "index": 7,
+          "title": "整理袖口再走",
+          "emotion": "低头专注",
+          "pose": "双手整理袖口，一只脚轻轻抬起",
+          "framing": "全身，两只短靴的鞋头与鞋底边缘可见"
+        },
+        {
+          "index": 8,
+          "title": "挥手道别",
+          "emotion": "闭唇微笑，直视观者",
+          "pose": "在肩旁抬起手掌，轻轻挥手",
+          "framing": "腰上近景，圆领和掌心清楚"
+        },
+        {
+          "index": 9,
+          "title": "回头再看一眼",
+          "emotion": "回眸微笑，望向观者",
+          "pose": "背身迈步，转头看向镜头",
+          "framing": "三分之二背身全景，两只短靴入镜"
+        }
+      ],
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-146-female-01-v2-r1",
+        "file": "assets/looks/2026-12-14/look-146-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 229722,
+        "sha256": "cd7b282b1f8d8c9122a8f887fa7ad8a1dd9639564c75c590f33b2578156cd538",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-146-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-14/look-146-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 211340,
+        "sha256": "bfd6bd1fa3b03e46b68945086eb88a44739c96efed67a6ffe55014e26f4ef1f5",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 146
+}

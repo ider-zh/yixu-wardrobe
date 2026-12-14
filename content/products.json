@@ -34337,6 +34337,184 @@
           }
         }
       ]
+    },
+    {
+      "product_id": "look-146-piece-01",
+      "name": "砖红宽翻领横绗夹克",
+      "category": "外套",
+      "subtitle": "哑面布纹与横向绗缝",
+      "description": "宽翻领下是横向绗缝，斜插袋沿下半身两侧收边。写真中夹克敞穿，主图的扣合门襟和遮挡的领座内侧为设计推演。",
+      "color_name": "砖红",
+      "color_hex": "#764639",
+      "design_material": "细密低反光的织面，有轻微绗缝起伏。",
+      "notes": [
+        "敞襟时，砖红门襟从两侧框住墨蓝针织。"
+      ],
+      "asset": {
+        "asset_id": "product-look-146-piece-01-r1",
+        "file": "assets/products/look-146/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 84248,
+        "sha256": "dcd5b1e8733b420ec85dd8e1806fda3c40490efced3f436a599e6082d2eb3814",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 146,
+          "piece_index": 1,
+          "reference_asset_id": "look-146-female-01-v2-r1",
+          "shot_index": 4
+        }
+      ],
+      "gallery": [
+        {
+          "title": "翻领与横绗线",
+          "caption": "宽翻领、领尖走线与首道横绗线。领座内侧、按扣近观形态及走线为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-146-piece-01-detail-01-r1",
+            "file": "assets/products/look-146/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 155318,
+            "sha256": "bded78ddc8bcda8b699a71fc6f49fbdf3fd8df614e5185dafedded6fe4073bc8",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-146-piece-02",
+      "name": "墨蓝圆领细罗纹针织衫",
+      "category": "上装",
+      "subtitle": "从圆领延伸到下摆的细罗纹",
+      "description": "细竖罗纹从浅圆领往下排开，袖口和下摆收在罗纹边。夹克遮挡的袖身、肩袖接合、后领内侧与完整下摆为设计推演。",
+      "color_name": "墨蓝",
+      "color_hex": "#253549",
+      "design_material": "细竖罗纹针织纹理。",
+      "notes": [
+        "第 6 镜可见外套敞襟之间的前片和下摆。"
+      ],
+      "asset": {
+        "asset_id": "product-look-146-piece-02-r1",
+        "file": "assets/products/look-146/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 146584,
+        "sha256": "4676c67bd5e8c56298b5b5544331474b13f47aea312e3e2a22f4c6066d1e8031",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 146,
+          "piece_index": 2,
+          "reference_asset_id": "look-146-female-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "gallery": [
+        {
+          "title": "圆领与细罗纹",
+          "caption": "细竖罗纹沿前片排开，接到圆领领边。后领内侧和近观针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-146-piece-02-detail-01-r1",
+            "file": "assets/products/look-146/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 276188,
+            "sha256": "5237c1b4109657e6ab56254560db487b71e522d4427859261ca266b401333571",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-146-piece-03",
+      "name": "暖象牙白细条灯芯绒直筒裤",
+      "category": "下装",
+      "subtitle": "细纵纹和落到靴口的直筒线条",
+      "description": "细窄绒条顺着裤腿垂到平直的裤口。针织遮住了写真中的裤腰，主图的腰头、纽扣和门襟为设计推演。",
+      "color_name": "暖象牙白",
+      "color_hex": "#E1D6C2",
+      "design_material": "暖象牙白细条灯芯绒的哑光外观。",
+      "notes": [
+        "裤脚在靴帮上方收住，走动时仍能看见鞋头和系带。"
+      ],
+      "asset": {
+        "asset_id": "product-look-146-piece-03-r1",
+        "file": "assets/products/look-146/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 67616,
+        "sha256": "e1241694dda2b2398d07882db14d05b0cc2995bdca4985385eb07826af040ae4",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 146,
+          "piece_index": 3,
+          "reference_asset_id": "look-146-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "gallery": [
+        {
+          "title": "细纵纹与平直裤脚",
+          "caption": "沿用写真可见的细纵纹与平直裤脚。写真未能分辨收边走线，图中走线为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-146-piece-03-detail-01-r1",
+            "file": "assets/products/look-146/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 99074,
+            "sha256": "fa203a8800e8f4d90c69e08a0cf02cf4bb045d388cdbd7835b93c1787bd5830f",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-146-piece-04",
+      "name": "石墨黑圆头系带短靴",
+      "category": "鞋履",
+      "subtitle": "圆头、同色鞋带与低底",
+      "description": "圆润鞋头配同色交叉系带，鞋底稍厚，鞋跟低。写真中裤脚遮住部分靴口，主图的靴口接缝和鞋眼近观细节为设计推演。",
+      "color_name": "石墨黑",
+      "color_hex": "#2D3033",
+      "design_material": "微哑的平滑鞋面与深色鞋底边缘。",
+      "notes": [
+        "第 7 镜一只靴子抬起，能对照侧轮廓和落地一只的正面。"
+      ],
+      "asset": {
+        "asset_id": "product-look-146-piece-04-r1",
+        "file": "assets/products/look-146/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 38464,
+        "sha256": "bc6374a293dc90ecc9381ac584c654b8608b718d901d4d0fbe200e7340144072",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 146,
+          "piece_index": 4,
+          "reference_asset_id": "look-146-female-01-v2-r1",
+          "shot_index": 7
+        }
+      ]
     }
   ]
 }
