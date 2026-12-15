@@ -34716,6 +34716,184 @@
           }
         }
       ]
+    },
+    {
+      "product_id": "look-148-piece-01",
+      "name": "暗苔绿立领中长外套",
+      "category": "外套",
+      "subtitle": "立领、斜插袋和中长直身衣摆",
+      "description": "偏宽的立领随门襟敞开，前身两侧留有斜插袋。主图补全了写真未显示的闭合门襟叠合、领口内缘与接缝，这些部位属于设计推演。",
+      "color_name": "暗苔绿",
+      "color_hex": "#3E4132",
+      "design_material": "哑光细密织面，衣摆和手臂处有轻微折痕。",
+      "notes": [
+        "第 9 镜可同时对照立领、敞襟及落到大腿的下摆。"
+      ],
+      "asset": {
+        "asset_id": "product-look-148-piece-01-r1",
+        "file": "assets/products/look-148/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 46166,
+        "sha256": "c6bc42a842b28917cbcf848bcd33056cad6f996a3aee6f8d3d73a9646ad83a06",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 148,
+          "piece_index": 1,
+          "reference_asset_id": "look-148-female-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "gallery": [
+        {
+          "title": "斜插袋与门襟边缘",
+          "caption": "沿用第 2 镜可见的斜袋开口与哑面织纹。写真无法辨清袋口收边和门襟近观走线，图中这些部位为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-148-piece-01-detail-01-r1",
+            "file": "assets/products/look-148/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 148332,
+            "sha256": "209d61e74fabf527697c413adfaea00aa53cb80aa9b038fe24fa433083601515",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-148-piece-02",
+      "name": "雾丁香色半高领罗纹针织衫",
+      "category": "上装",
+      "subtitle": "半高领接住纵向罗纹",
+      "description": "半高领下的纵向罗纹一路延至平直下摆，袖口延续同色纹理。写真里外套遮住肩袖衔接与完整侧线，主图的对应部位按可见纹路作设计推演。",
+      "color_name": "雾丁香",
+      "color_hex": "#A89AAE",
+      "design_material": "雾丁香灰紫色的粗罗纹针织外观。",
+      "notes": [
+        "第 2 镜清楚呈现领口、前片和抬手时露出的袖口。"
+      ],
+      "asset": {
+        "asset_id": "product-look-148-piece-02-r1",
+        "file": "assets/products/look-148/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 266016,
+        "sha256": "dd284cea75f448cf5a29f0ed5621d984c7652bc4f3b1c031d099e297a1d5ece6",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 148,
+          "piece_index": 2,
+          "reference_asset_id": "look-148-female-01-v2-r1",
+          "shot_index": 2
+        }
+      ],
+      "gallery": [
+        {
+          "title": "半高领与胸前罗纹",
+          "caption": "近景展示领边与前片罗纹如何衔接。原写真无法辨认领内针法和近观针脚，图中按可见纹路作设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-148-piece-02-detail-01-r1",
+            "file": "assets/products/look-148/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 375122,
+            "sha256": "73d67285689e92f95769e07e66699a7b349332f2eab7d40e3c29a18299b2ea50",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-148-piece-03",
+      "name": "深茄紫平前宽直筒长裤",
+      "category": "下装",
+      "subtitle": "顺着压线落到靴口的宽直裤腿",
+      "description": "深茄紫平前长裤从大腿沿压线直落，平裤口停在靴面上方。写真中针织衫与外套遮住腰头和大部分袋口，主图的腰头、斜袋口及隐蔽闭合为设计推演。",
+      "color_name": "深茄紫",
+      "color_hex": "#332931",
+      "design_material": "深茄紫近黑的哑光织面与平直垂感。",
+      "notes": [
+        "第 9 镜正面可见两条宽直裤腿和鞋头之间的留量。"
+      ],
+      "asset": {
+        "asset_id": "product-look-148-piece-03-r1",
+        "file": "assets/products/look-148/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 22220,
+        "sha256": "6d9382f9fe589559e2c3757c769ce165c490f1b91978d580055fc1c9d68bb484",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 148,
+          "piece_index": 3,
+          "reference_asset_id": "look-148-female-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "gallery": [
+        {
+          "title": "压线与平直裤脚",
+          "caption": "斜侧近景展示纵向压线落到平直裤脚。原写真无法辨认脚口走线与近观织纹，这些细节为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-148-piece-03-detail-01-r1",
+            "file": "assets/products/look-148/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 60710,
+            "sha256": "7cc787f2d3282f108af6c72c519dcbfa974b8c4d27eed313f29e0e421460b06b",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-148-piece-04",
+      "name": "深咖黑柔方头低跟踝靴",
+      "category": "鞋履",
+      "subtitle": "柔方鞋头配低宽跟",
+      "description": "深咖黑踝靴以圆润的方头接上薄深色外底和低宽跟。裤脚多遮住靴口和鞋面上部，主图中的靴口高度、口缘和外侧处理为设计推演。",
+      "color_name": "深咖黑",
+      "color_hex": "#352D29",
+      "design_material": "低反光的平滑鞋面及深色外底边缘。",
+      "notes": [
+        "第 7 镜在跨步中露出两只靴子的侧面，方便看鞋头与低宽跟的比例。"
+      ],
+      "asset": {
+        "asset_id": "product-look-148-piece-04-r1",
+        "file": "assets/products/look-148/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 33126,
+        "sha256": "e42bdf0e0a0193f1c7fff6c1e96c73129b6282a4b6e18b08326a99b7684d2090",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 148,
+          "piece_index": 4,
+          "reference_asset_id": "look-148-female-01-v2-r1",
+          "shot_index": 7
+        }
+      ]
     }
   ]
 }

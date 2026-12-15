@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-15-01",
+  "publish_date": "2026-12-15",
+  "published_at": "2026-12-15T08:09:04+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海冬日穿搭",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-15T08:03:30+08:00",
+    "trend_sources": [
+      {
+        "url": "https://swfc-shanghai.com/up_pdf/1795704383_97761.pdf#page=2",
+        "published_at": "2026-11-26",
+        "summary": "森大厦（上海）公布「巡乐雪境」一楼大厅美陈从 11 月 23 日持续至 12 月 25 日，并列出装置及外圈夜间点灯安排。"
+      },
+      {
+        "url": "https://kandian.sina.cn/article_2010666107_77d8547b02001l91n.html?from=travel",
+        "published_at": "2026-11-25",
+        "summary": "劳动报社现场报道记录了落雪主树、水晶球装置及大厅的暖光布置。"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34652248",
+        "published_at": "2026-12-09",
+        "summary": "澎湃新闻以 12 月 6 日和 8 日的上海街头照片记录降温前后的冬装变化。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/hd.shtml",
+      "forecast_date": "2026-12-15",
+      "checked_at": "2026-12-15T08:03:30+08:00",
+      "summary": "中国天气网 12 月 14 日 18:00 发布的浦东区预报为 4–7℃，白天阴、北风小于 3 级，夜间小雨、西北风小于 3 级。",
+      "styling_reason": "从露天街面到玻璃大厅有一段短步行，立领中长外套可随室内外温差开合。罗纹针织和全长长裤覆盖颈部与腿部，低宽跟踝靴方便走过门厅石面。"
+    }
+  },
+  "looks": [
+    {
+      "id": 148,
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "model_only": false,
+      "title": "陆家嘴·玻璃里的雪松灯",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "暗苔绿中长外套敞开，露出雾丁香色罗纹针织。深茄紫宽直筒裤落到靴口，步伐里露出深咖黑的柔方鞋头。",
+      "mood": "她路过挂着雨痕的玻璃，在水晶球旁笑出了声。等走到门边，才想起来回头朝你挥手。",
+      "scene": "取材于上海环球金融中心一楼大厅的「巡乐雪境」。写真用玻璃门廊、暖白雪松和球形装置演绎一段冬日散步。12 月 15 日浦东预报 4–7℃，白天阴、夜间小雨，北风转西北风，均小于 3 级。",
+      "tags": [
+        "上海浦东",
+        "陆家嘴",
+        "巡乐雪境",
+        "冬日叠穿",
+        "罗纹针织"
+      ],
+      "palette": [
+        "#3E4132",
+        "#A89AAE",
+        "#332931",
+        "#352D29"
+      ],
+      "details": [
+        "外套立领沿敞开的门襟向外翻，衬出雾丁香色针织的竖罗纹。",
+        "宽直裤腿在走动时摆开，露出短靴的柔方鞋头和低宽鞋跟。"
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "暗苔绿立领中长外套"
+        },
+        {
+          "role": "上装",
+          "name": "雾丁香色半高领罗纹针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "深茄紫平前宽直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "深咖黑柔方头低跟踝靴"
+        }
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "沿着雨痕走进来",
+          "emotion": "闭唇浅笑，直接看向镜头",
+          "pose": "迎着观者向前走，双臂自然垂摆",
+          "framing": "正面全身，前靴清楚，后靴部分遮挡"
+        },
+        {
+          "index": 2,
+          "title": "在玻璃旁理衣领",
+          "emotion": "平静专注，直视观者",
+          "pose": "抬手捏住外套立领边缘",
+          "framing": "腰上近景，针织领和前片入镜"
+        },
+        {
+          "index": 3,
+          "title": "来这边看",
+          "emotion": "露齿笑，望向观者",
+          "pose": "伸掌指引大厅的方向",
+          "framing": "全身，两只短靴完整入镜"
+        },
+        {
+          "index": 4,
+          "title": "忽然看见满树灯",
+          "emotion": "惊讶地张嘴，望向侧上方",
+          "pose": "抬手把耳边长发拨开",
+          "framing": "近景，树枝进入画幅边缘"
+        },
+        {
+          "index": 5,
+          "title": "水晶球旁笑出声",
+          "emotion": "张口大笑，目光朝向观者",
+          "pose": "双手松开垂在两侧，笑时身体轻轻后仰",
+          "framing": "全身，球形装置和完整双靴入镜"
+        },
+        {
+          "index": 6,
+          "title": "把针织袖口拉齐",
+          "emotion": "低头专注",
+          "pose": "一手按住另一侧外套袖口，露出针织罗纹",
+          "framing": "中景，两层袖口清楚"
+        },
+        {
+          "index": 7,
+          "title": "跨过石面上的灯影",
+          "emotion": "抿唇侧目，回看观者",
+          "pose": "侧身跨出大步，两臂随步伐前后摆动",
+          "framing": "侧面全身，双靴的鞋头、侧形和鞋跟可见"
+        },
+        {
+          "index": 8,
+          "title": "转身挥一挥手",
+          "emotion": "开朗露齿笑，直视观者",
+          "pose": "把摊开的手掌抬到脸旁挥手",
+          "framing": "腰上近景，手掌与针织领入镜"
+        },
+        {
+          "index": 9,
+          "title": "在门垫上停一下",
+          "emotion": "神情平静，直视观者",
+          "pose": "双脚分开站定，一手插袋",
+          "framing": "正面全身，平前裤腿和完整双靴入镜"
+        }
+      ],
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-148-female-01-v2-r1",
+        "file": "assets/looks/2026-12-15/look-148-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 228470,
+        "sha256": "e4273aac0b30bcae7cdae4845d8a9bcc37d9c09866fa8164bf9eb3fc5c6e687c",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-148-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-15/look-148-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 196980,
+        "sha256": "bc07e3e9b786c32c453346534e09f80bb82291fd4353520a7678f03a6aec752c",
+        "visibility": "public"
+      }
+    }
+  ],
+  "cover_look_id": 148
+}
