@@ -26,6 +26,16 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_34652248",
         "published_at": "2026-12-09",
         "summary": "澎湃新闻以 12 月 6 日和 8 日的上海街头照片记录降温前后的冬装变化。"
+      },
+      {
+        "url": "https://www1.meet-in-shanghai.net/cn/news/french-national-treasures-arrive-in-shanghai-the-s%C3%A8vres-court-porcelain-art-exhibition-will-open-to-the-public-starting-tomorrow-502837/",
+        "published_at": "2026-12-10",
+        "summary": "上海市文旅推广网公布外滩源壹号塞弗尔宫廷瓷艺展的公众展期、开放时间和展厅地点。"
+      },
+      {
+        "url": "https://wap.xinmin.cn/content/32910877.html",
+        "published_at": "2026-12-10",
+        "summary": "新民晚报记者杨玉红现场报道二楼展柜里的白瓷及展览叙事。"
       }
     ],
     "weather": {
@@ -174,6 +184,144 @@
         "sha256": "bc07e3e9b786c32c453346534e09f80bb82291fd4353520a7678f03a6aec752c",
         "visibility": "public"
       }
+    },
+    {
+      "id": 149,
+      "model_id": "male-01",
+      "model_only": true,
+      "title": "外滩源·隔柜看白瓷",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "陶土浅褐外套在步行时自然摆开，露出瓶绿色圆领针织。深板岩灰长裤直落到咖啡棕绒面短靴上，把展厅的暖光与门外的灰天连在一起。",
+      "mood": "他沿着石柱走进展厅，在玻璃前停下，伸手请你看灯下的白瓷。等你说完一句玩笑，他笑出了声，坐一会儿才又起身。",
+      "scene": "取材于黄浦外滩源壹号二楼的塞弗尔宫廷瓷艺展。画面里的展柜、器物和观展情节为写真演绎。中国天气网 12 月 15 日 05:30 预报黄浦 4–6℃，白天阴、北风小于 3 级，夜间阴、西北风小于 3 级。中长外套和圆领针织便于短程步行和入馆后的换层。",
+      "tags": [
+        "上海黄浦",
+        "外滩源壹号",
+        "塞弗尔瓷艺展",
+        "冬日叠穿",
+        "阴天看展"
+      ],
+      "palette": [
+        "#A68D72",
+        "#2C3730",
+        "#393839",
+        "#654E3D"
+      ],
+      "details": [
+        "陶土浅褐外套用一粒深色领下扣定住上段轮廓，敞襟里露出针织衫的瓶绿圆领。",
+        "直筒裤在步行时从膝盖自然落下，坐下后能看到绒面短靴侧面的深色松紧。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "跨过石门廊",
+          "emotion": "专注看向行进方向",
+          "pose": "身体朝前，摆臂迈步，前脚鞋跟落向石面",
+          "framing": "三分之四全身，两只短靴大部可见"
+        },
+        {
+          "index": 2,
+          "title": "在门边回望",
+          "emotion": "平静而略带询问地看向观者",
+          "pose": "转向镜头，一手轻捏外套门襟",
+          "framing": "近中景，圆领、翻领与领下扣可辨"
+        },
+        {
+          "index": 3,
+          "title": "边走边打招呼",
+          "emotion": "看向观者，露齿笑",
+          "pose": "跨步走过展台，抬起一只手向你打招呼",
+          "framing": "正面全身，两只鞋完整可见"
+        },
+        {
+          "index": 4,
+          "title": "侧身看白瓷",
+          "emotion": "专注地看向一旁的展品",
+          "pose": "在展柜旁放慢脚步，头和身体一起转向柜内",
+          "framing": "侧身近景，瓷器和瓶绿圆领同时入镜"
+        },
+        {
+          "index": 5,
+          "title": "请你看这一件",
+          "emotion": "用询问的神情和观者对视",
+          "pose": "在展柜外错步站稳，向展品伸出手掌",
+          "framing": "三分之四全身，可见两只靴和中长衣摆"
+        },
+        {
+          "index": 6,
+          "title": "在石墙边笑出声",
+          "emotion": "望着观者张口大笑",
+          "pose": "肩膀放松，一手随笑抬到胸前",
+          "framing": "胸上近景，笑容和眼镜清晰"
+        },
+        {
+          "index": 7,
+          "title": "在木凳上歇脚",
+          "emotion": "对着观者轻轻闭唇笑",
+          "pose": "一手支住凳沿，一手搭在腿上，双脚着地",
+          "framing": "正面坐姿全身，短靴鞋头与侧面清晰"
+        },
+        {
+          "index": 8,
+          "title": "起身理好外套",
+          "emotion": "若有所思地看向下一段动线",
+          "pose": "从木凳旁站起，双手抚过外套下缘",
+          "framing": "近全身，能看到直筒裤的正面和裤脚"
+        },
+        {
+          "index": 9,
+          "title": "从门廊走回来",
+          "emotion": "看着观者轻快地露齿笑",
+          "pose": "肩膀自然放松，一脚抬跟，向镜头走来",
+          "framing": "正面全身，外套、针织和靴子同框"
+        }
+      ],
+      "edition": "v2",
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "asset": {
+        "asset_id": "look-149-male-01-v2-r1",
+        "file": "assets/looks/2026-12-15/look-149-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 162208,
+        "sha256": "acc155c7876d60392a2cc3b34b1a67b03d8f6be310d05ca8134d32e3abff3913",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 9
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-149-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-15/look-149-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 197040,
+        "sha256": "2574885962b7a5db72a9c5ed666229ae3b47257c685b62ef56ca68b76451f1d5",
+        "visibility": "public"
+      },
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "陶土浅褐翻领中长外套"
+        },
+        {
+          "role": "上装",
+          "name": "瓶绿色圆领针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "深板岩灰单褶直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "咖啡棕绒面切尔西短靴"
+        }
+      ]
     }
   ],
   "cover_look_id": 148

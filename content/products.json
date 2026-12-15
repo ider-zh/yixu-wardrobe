@@ -34894,6 +34894,202 @@
           "shot_index": 7
         }
       ]
+    },
+    {
+      "product_id": "look-149-piece-01",
+      "name": "陶土浅褐翻领中长外套",
+      "category": "外套",
+      "subtitle": "深色领扣与浅褐绒面",
+      "description": "陶土浅褐的外套垂至大腿，平翻领、斜向肩线和斜袋口在素色衣身上很清楚。写真里呈敞襟穿着，单品主图根据可见轮廓推演合襟后的门襟与领里。",
+      "color_name": "陶土浅褐",
+      "color_hex": "#A68D72",
+      "design_material": "细绒哑光织物观感",
+      "notes": [
+        "第 9 格可见翻领、敞襟和随步摆动的中长下摆。"
+      ],
+      "asset": {
+        "asset_id": "product-look-149-piece-01-r1",
+        "file": "assets/products/look-149/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 193750,
+        "sha256": "006380c4248faf76e697e0543daca41a5ac3312ef665c5c5daafedfe298bc79b",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 149,
+          "piece_index": 1,
+          "reference_asset_id": "look-149-male-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "gallery": [
+        {
+          "title": "翻领与深色领扣",
+          "caption": "翻领、深色圆扣和斜肩线参照写真呈现，扣眼及领口内侧走线为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-149-piece-01-detail-01-r1",
+            "file": "assets/products/look-149/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 264480,
+            "sha256": "bd961fd8e5700e59a4e39399c9b93664e13a47ddeb14c812334083c6519041ff",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-149-piece-02",
+      "name": "瓶绿色圆领针织衫",
+      "category": "上装",
+      "subtitle": "窄罗纹收边的深绿细针织",
+      "description": "低光泽的瓶绿细针织从敞襟外套间露出，窄罗纹沿圆领和下摆收边。长袖的完整轮廓、袖口及被外套遮挡的肩线为主图的设计推演。",
+      "color_name": "瓶绿色",
+      "color_hex": "#2C3730",
+      "design_material": "细密哑光针织观感",
+      "notes": [
+        "第 4 格看得到露出的圆领、胸前织面和罗纹下摆。"
+      ],
+      "asset": {
+        "asset_id": "product-look-149-piece-02-r1",
+        "file": "assets/products/look-149/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 277130,
+        "sha256": "88dd96d9727f4710f88280210420c1f6dfac8ac479e76afa637d3f2a4e7a7c3f",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 149,
+          "piece_index": 2,
+          "reference_asset_id": "look-149-male-01-v2-r1",
+          "shot_index": 4
+        }
+      ],
+      "gallery": [
+        {
+          "title": "圆领罗纹与细针织",
+          "caption": "正面圆领和细密织面取自写真的可见轮廓，后颈内侧与针脚形态为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-149-piece-02-detail-01-r1",
+            "file": "assets/products/look-149/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 308140,
+            "sha256": "2aec9beb0813a2bff777f40edc773417e703df9a3a177125b680c7370ecff4e9",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-149-piece-03",
+      "name": "深板岩灰单褶直筒长裤",
+      "category": "下装",
+      "subtitle": "从前幅浅褶垂到靴面",
+      "description": "深板岩灰长裤从前幅浅褶向下垂落，直筒裤管在短靴上方自然折叠。写真里腰头被针织衫和外套遮挡，主图的腰头、门襟和斜袋口为设计推演。",
+      "color_name": "深板岩灰",
+      "color_hex": "#454547",
+      "design_material": "细微绒感的哑光布面",
+      "notes": [
+        "第 8 格能看清两侧裤管、前幅垂线和平口裤脚。"
+      ],
+      "asset": {
+        "asset_id": "product-look-149-piece-03-r1",
+        "file": "assets/products/look-149/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 93880,
+        "sha256": "ebd5e1f4abd0b331a531e8b5b9fa9776e081424f5c7365a07c07f43889f71a65",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 149,
+          "piece_index": 3,
+          "reference_asset_id": "look-149-male-01-v2-r1",
+          "shot_index": 8
+        }
+      ],
+      "gallery": [
+        {
+          "title": "前褶与腰头",
+          "caption": "近看单褶落向裤管的方向和哑光布面。写真未露出的腰头、门襟及斜袋口为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-149-piece-03-detail-01-r1",
+            "file": "assets/products/look-149/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 265098,
+            "sha256": "bdb9407e405ec98fcbb6220b4a66f70d400a61585a601677e04da506594d1d7e",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-149-piece-04",
+      "name": "咖啡棕绒面切尔西短靴",
+      "category": "鞋履",
+      "subtitle": "低跟、圆头与深棕侧松紧",
+      "description": "咖啡棕短靴用柔和圆头、深棕侧松紧和深色低跟衔接直筒裤脚。主图中被裤脚遮挡的靴口及沿边针脚为设计推演。",
+      "color_name": "咖啡棕",
+      "color_hex": "#6F5540",
+      "design_material": "哑光短绒观感鞋面",
+      "notes": [
+        "第 7 格在长凳坐姿下露出完整双靴、侧松紧和低跟。"
+      ],
+      "asset": {
+        "asset_id": "product-look-149-piece-04-r1",
+        "file": "assets/products/look-149/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 62774,
+        "sha256": "37ff2d50aaf91213e9edf177e5c12dc0430a889bcec0d87f68aa2bbdf4776acd",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 149,
+          "piece_index": 4,
+          "reference_asset_id": "look-149-male-01-v2-r1",
+          "shot_index": 7
+        }
+      ],
+      "gallery": [
+        {
+          "title": "侧松紧与低跟",
+          "caption": "同调深棕松紧围出靴侧弧线，下方接深色低跟。写真未能辨认的靴口收边、拼线与针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-149-piece-04-detail-01-r1",
+            "file": "assets/products/look-149/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 323842,
+            "sha256": "364e8466d22134f16e52d62e11d765880e56156d867a0dca09cd5597d1c90050",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }
