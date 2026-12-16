@@ -175,6 +175,143 @@
         "sha256": "9bded150c4464fdb10d28adbd47cd01be4d3988d28aa76168c2f34aa9f36ab1d",
         "visibility": "public"
       }
+    },
+    {
+      "id": 151,
+      "model_id": "male-01",
+      "model_only": true,
+      "title": "浦美·雨停前看展",
+      "category": "都市层次",
+      "season": "冬季",
+      "description": "暗梅灰短夹克收住外层，浅燕麦色华夫格半高领在拉链间露出一点暖色。深橄榄褐直筒裤轻搭在炭黑系带短靴上，雨窗透进的冷光让两种深色都能看清。",
+      "mood": "从还在落雨的门口走进来，他抬手招呼你一起看窗外。聊到一半笑出声，在石凳上坐了片刻，又转身往下一个展厅去。",
+      "scene": "取材于浦东美术馆 12 月 16 日开幕的「达明安·赫斯特：制造相信」。雨窗、大堂与观展片段为写真演绎。中国天气网当日 05:30 预报浦东新区 2–6℃、小雨转阴、风力小于 3 级。短夹克、半高领针织与系带短靴用于短程户外步行和室内停留。",
+      "tags": [
+        "上海浦东",
+        "浦东美术馆",
+        "冬日看展",
+        "雨天叠穿"
+      ],
+      "palette": [
+        "#43343B",
+        "#D5C3A5",
+        "#484238",
+        "#272727"
+      ],
+      "details": [
+        "低立领和深色拉链勾出短夹克中线，开口处可见针织衫半高领和小方格织纹。",
+        "裤腿直落到短靴鞋面，抬脚与坐姿时能看到圆鞋头、系带和较低的鞋底。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "跨过门槛",
+          "emotion": "低眼专注看落脚处",
+          "pose": "肩背舒展，双臂随步幅摆动",
+          "framing": "正面行走全身，后脚被前腿遮挡"
+        },
+        {
+          "index": 2,
+          "title": "在门口听见你",
+          "emotion": "眉毛微扬，略显惊讶地直视",
+          "pose": "驻足，抬起右手轻捏拉链",
+          "framing": "正面上半身，立领与中线清晰"
+        },
+        {
+          "index": 3,
+          "title": "伸手请你进来",
+          "emotion": "向观者露齿笑",
+          "pose": "迈步时朝观者摊开手掌",
+          "framing": "正面行走全身，后鞋部分遮挡"
+        },
+        {
+          "index": 4,
+          "title": "在暖光下转向",
+          "emotion": "平静专注，头眼同向",
+          "pose": "侧身站定，一手插在斜袋内",
+          "framing": "侧身胸腰近景"
+        },
+        {
+          "index": 5,
+          "title": "指向雨窗外",
+          "emotion": "看向观者，带询问的浅笑",
+          "pose": "双脚落稳，伸手指向窗侧",
+          "framing": "三分之四全身，双鞋完整"
+        },
+        {
+          "index": 6,
+          "title": "一句话逗笑了",
+          "emotion": "直视观者，张口大笑",
+          "pose": "肩膀放松，下颌自然打开",
+          "framing": "胸上近景，针织领口和方格清楚"
+        },
+        {
+          "index": 7,
+          "title": "在石凳上歇脚",
+          "emotion": "看向观者，闭唇微笑",
+          "pose": "双脚着地，一手撑住凳面，一手搭在腿上",
+          "framing": "正面坐姿全身，双鞋和鞋带清楚"
+        },
+        {
+          "index": 8,
+          "title": "在玻璃边停一停",
+          "emotion": "安静地望向窗外",
+          "pose": "上身稍朝窗，双臂自然垂下",
+          "framing": "三分之四近景，头眼方向一致"
+        },
+        {
+          "index": 9,
+          "title": "回头招呼去下一厅",
+          "emotion": "回头与观者对视，露齿笑",
+          "pose": "侧身往前迈步，前脚支撑，后脚跟抬起",
+          "framing": "侧面全身，双鞋完整"
+        }
+      ],
+      "edition": "v2",
+      "model_reference_sha256": "a3aa1c54981d036fd6a81f9456911bbdb6f4fb075359517d2223746be9cd9208",
+      "asset": {
+        "asset_id": "look-151-male-01-v2-r1",
+        "file": "assets/looks/2026-12-16/look-151-male-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 203426,
+        "sha256": "d576198449549effa0918affdd12760cb77871d8cabfe3db3cf729933c1cd864",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 5
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-151-male-01-editorial-r1",
+        "file": "assets/looks/2026-12-16/look-151-male-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 259956,
+        "sha256": "5bc3059634582f75595eb2e444dbdc74e8e1811f02226baf4e1813a43594b8b6",
+        "visibility": "public"
+      },
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "暗梅灰立领拉链短夹克"
+        },
+        {
+          "role": "上装",
+          "name": "浅燕麦华夫格半高领针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "深橄榄褐斜纹直筒长裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "炭黑圆头系带短靴"
+        }
+      ]
     }
   ]
 }

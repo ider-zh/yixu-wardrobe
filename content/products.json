@@ -35286,6 +35286,202 @@
           }
         }
       ]
+    },
+    {
+      "product_id": "look-151-piece-01",
+      "name": "暗梅灰立领拉链短夹克",
+      "category": "外套",
+      "subtitle": "立领下的一道深色拉链",
+      "description": "暗梅灰在窗边带一点冷紫，低光泽衣面、竖起的短立领和深色拉链把上身线条收得简洁。照片里拉链在胸口停住，露出一截浅色半高领。主图依可见轮廓推演拉链上收后的领口、袋口收边和袖口。",
+      "color_name": "暗梅灰",
+      "color_hex": "#463C3E",
+      "design_material": "细密哑光织面观感",
+      "notes": [
+        "第 2 格可看清立领、前中拉链和针织内搭露出的位置。"
+      ],
+      "asset": {
+        "asset_id": "product-look-151-piece-01-r1",
+        "file": "assets/products/look-151/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 82746,
+        "sha256": "6959cd2103ed182392fdca0abff2846671185800b64a8ec83ea72c90cf62d762",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 151,
+          "piece_index": 1,
+          "reference_asset_id": "look-151-male-01-v2-r1",
+          "shot_index": 2
+        }
+      ],
+      "gallery": [
+        {
+          "title": "立领与深色拉链",
+          "caption": "正面立领与深色拉链参照写真呈现，领里走线、拉链头形状和织面细部为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-151-piece-01-detail-01-r1",
+            "file": "assets/products/look-151/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 292414,
+            "sha256": "e38aeed92d03bdbd5dd23229f27780cd47cd46dfb09a483106d6f31f5e72ec5b",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-151-piece-02",
+      "name": "浅燕麦华夫格半高领针织衫",
+      "category": "上装",
+      "subtitle": "细罗纹领口接浅色方格织面",
+      "description": "浅燕麦色从深色夹克的领口露出，短而贴颈的罗纹领口下接细小方格织面。主图依胸前纹样与衣摆补全被外套遮挡的肩线、长袖及袖口。",
+      "color_name": "浅燕麦",
+      "color_hex": "#CAB99E",
+      "design_material": "细华夫格针织观感",
+      "notes": [
+        "第 6 格可并排看清领口细罗纹及胸前方格。"
+      ],
+      "asset": {
+        "asset_id": "product-look-151-piece-02-r1",
+        "file": "assets/products/look-151/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 270658,
+        "sha256": "8945d710f420bc22eb4ca932fa6681b595604546ec2bb2febc596bfaa3aa5558",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 151,
+          "piece_index": 2,
+          "reference_asset_id": "look-151-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ],
+      "gallery": [
+        {
+          "title": "细罗纹与华夫格",
+          "caption": "正面短立的罗纹领和胸前细方格参照写真，领口内侧与针脚细部为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-151-piece-02-detail-01-r1",
+            "file": "assets/products/look-151/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 336764,
+            "sha256": "6a4f3f9cd8444554fa83d3d14f099ee31778af298c5bbeedf3d59a2e16c3cdf4",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-151-piece-03",
+      "name": "深橄榄褐斜纹直筒长裤",
+      "category": "下装",
+      "subtitle": "平直裤腿，裤脚落在短靴上方",
+      "description": "深橄榄褐贯穿平前直筒裤管，平口裤脚在靴口上方自然垂落。写真中被上衣遮住的腰头、裤袢、闭合结构及斜袋口为设计推演。",
+      "color_name": "深橄榄褐",
+      "color_hex": "#423d31",
+      "design_material": "哑光细斜纹布面观感",
+      "notes": [
+        "第 5 格从正面呈现从大腿到靴面的直筒比例，第 9 格可对照迈步时的侧面垂坠。"
+      ],
+      "asset": {
+        "asset_id": "product-look-151-piece-03-r1",
+        "file": "assets/products/look-151/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 110752,
+        "sha256": "5d276eefc6c4ce30f161632fb5b1910008a584cd5b98f6a0b434df5fa1a43ba5",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 151,
+          "piece_index": 3,
+          "reference_asset_id": "look-151-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ],
+      "gallery": [
+        {
+          "title": "平直裤脚与斜纹",
+          "caption": "从裤脚看布面的低光泽与细斜纹。写真未能辨清的斜纹尺度、收边及针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-151-piece-03-detail-01-r1",
+            "file": "assets/products/look-151/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 162472,
+            "sha256": "59eb16d2cd1786317da3918c7d74fb03438d5d1cc5b63f82064ef50e298f628e",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-151-piece-04",
+      "name": "炭黑圆头系带短靴",
+      "category": "鞋履",
+      "subtitle": "同色系带，圆头与低底边",
+      "description": "炭黑短靴以同色系带和圆头接住直筒裤脚，低鞋底保留清楚的侧边轮廓。主图中被裤脚遮挡的靴口，以及写真无法辨认的鞋眼、拼线和底沿细节为设计推演。",
+      "color_name": "炭黑",
+      "color_hex": "#292827",
+      "design_material": "微光泽的平滑皮面观感",
+      "notes": [
+        "第 7 格的坐姿露出完整双靴、鞋带和圆头，第 9 格可对照侧面低鞋底。"
+      ],
+      "asset": {
+        "asset_id": "product-look-151-piece-04-r1",
+        "file": "assets/products/look-151/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 46726,
+        "sha256": "3a7ca9f545b9179fd931728570083c982fd25bb27dd56cf652240d5b3954cb58",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 151,
+          "piece_index": 4,
+          "reference_asset_id": "look-151-male-01-v2-r1",
+          "shot_index": 7
+        }
+      ],
+      "gallery": [
+        {
+          "title": "鞋带、圆头与低底边",
+          "caption": "近看圆头与鞋底侧边相接的弧线。写真未能辨清的鞋眼包边、针脚、表面细纹和底沿为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-151-piece-04-detail-01-r1",
+            "file": "assets/products/look-151/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 135538,
+            "sha256": "d24ba02e6ab12fc7d0cf4b41fc2330b2f40605e8a7be0de8d191dab602e185fa",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }
