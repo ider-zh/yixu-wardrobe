@@ -35090,6 +35090,202 @@
           }
         }
       ]
+    },
+    {
+      "product_id": "look-150-piece-01",
+      "name": "银灰连帽短外套",
+      "category": "外套",
+      "color_name": "银灰",
+      "color_hex": "#AAA8AA",
+      "subtitle": "敞襟、斜插袋和轻收的袖口",
+      "description": "银灰连帽短外套在胯边平收，敞穿时露出内搭领口。斜插袋随侧身更清楚。写真未清楚显示的门襟拉链、帽内拼缝和内侧结构为 AI 设计推演。",
+      "design_material": "表面平整，呈低反光的织面观感。",
+      "notes": [
+        "第 7 镜的侧面步态展示帽形、平直下摆和斜插袋。"
+      ],
+      "asset": {
+        "asset_id": "product-look-150-piece-01-r1",
+        "file": "assets/products/look-150/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 105314,
+        "sha256": "89ba0ed720312386ebff4cac71704c525d37b563bda2a01e4bebd396ca320164",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 150,
+          "piece_index": 1,
+          "reference_asset_id": "look-150-female-01-v2-r1",
+          "shot_index": 7
+        }
+      ],
+      "gallery": [
+        {
+          "title": "斜插袋与收口袖",
+          "caption": "近看斜插袋、直下摆和袖口的收束。写真难以辨认的袋口与袖口内侧缝线为 AI 设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-150-piece-01-detail-01-r1",
+            "file": "assets/products/look-150/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 160108,
+            "sha256": "335aa74eac0430361992105070432241ccfc601d5de6f459d331bce619a474ae",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-150-piece-02",
+      "name": "锈琥珀色半高领罗纹针织衫",
+      "category": "上装",
+      "color_name": "锈琥珀色",
+      "color_hex": "#89502E",
+      "subtitle": "锈琥珀色半高领接纵向罗纹",
+      "description": "短立的半高领贴近颈部，锈琥珀色罗纹沿前片向下。写真中被外套和裤腰遮挡的肩袖、袖口与下摆收边为 AI 设计推演。",
+      "design_material": "纵向罗纹清楚的暖锈色针织观感。",
+      "notes": [
+        "第 8 镜展示半高领和露在外套两襟之间的罗纹。"
+      ],
+      "asset": {
+        "asset_id": "product-look-150-piece-02-r1",
+        "file": "assets/products/look-150/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 225640,
+        "sha256": "fe7cd23865a085f4837d6abcfc6bcf88008b166dd428b490e261b1d3b4813b80",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 150,
+          "piece_index": 2,
+          "reference_asset_id": "look-150-female-01-v2-r1",
+          "shot_index": 8
+        }
+      ],
+      "gallery": [
+        {
+          "title": "半高领与纵向罗纹",
+          "caption": "近看半高领和向下延伸的纵向罗纹。写真难以辨认的领口接缝、后领内侧和细部针脚为 AI 设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-150-piece-02-detail-01-r1",
+            "file": "assets/products/look-150/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 466616,
+            "sha256": "a729183ac35048a33cfb395c115c3d23440d25da3d9dcb229d108268d0f1ef0d",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-150-piece-03",
+      "name": "靛蓝直筒牛仔裤",
+      "category": "下装",
+      "color_name": "靛蓝",
+      "color_hex": "#22283A",
+      "subtitle": "靛蓝直筒裤腿与暖棕走线",
+      "description": "靛蓝色裤腿贴着轮廓直落，裤脚平收，走动时能看见靴口上部。主图的完整门襟、部分袋口及裤袢结构为 AI 设计推演。",
+      "design_material": "带细微纹理的深靛蓝牛仔观感，配暖棕色走线。",
+      "notes": [
+        "第 3 镜正面展示直筒裤腿、裤脚与短靴之间的比例。"
+      ],
+      "asset": {
+        "asset_id": "product-look-150-piece-03-r1",
+        "file": "assets/products/look-150/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 157392,
+        "sha256": "b97671dafe2d9ae567c9799dc9b93badf93a4dfd4ef3cbbab097bf3044ba94cd",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 150,
+          "piece_index": 3,
+          "reference_asset_id": "look-150-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "gallery": [
+        {
+          "title": "裤脚与暖棕车线",
+          "caption": "平收裤脚上的暖棕线勾出边缘。写真无法辨清的针距与近看织纹为 AI 设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-150-piece-03-detail-01-r1",
+            "file": "assets/products/look-150/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 239516,
+            "sha256": "404439e47b217c871da3fca978b477251d9a812f20869759b6bc67cb7bf1d68a",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-150-piece-04",
+      "name": "黑色圆头切尔西踝靴",
+      "category": "鞋履",
+      "color_name": "黑色",
+      "color_hex": "#242325",
+      "subtitle": "圆头低跟配侧松紧片",
+      "description": "黑色短靴以平滑圆头接低宽跟，外侧松紧片与鞋面同色。写真里裤脚遮挡了部分靴口，主图的靴口、后提环及侧片缝边为 AI 设计推演。",
+      "design_material": "低反光的平滑鞋面观感和细齿底缘。",
+      "notes": [
+        "第 7 镜跨步时展示靴子侧面、圆头和低宽跟。"
+      ],
+      "asset": {
+        "asset_id": "product-look-150-piece-04-r1",
+        "file": "assets/products/look-150/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 79848,
+        "sha256": "29fc218b3090a72a47492e904297e9eff43a13d35eb87418b58e0925093ec49c",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 150,
+          "piece_index": 4,
+          "reference_asset_id": "look-150-female-01-v2-r1",
+          "shot_index": 7
+        }
+      ],
+      "gallery": [
+        {
+          "title": "侧松紧片与低宽跟",
+          "caption": "侧松紧片从靴口沿弧边嵌入鞋面，低宽跟的底缘可见细齿。写真未能确认的侧片缝线、后提环及细齿排布为 AI 设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-150-piece-04-detail-01-r1",
+            "file": "assets/products/look-150/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 196980,
+            "sha256": "e9abaf865c9e4a9a91af5dacd1a41a39cfeefa8607e46a4fa90a1804ad64258b",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }

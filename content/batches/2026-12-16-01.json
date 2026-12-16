@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-16-01",
+  "publish_date": "2026-12-16",
+  "published_at": "2026-12-16T08:08:18+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海冬日穿搭",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-16T08:01:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www1.meet-in-shanghai.net/en/news/picture-perfect-prix-pictet-storm-comes-to-fotografiska-shanghai-490818/",
+        "published_at": "2026-12-09",
+        "summary": "上海市文旅推广网公布光复路 Fotografiska 的百达摄影奖《风暴》公众展期，自 12 月 11 日至次年 2 月 21 日。"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34691915",
+        "published_at": "2026-12-14",
+        "summary": "澎湃新闻记者吴栋以原创现场报道记录《风暴》展的作品、展厅与创作主题。"
+      },
+      {
+        "url": "https://m.thepaper.cn/newsDetail_forward_34652248",
+        "published_at": "2026-12-09",
+        "summary": "澎湃新闻对照 12 月 6 日和 8 日上海街头照片，记录降温后市民游客换上厚外套。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/weather/101021400.shtml",
+      "forecast_date": "2026-12-16",
+      "checked_at": "2026-12-16T08:01:00+08:00",
+      "summary": "中国天气网静安区 12 月 16 日预报 3–5℃，小雨转阴，风力小于 3 级。",
+      "styling_reason": "带帽短外套与厚罗纹针织适合从湿砖门口步行到室内展廊，进门后可敞穿。全长直筒牛仔裤与低齿底短靴适合短步行。"
+    }
+  },
+  "cover_look_id": 150,
+  "looks": [
+    {
+      "id": 150,
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "model_only": false,
+      "title": "光复路·走进风暴展",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "银灰连帽短外套敞开，露出锈琥珀色半高领的竖罗纹。靛蓝直筒牛仔裤落在黑色踝靴上方，抬脚时看得见靴底的齿边。",
+      "mood": "她从湿砖门槛迈进展厅，伸手请你来看一幅云影。走到回廊才笑出声，临走又转过身挥手。",
+      "scene": "取材于上海静安光复路 127 号 Fotografiska 影像艺术中心的百达摄影奖《风暴》巡展。写真演绎湿砖门口、展厅与窗边的观展路线。12 月 16 日静安预报 3–5℃，白天小雨、夜间阴，风力小于 3 级。",
+      "tags": [
+        "上海静安",
+        "光复路",
+        "摄影展",
+        "冬日叠穿",
+        "直筒牛仔"
+      ],
+      "palette": [
+        "#AAA8AA",
+        "#89502E",
+        "#22283A",
+        "#242325"
+      ],
+      "details": [
+        "银灰外套的帽口与敞襟连成一线，袖口稍收，正面露出半高领针织。",
+        "直筒裤的棕金色走线落到平裤脚，黑靴的侧松紧片和低齿底在侧步时更清楚。"
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "银灰连帽短外套"
+        },
+        {
+          "role": "上装",
+          "name": "锈琥珀色半高领罗纹针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "靛蓝直筒牛仔裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "黑色圆头切尔西踝靴"
+        }
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "迈过湿砖门槛",
+          "emotion": "闭唇浅笑，直视观者",
+          "pose": "迈步走向观者，两臂自然下垂",
+          "framing": "正面全身，后脚部分被裤腿遮挡"
+        },
+        {
+          "index": 2,
+          "title": "循着云影望过去",
+          "emotion": "安静好奇，视线朝向画面左侧",
+          "pose": "侧身捏住敞襟，抬眼看展墙",
+          "framing": "侧面中景，帽口与衣襟入镜"
+        },
+        {
+          "index": 3,
+          "title": "来这边看",
+          "emotion": "露齿笑，直视观者",
+          "pose": "伸出摊开的手掌，指向身旁的云影",
+          "framing": "全身，正面裤线与完整双靴清楚"
+        },
+        {
+          "index": 4,
+          "title": "抬眼愣了一下",
+          "emotion": "睁大眼、圆唇微张，直视观者",
+          "pose": "抬手将耳边的头发拨开",
+          "framing": "胸上近景，针织半高领入镜"
+        },
+        {
+          "index": 5,
+          "title": "回廊里笑出了声",
+          "emotion": "张口大笑，朝向观者",
+          "pose": "俯身笑，一手扶在大腿前侧",
+          "framing": "正面全身，完整双靴并排"
+        },
+        {
+          "index": 6,
+          "title": "把袖口抚平",
+          "emotion": "低头专注，视线落在手上",
+          "pose": "双手在一侧袖口交会，轻轻理顺袖边",
+          "framing": "胯上近景，外套袖口、胸前针织和裤腰可见"
+        },
+        {
+          "index": 7,
+          "title": "跨一步再回看",
+          "emotion": "俏皮地抿嘴回看观者",
+          "pose": "侧身迈大步，双臂随步伐向两边展开",
+          "framing": "侧面全身，两只靴子的鞋头、侧形及鞋底边缘完整入镜"
+        },
+        {
+          "index": 8,
+          "title": "把手抬起来挥一挥",
+          "emotion": "带笑直视观者",
+          "pose": "抬起一手在肩旁挥手",
+          "framing": "胸上近景，罗纹、半高领和手掌入镜"
+        },
+        {
+          "index": 9,
+          "title": "在窗边再停一会儿",
+          "emotion": "若有所思，视线转向展廊",
+          "pose": "靠着墙柱交叉站立，双手插在外套袋中",
+          "framing": "全身，交叠站姿遮住一侧靴筒的一部分"
+        }
+      ],
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-150-female-01-v2-r1",
+        "file": "assets/looks/2026-12-16/look-150-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 185980,
+        "sha256": "9075d4edd62c2a159dfd5229d0a9775122ac505bd72f4ea0fad9a2c9503bdd93",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-150-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-16/look-150-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 158760,
+        "sha256": "9bded150c4464fdb10d28adbd47cd01be4d3988d28aa76168c2f34aa9f36ab1d",
+        "visibility": "public"
+      }
+    }
+  ]
+}
