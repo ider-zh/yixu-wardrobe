@@ -35677,6 +35677,202 @@
           }
         }
       ]
+    },
+    {
+      "product_id": "look-153-piece-01",
+      "name": "墨青色立领拉链中长外套",
+      "category": "外套",
+      "subtitle": "可敞开的立领与低位斜插袋",
+      "description": "墨青色衣身直落到大腿，敞穿时两侧立领顺着中央拉链向外打开。低位斜插袋顺着前身分布。主图对写真未能辨清的领口内沿、拉链拉头、袋口收边和接缝做了设计推演。",
+      "color_name": "墨青色",
+      "color_hex": "#202C30",
+      "design_material": "低光泽的细密微绒布面观感",
+      "notes": [
+        "第 3 格拉开玻璃门时可对照衣长和敞襟的宽度，第 4 格靠窗时可对照立领和斜插袋。"
+      ],
+      "asset": {
+        "asset_id": "product-look-153-piece-01-r1",
+        "file": "assets/products/look-153/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 87088,
+        "sha256": "1b7d290c7a7d8e27ce224acba4cb581e6d5c81fd4ffb0251175c2891ee2af448",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 153,
+          "piece_index": 1,
+          "reference_asset_id": "look-153-male-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "gallery": [
+        {
+          "title": "立领和拉链开口",
+          "caption": "从领口近看立领向外打开的形状与正中拉链。写真未能辨清的拉链齿、拉头、领边针脚和细纹为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-153-piece-01-detail-01-r1",
+            "file": "assets/products/look-153/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 147866,
+            "sha256": "0826e0c420684f28a93d4ba30dde39cdb66979b65a16d903dcd58c93f276a23a",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-153-piece-02",
+      "name": "铜锈色圆领细罗纹针织衫",
+      "category": "上装",
+      "subtitle": "低圆领与细密纵向罗纹",
+      "description": "铜锈色从圆领延续到衣摆，细密的纵向罗纹在敞开的外套间露出。主图中的肩袖接合、完整袖长和袖口收边依据可见衣身及袖口做了设计推演。",
+      "color_name": "铜锈色",
+      "color_hex": "#71331E",
+      "design_material": "细密纵向罗纹针织观感",
+      "notes": [
+        "第 8 格抬手招呼时可见圆领、前身罗纹与露出的针织袖口。第 6 格可对照暖光下的领缘。"
+      ],
+      "asset": {
+        "asset_id": "product-look-153-piece-02-r1",
+        "file": "assets/products/look-153/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 350108,
+        "sha256": "9d60ff367de49b925aa56869764313bf822e1df3389d96342e24f297cddccbdb",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 153,
+          "piece_index": 2,
+          "reference_asset_id": "look-153-male-01-v2-r1",
+          "shot_index": 8
+        }
+      ],
+      "gallery": [
+        {
+          "title": "圆领与胸前罗纹",
+          "caption": "近看领圈的弧线和胸前的纵向窄纹。领圈的接合方式、纹距与单针细节在写真中无法辨清，为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-153-piece-02-detail-01-r1",
+            "file": "assets/products/look-153/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 452322,
+            "sha256": "004b5a9a1efd029e66f10bc1b3bfa28b77da9d5bcec22a3aa2796cba03ad6752",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-153-piece-03",
+      "name": "暖灰褐中线直筒长裤",
+      "category": "下装",
+      "subtitle": "裤中线落到平口",
+      "description": "暖灰褐裤腿沿中线直落，平口停在踝靴鞋面上方。主图补足写真被针织衫和外套遮住的腰头、裤袢、门襟及侧袋开口，这些部位属于设计推演。",
+      "color_name": "暖灰褐",
+      "color_hex": "#5B5046",
+      "design_material": "哑光细纹呢料观感",
+      "notes": [
+        "第 3 格开门时双腿分站，可见前侧裤中线和两个裤口的落点。"
+      ],
+      "asset": {
+        "asset_id": "product-look-153-piece-03-r1",
+        "file": "assets/products/look-153/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 153818,
+        "sha256": "ab9bcf488473028aa8ab76e1ee876f3adff7d30b3643ab88d920dd5f0076f950",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 153,
+          "piece_index": 3,
+          "reference_asset_id": "look-153-male-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "gallery": [
+        {
+          "title": "裤中线与平口",
+          "caption": "近看裤中线延伸到平口的落势。写真无法辨清的表面细纹及裤口针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-153-piece-03-detail-01-r1",
+            "file": "assets/products/look-153/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 236002,
+            "sha256": "e6cdc9d05430fa6f08051dc8966c9d72bc3cc1b58afac74c02b0fe0087de680c",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-153-piece-04",
+      "name": "深栗红圆头切尔西短靴",
+      "category": "鞋履",
+      "subtitle": "圆头、深色侧片和低跟",
+      "description": "深栗红鞋面接圆鞋头，深色弹力侧片贴住脚踝，鞋底收在低跟处。主图中被裤脚盖住的完整靴口与侧片边缘针脚属于设计推演。",
+      "color_name": "深栗红",
+      "color_hex": "#4C322D",
+      "design_material": "带微光的细纹皮面观感",
+      "notes": [
+        "第 9 格侧步露出深色侧片、圆头和低跟，第 7 格可对照双靴正面。"
+      ],
+      "asset": {
+        "asset_id": "product-look-153-piece-04-r1",
+        "file": "assets/products/look-153/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 106048,
+        "sha256": "5f97d37218c9d73d452ca81979dd9d4696f964f756bf6ce5d2040b7a30f8eeca",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 153,
+          "piece_index": 4,
+          "reference_asset_id": "look-153-male-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "gallery": [
+        {
+          "title": "弹力侧片的边缘",
+          "caption": "近看弹力侧片贴合鞋帮的弧线。写真无法辨清的侧片细纹与包边针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-153-piece-04-detail-01-r1",
+            "file": "assets/products/look-153/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 198170,
+            "sha256": "1cb8ab185347c8bce9e2e301ac9fea66bae67690ca6794c9b15daaf83fb5047c",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }
