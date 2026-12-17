@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-17-01",
+  "publish_date": "2026-12-17",
+  "published_at": "2026-12-17T08:13:05+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海冬日穿搭",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-17T08:02:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.shobserver.cn/sgh/detail?id=4111284",
+        "published_at": "2026-12-13",
+        "summary": "上海长宁记者李嵩楠介绍 A.F.A 凡几市集的纸品和服饰区域，活动 12 月 17 日 16:30 开场。"
+      },
+      {
+        "url": "https://weibo.com/2/detail/5376343334456464",
+        "published_at": "2026-12-16",
+        "summary": "参展方日本贸易振兴机构上海代表处公布凡几市集首日晚场与长宁淮海西路 570 号 ROJO 艺文空间地址。"
+      },
+      {
+        "url": "https://www.marieclaire.co.uk/fashion/shopping/white-jeans-lily-collins-emma-corrin-sarah-pidgeon",
+        "published_at": "2026-12-14",
+        "summary": "Holly Downes 的冬季造型报道记录宽腿长裤、针织与短靴的叠穿。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-17",
+      "checked_at": "2026-12-17T08:01:00+08:00",
+      "summary": "中国天气网长宁区预报为 3–9℃，白天晴、西北风小于 3 级，夜间阴、北风小于 3 级。",
+      "styling_reason": "傍晚在室外短暂步行时用方身外套与针织叠穿，进室内可敞穿。宽直长裤与低跟系带鞋便于沿摊位步行。"
+    }
+  },
+  "cover_look_id": 152,
+  "looks": [
+    {
+      "id": 152,
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "model_only": false,
+      "title": "长宁·把卡片递给你",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "赭金色工装夹克敞着穿，露出一截矢车菊蓝的华夫格。深巧克力色的细窗格沿直裤腿垂到酒红德比鞋上方。",
+      "mood": "她在纸品摊拆开一张卡片，抬头朝你摊开手。走到蓝色门框边，她又回过头挥了挥手。",
+      "scene": "取材于上海长宁淮海西路 570 号 A.F.A–ROJO 艺文空间的凡几十周年创意市集。12 月 17 日 16:30 开场，写真演绎从避风入口到室内纸品摊的动线。长宁当日预报 3–9℃，白天晴，夜间阴，西北至北风小于 3 级。",
+      "tags": [
+        "上海长宁",
+        "凡几创意市集",
+        "华夫格针织",
+        "窗格长裤",
+        "冬日叠穿"
+      ],
+      "palette": [
+        "#9F7337",
+        "#596E90",
+        "#392B28",
+        "#522D36"
+      ],
+      "details": [
+        "方身夹克的尖翻领和低位贴袋给上身留出余量，敞襟能看见圆领的华夫格肌理。",
+        "低对比窗格顺着宽直裤腿下垂，裤脚让出圆头鞋面的系带和鞋底边。"
+      ],
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "赭金色尖领贴袋工装夹克"
+        },
+        {
+          "role": "上装",
+          "name": "矢车菊蓝圆领华夫格针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "深巧克力色细窗格宽直筒裤"
+        },
+        {
+          "role": "鞋履",
+          "name": "深酒红圆头系带德比鞋"
+        }
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "迈过蓝门框",
+          "emotion": "闭唇浅笑，直看观者",
+          "pose": "朝观者走进门口，两臂自然垂放",
+          "framing": "正面全身，前鞋完整，后鞋被裤脚挡住一部分"
+        },
+        {
+          "index": 2,
+          "title": "拆开一张折卡",
+          "emotion": "垂眼专注，视线落在卡上",
+          "pose": "站在木摊台边，双手打开带枝叶图案的折卡",
+          "framing": "胯上中景，外套翻领和蓝色针织前片入镜"
+        },
+        {
+          "index": 3,
+          "title": "请你走近看",
+          "emotion": "露齿笑，直看观者",
+          "pose": "向前摊开一只手掌，另一只手自然下垂",
+          "framing": "正面全身，敞襟、宽直裤腿和两只鞋完整"
+        },
+        {
+          "index": 4,
+          "title": "抬眼一愣",
+          "emotion": "睁圆眼，嘴微张，直看观者",
+          "pose": "提起外套一侧的领缘",
+          "framing": "胸上近景，针织圆领和前身肌理清楚"
+        },
+        {
+          "index": 5,
+          "title": "在摊前笑出声",
+          "emotion": "朝观者张口大笑",
+          "pose": "上身略俯，一手撑在大腿上",
+          "framing": "正面全身，两只鞋完整，能看到跨开的裤脚"
+        },
+        {
+          "index": 6,
+          "title": "借灯细看",
+          "emotion": "抿唇凝神，注视卡片",
+          "pose": "侧身把纸片举到台灯旁端详",
+          "framing": "侧面中景，外套袖口和贴袋入镜"
+        },
+        {
+          "index": 7,
+          "title": "横跨一步再回头",
+          "emotion": "抿嘴俏笑，回看观者",
+          "pose": "侧身迈大步，回过头看镜头",
+          "framing": "侧面全身，双鞋完整，前脚露出圆头与系带"
+        },
+        {
+          "index": 8,
+          "title": "再回头挥一挥",
+          "emotion": "温和闭唇笑，直看观者",
+          "pose": "抬起一只手在脸旁挥手",
+          "framing": "胸上近景，保留手掌和针织领口"
+        },
+        {
+          "index": 9,
+          "title": "在蓝框边停步",
+          "emotion": "神情放松，视线略偏画面左侧",
+          "pose": "站在摊边，一手插进外套贴袋",
+          "framing": "全身，两只鞋、夹克衣长和直裤腿完整"
+        }
+      ],
+      "edition": "v2",
+      "asset": {
+        "asset_id": "look-152-female-01-v2-r1",
+        "file": "assets/looks/2026-12-17/look-152-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 196896,
+        "sha256": "8582510a6d63a7ed07797fffc658683693728b80aee82a6891767de8360b038b",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-152-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-17/look-152-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 153598,
+        "sha256": "5e14e4ded6795b645c4e9be19bff623c0109d8201cc24b3065c1d6d63627abd5",
+        "visibility": "public"
+      }
+    }
+  ]
+}

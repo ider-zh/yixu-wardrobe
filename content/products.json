@@ -35482,6 +35482,201 @@
           }
         }
       ]
+    },
+    {
+      "product_id": "look-152-piece-01",
+      "name": "赭金色尖领贴袋工装夹克",
+      "category": "外套",
+      "color_name": "赭金色",
+      "color_hex": "#9F7337",
+      "subtitle": "大尖领与低位方贴袋",
+      "description": "宽松方身落到髋部，三个深棕圆扣沿敞开的门襟排列，两只低贴袋占据前身下半部。单品主图的合拢状态、领内结构与遮挡处扣眼为 AI 设计推演。",
+      "design_material": "细密哑光织面，带轻微磨绒感。",
+      "notes": [
+        "第 9 镜可看出敞穿时的衣长、低贴袋和针织叠层。"
+      ],
+      "asset": {
+        "asset_id": "product-look-152-piece-01-r1",
+        "file": "assets/products/look-152/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 114382,
+        "sha256": "044b1263c677f96e4cc980a7cca6e311b52f1b567b90266e82fc7221ffb460b3",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 152,
+          "piece_index": 1,
+          "reference_asset_id": "look-152-female-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "gallery": [
+        {
+          "title": "低位贴袋与棕扣",
+          "caption": "近看低位方形贴袋和相邻棕扣。放大的针脚、扣孔及袋口细缝为 AI 设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-152-piece-01-detail-01-r1",
+            "file": "assets/products/look-152/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 247816,
+            "sha256": "d6c30a8fa9f82baa9a66c0efe3f5e26f6d5ed8a87efacaf2ac191c2f5f81a055",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-152-piece-02",
+      "name": "矢车菊蓝圆领华夫格针织衫",
+      "category": "上装",
+      "color_name": "矢车菊蓝",
+      "color_hex": "#596E90",
+      "subtitle": "矮罗纹圆领衔接华夫格",
+      "description": "蓝色针织的前身有细密方格凹凸，领缘收在颈根。单品主图里被外套遮住的肩袖、袖口和下摆收边为 AI 设计推演。",
+      "design_material": "低饱和蓝色华夫格针织肌理与细罗纹领缘。",
+      "notes": [
+        "第 4 镜的衣襟间最清楚地露出圆领与胸前格纹。"
+      ],
+      "asset": {
+        "asset_id": "product-look-152-piece-02-r1",
+        "file": "assets/products/look-152/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 262706,
+        "sha256": "423d985a3ef9d54d03be4f734d2829b8488795c89ba5aa0e0201793e9dee11b7",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 152,
+          "piece_index": 2,
+          "reference_asset_id": "look-152-female-01-v2-r1",
+          "shot_index": 4
+        }
+      ],
+      "gallery": [
+        {
+          "title": "圆领与华夫格",
+          "caption": "写真可见圆领与前身华夫格。领内收边和近拍纱线肌理为 AI 设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-152-piece-02-detail-01-r1",
+            "file": "assets/products/look-152/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 335932,
+            "sha256": "8cab4ef62a8a8cd1ad73a9420a68593d1778a04a2bc4d54630001d471d45e446",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-152-piece-03",
+      "name": "深巧克力色细窗格宽直筒裤",
+      "category": "下装",
+      "color_name": "深巧克力色",
+      "color_hex": "#392B28",
+      "subtitle": "低对比的细窗格与宽直裤脚",
+      "description": "深巧克力色的细窗格沿裤腿直向展开，宽直裤脚留在鞋面上方。写真里针织下摆和外套遮住部分腰头，主图的腰头及门襟做法为 AI 设计推演。",
+      "design_material": "哑光织物观感，深棕底上有细而低对比的棕色纵横线。",
+      "notes": [
+        "第 3 镜从正面展示两条裤腿的垂坠、格纹和鞋面留白。"
+      ],
+      "asset": {
+        "asset_id": "product-look-152-piece-03-r1",
+        "file": "assets/products/look-152/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 49904,
+        "sha256": "1fdedbd58d6ac759a6d8f380e4efa0e218691d9b234e121adf6c8bab45436c15",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 152,
+          "piece_index": 3,
+          "reference_asset_id": "look-152-female-01-v2-r1",
+          "shot_index": 3
+        }
+      ],
+      "gallery": [
+        {
+          "title": "裤脚平边与细窗格",
+          "caption": "纵横细线落到宽直裤脚，平顺的下缘保留低对比格纹。",
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-152-piece-03-detail-01-r1",
+            "file": "assets/products/look-152/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 147382,
+            "sha256": "92858a12b8ac7fb4b486af59235852bfcaa8e33e4ee203f50a7533b58ef8c593",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-152-piece-04",
+      "name": "深酒红圆头系带德比鞋",
+      "category": "鞋履",
+      "color_name": "深酒红",
+      "color_hex": "#522D36",
+      "subtitle": "圆头系带配黑色低跟",
+      "description": "深酒红色圆头鞋露出系带与鞋底侧缘，低跟与前掌保持平稳落地。主图中部分被裤脚遮挡的鞋口、内里表面和鞋眼排列为 AI 设计推演。",
+      "design_material": "低光泽平滑酒红鞋面，配哑黑色底边。",
+      "notes": [
+        "第 7 镜的侧向跨步能同时看见双鞋轮廓、前鞋系带和低跟侧边。"
+      ],
+      "asset": {
+        "asset_id": "product-look-152-piece-04-r1",
+        "file": "assets/products/look-152/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 64802,
+        "sha256": "66cce554a76f751a2dfd158d1fc9569491414c049f3fb7ad507da6d0dc3c4b8b",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 152,
+          "piece_index": 4,
+          "reference_asset_id": "look-152-female-01-v2-r1",
+          "shot_index": 7
+        }
+      ],
+      "gallery": [
+        {
+          "title": "圆鞋头与黑色薄底边",
+          "caption": "侧前方可见圆鞋头与黑色薄底边。近拍鞋面针脚与底边细缝为 AI 设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-152-piece-04-detail-01-r1",
+            "file": "assets/products/look-152/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 111462,
+            "sha256": "089d024fd96e759863bc61ab560a592756e0e010d27d706c54b70d3f390bf413",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }
