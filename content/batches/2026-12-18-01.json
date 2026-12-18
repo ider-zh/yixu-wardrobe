@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-18-01",
+  "publish_date": "2026-12-18",
+  "published_at": "2026-12-18T08:08:14+08:00",
+  "timezone": "Asia/Shanghai",
+  "title": "上海冬日穿搭",
+  "region": {
+    "country": "CN",
+    "city": "上海"
+  },
+  "research": {
+    "checked_at": "2026-12-18T08:04:00+08:00",
+    "trend_sources": [
+      {
+        "url": "https://www.shanghai.gov.cn/nw17239/20261202/a69fe2b8bc8f4f4bbb37861a96cc8e69.html",
+        "published_at": "2026-12-02",
+        "summary": "普陀区观展指南公布《风华视界》市民艺术大展于 12 月 18 日起在上海环球港四楼环球大厅展出。"
+      },
+      {
+        "url": "https://www.jfdaily.com/sgh/detail?id=4110443",
+        "published_at": "2026-12-11",
+        "summary": "王笛据普陀区商务委报道，上海环球港迎新活动中的《风华视界》将从 12 月 18 日展至次年 1 月 3 日。"
+      },
+      {
+        "url": "https://www.shobserver.com/sgh/detail?id=4111942",
+        "published_at": "2026-12-14",
+        "summary": "上海徐汇记者李冠宇、朱昱伟记录徐家汇公园路面湿润，散步行人裹紧冬装。"
+      }
+    ],
+    "weather": {
+      "url": "https://www.weather.com.cn/textFC/shanghai.shtml",
+      "forecast_date": "2026-12-18",
+      "checked_at": "2026-12-18T08:04:00+08:00",
+      "summary": "中国天气网 12 月 17 日 18:00 发布的区县预报显示，18 日普陀为 6–8℃，日夜小雨，东北风均小于 3 级。",
+      "styling_reason": "走过短段湿地时靠绗缝外套与细针织叠穿，进展厅后敞襟。过膝裙摆盖住靴筒上缘，低方跟便于在展板间步行。"
+    }
+  },
+  "cover_look_id": 154,
+  "looks": [
+    {
+      "id": 154,
+      "model_id": "female-01",
+      "model_reference_sha256": "dc0a221ff81250415bcfa3b320bc916dc02e2873f030e707083928505ca75066",
+      "model_only": false,
+      "title": "普陀·隔着细雨看画",
+      "category": "冬日叠穿",
+      "season": "冬季",
+      "description": "深青蓝的菱格绗缝外套敞开，露出浅芹绿细罗纹和炭灰裙腰。裙身从腰头向下渐宽，裙摆与哑黑长靴衔接。",
+      "mood": "她从蒙着雨点的玻璃门前迈进来，伸手请你过来看画。绕过一面展墙，她又笑着抬手，给你指一个刚发现的角落。",
+      "scene": "取材于 12 月 18 日开幕的《风华视界》第十一届上海市民艺术大展，地点为上海环球港四楼环球大厅。写真演绎从雨天玻璃入口走进展厅的动线。普陀当日区县预报为 6–8℃、日夜小雨，东北风小于 3 级。",
+      "tags": [
+        "上海普陀",
+        "环球港",
+        "雨日观展",
+        "菱格绗缝",
+        "长靴"
+      ],
+      "palette": [
+        "#263B49",
+        "#A2A687",
+        "#343537",
+        "#222223"
+      ],
+      "details": [
+        "立领和斜插袋收在深青蓝菱格上。敞襟将浅绿针织的竖向肌理留在胸前。",
+        "高腰裙在走动时自然张开。低方跟的黑靴从裙摆下露出，接住炭灰裙身的份量。"
+      ],
+      "shots": [
+        {
+          "index": 1,
+          "title": "从玻璃门前走进来",
+          "emotion": "闭唇浅笑，正视观者",
+          "pose": "前脚踏稳，后脚抬跟，双手自然摆动",
+          "framing": "正面全身，裙形和两只靴的鞋尖、鞋跟入镜"
+        },
+        {
+          "index": 2,
+          "title": "沿画框看过去",
+          "emotion": "好奇地抬眼看向画面",
+          "pose": "侧身停在画旁，一手轻捏外套立领",
+          "framing": "侧胸近景，能看见立领与袖身的菱格绗线"
+        },
+        {
+          "index": 3,
+          "title": "请你也走近一点",
+          "emotion": "看着观者露齿笑",
+          "pose": "一手摊掌指向展厅，另一只手垂在身旁",
+          "framing": "斜向全身，外套、展开的裙摆和两只靴同框"
+        },
+        {
+          "index": 4,
+          "title": "对上画里的细节",
+          "emotion": "睁圆眼，嘴唇收成小圆，直视观者",
+          "pose": "上身略挺，肩膀放松",
+          "framing": "正面近景，浅芹绿圆领与竖罗纹清楚"
+        },
+        {
+          "index": 5,
+          "title": "一下笑弯了腰",
+          "emotion": "朝观者张口大笑",
+          "pose": "上身前倾，一手搭在大腿外侧",
+          "framing": "全身，裙摆边和两只靴都在格内"
+        },
+        {
+          "index": 6,
+          "title": "理平翻出的袖口",
+          "emotion": "垂眼专注，神情安静",
+          "pose": "低头用一手整理另一侧的袖缘",
+          "framing": "半身近景，菱格绗线与露出的针织袖口同框"
+        },
+        {
+          "index": 7,
+          "title": "绕开展板再回头",
+          "emotion": "回看观者，嘴角微微上扬",
+          "pose": "侧身迈大步，裙摆随步幅向后摆",
+          "framing": "侧面全身，前后两靴的鞋头及低跟可辨"
+        },
+        {
+          "index": 8,
+          "title": "抬手指出一处",
+          "emotion": "含笑侧瞥，神情俏皮",
+          "pose": "把食指举到肩前，给观者指向画旁",
+          "framing": "胸上近景，抬手与针织领口同框"
+        },
+        {
+          "index": 9,
+          "title": "在临窗处停一步",
+          "emotion": "垂眼看向窗边，神情放松",
+          "pose": "两手放进斜插袋，双脚前后交叠",
+          "framing": "临窗全身，敞襟、外套衣长和裙摆清楚"
+        }
+      ],
+      "edition": "v2",
+      "pieces": [
+        {
+          "role": "外套",
+          "name": "深青蓝菱格绗缝立领外套"
+        },
+        {
+          "role": "上装",
+          "name": "浅芹绿细罗纹圆领针织衫"
+        },
+        {
+          "role": "下装",
+          "name": "炭灰高腰 A 字过膝裙"
+        },
+        {
+          "role": "鞋履",
+          "name": "哑黑杏仁头低方跟长靴"
+        }
+      ],
+      "asset": {
+        "asset_id": "look-154-female-01-v2-r1",
+        "file": "assets/looks/2026-12-18/look-154-female-01-v2-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 191152,
+        "sha256": "617cba8b8500020a616e50fb52f3e34aaf9206a00728a265945d43312c3672d3",
+        "visibility": "public",
+        "layout": {
+          "rows": 3,
+          "columns": 3,
+          "preview_panel": 3
+        }
+      },
+      "editorial_asset": {
+        "asset_id": "look-154-female-01-editorial-r1",
+        "file": "assets/looks/2026-12-18/look-154-female-01-editorial-r1.webp",
+        "mime": "image/webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 119782,
+        "sha256": "c9a931db687664a89e00eac10e01996d83bdd8298ad70bc8c22948f262303079",
+        "visibility": "public"
+      }
+    }
+  ]
+}

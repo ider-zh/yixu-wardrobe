@@ -35873,6 +35873,201 @@
           }
         }
       ]
+    },
+    {
+      "product_id": "look-154-piece-01",
+      "name": "深青蓝菱格绗缝立领外套",
+      "category": "外套",
+      "color_name": "深青蓝",
+      "color_hex": "#263B49",
+      "subtitle": "菱格绗线从立领下方铺开",
+      "description": "外套敞开至大腿中段，直身轮廓与斜插袋来自写真可见结构。主图的门襟内侧、袋口包边及放大的织纹为 AI 设计推演。",
+      "design_material": "哑光织面，细菱格绗线。",
+      "notes": [
+        "第 9 镜的临窗正面展示敞襟长度和斜插袋的位置。"
+      ],
+      "asset": {
+        "asset_id": "product-look-154-piece-01-r1",
+        "file": "assets/products/look-154/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 84874,
+        "sha256": "ff2065df54bbade1003bbdc6bc27d7df56b803d6416b19aea8fa757ff84d4d32",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 154,
+          "piece_index": 1,
+          "reference_asset_id": "look-154-female-01-v2-r1",
+          "shot_index": 9
+        }
+      ],
+      "gallery": [
+        {
+          "title": "立领与菱格绗线",
+          "caption": "贴近看菱格沿立领下方延伸。领口内侧、门襟包边和近摄纹理为 AI 设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-154-piece-01-detail-01-r1",
+            "file": "assets/products/look-154/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 203018,
+            "sha256": "cd249b23c40b67f5a5a6371baf5e100e8cf540063ad95b43daf40b5d036f5ff4",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-154-piece-02",
+      "name": "浅芹绿细罗纹圆领针织衫",
+      "category": "上装",
+      "color_name": "浅芹绿",
+      "color_hex": "#A2A687",
+      "subtitle": "浅绿竖罗纹从圆领下落",
+      "description": "细竖罗纹从贴近颈根的圆领向下展开。写真中肩袖和衣身侧面被外套遮挡，下摆束入裙腰。主图的完整袖身、侧面与未束的下摆为 AI 设计推演。",
+      "design_material": "浅芹绿色细竖罗纹，柔和哑光。",
+      "notes": [
+        "第 4 镜正面看得清圆领和胸前细罗纹。"
+      ],
+      "asset": {
+        "asset_id": "product-look-154-piece-02-r1",
+        "file": "assets/products/look-154/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 165378,
+        "sha256": "fbd8a7f3e9f50eca269861db601d391d4fb6c78f076849d3fdd6a1a7c46766dd",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 154,
+          "piece_index": 2,
+          "reference_asset_id": "look-154-female-01-v2-r1",
+          "shot_index": 4
+        }
+      ],
+      "gallery": [
+        {
+          "title": "圆领与细竖罗纹",
+          "caption": "近看圆领外缘接续的细竖罗纹。写真未显示领口后缘，图中相应结构为 AI 设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-154-piece-02-detail-01-r1",
+            "file": "assets/products/look-154/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 355472,
+            "sha256": "f2beb0781b4732778bb88decc56b5a4eeed7ea9098216b8781924e9b233ea9b2",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-154-piece-03",
+      "name": "炭灰高腰 A 字过膝裙",
+      "category": "下装",
+      "color_name": "炭灰",
+      "color_hex": "#343537",
+      "subtitle": "平整的腰头接住有分量的裙摆",
+      "description": "炭灰裙身从高腰处自然放开，步行时摆动幅度清楚。主图的腰头两侧、正中缝线和放大的斜纹肌理为 AI 设计推演。",
+      "design_material": "低光泽炭灰织面带细斜纹，垂坠感柔和。",
+      "notes": [
+        "第 1 镜迈入玻璃门廊，可看出裙腰高度、裙摆轮廓及其与靴筒衔接的位置。"
+      ],
+      "asset": {
+        "asset_id": "product-look-154-piece-03-r1",
+        "file": "assets/products/look-154/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 92478,
+        "sha256": "6421a2388da4988c24548909f506c55e777b789e25f4ab16a9308158e639d7d6",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 154,
+          "piece_index": 3,
+          "reference_asset_id": "look-154-female-01-v2-r1",
+          "shot_index": 1
+        }
+      ],
+      "gallery": [
+        {
+          "title": "腰头与斜纹肌理",
+          "caption": "前腰近景展示细斜纹和裙身垂向。完整腰头边缘、细缝及近拍纹理为 AI 设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-154-piece-03-detail-01-r1",
+            "file": "assets/products/look-154/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 168968,
+            "sha256": "6fe688b75471256d1a1a7b650fa368c9594d32f771bfc5927f19a54aff4e88f5",
+            "visibility": "public"
+          }
+        }
+      ]
+    },
+    {
+      "product_id": "look-154-piece-04",
+      "name": "哑黑杏仁头低方跟长靴",
+      "category": "鞋履",
+      "color_name": "哑黑",
+      "color_hex": "#222223",
+      "subtitle": "杏仁鞋头与简洁低方跟",
+      "description": "哑黑长靴的鞋头稍收，低方跟和前掌自然承托步态。写真裙摆遮住靴筒上段与筒口，主图的素面筒口轮廓为 AI 设计推演。",
+      "design_material": "低光泽平滑黑色鞋面观感，踝部自然起褶。",
+      "notes": [
+        "第 7 镜侧面跨步能看清鞋头轮廓、踝部褶皱与低方跟。"
+      ],
+      "asset": {
+        "asset_id": "product-look-154-piece-04-r1",
+        "file": "assets/products/look-154/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 27914,
+        "sha256": "e2010c9d99a9a24fdaeab07cc156e3eea97f752b093ea8177913fe1e8642ab49",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 154,
+          "piece_index": 4,
+          "reference_asset_id": "look-154-female-01-v2-r1",
+          "shot_index": 7
+        }
+      ],
+      "gallery": [
+        {
+          "title": "杏仁鞋头与低方跟",
+          "caption": "近看侧面的杏仁头、低方跟与踝部起褶。表面近摄纹理为设计示意。",
+          "role": "detail",
+          "asset": {
+            "asset_id": "product-look-154-piece-04-detail-01-r1",
+            "file": "assets/products/look-154/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 82236,
+            "sha256": "9db4f46cc0564ca169661d6097e9b3d4c98abf8d53992b6fb1cb668ec7784fda",
+            "visibility": "public"
+          }
+        }
+      ]
     }
   ]
 }
