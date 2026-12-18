@@ -36068,6 +36068,202 @@
           }
         }
       ]
+    },
+    {
+      "product_id": "look-155-piece-01",
+      "name": "墨海军蓝尖领工装短夹克",
+      "category": "外套",
+      "subtitle": "尖翻领与低位翻盖贴袋",
+      "description": "近黑的墨海军蓝夹克以尖翻领和窄按扣门襟勾出正面，两只低位翻盖贴袋贴着平直下摆。主图按写真补足合拢后的扣位、领内沿及袋口收边，属于设计推演。",
+      "color_name": "墨海军蓝",
+      "color_hex": "#24252C",
+      "design_material": "低光泽紧密布面观感",
+      "notes": [
+        "第 2 格推门时，可见尖翻领、敞开的按扣门襟和低位翻盖口袋。"
+      ],
+      "gallery": [
+        {
+          "title": "翻盖贴袋与按扣",
+          "caption": "近看矩形贴袋、平展的袋盖和相邻的按扣门襟。写真未能辨清的面料细纹、贴袋针脚及扣面处理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-155-piece-01-detail-01-r1",
+            "file": "assets/products/look-155/piece-01-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 278450,
+            "sha256": "156fe7c1313e416415f3be8c869101f14f13bbee500db6f5c8325c081e7433f2",
+            "visibility": "public"
+          }
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-155-piece-01-r1",
+        "file": "assets/products/look-155/piece-01-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 57628,
+        "sha256": "bedd99565d4b55f8002fe1dcf8950773ba33f12b19d7409244f7805dabca4027",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 155,
+          "piece_index": 1,
+          "reference_asset_id": "look-155-male-01-v2-r1",
+          "shot_index": 2
+        }
+      ]
+    },
+    {
+      "product_id": "look-155-piece-02",
+      "name": "暗梅紫细罗纹半高领针织衫",
+      "category": "上装",
+      "subtitle": "半高领与细密纵向罗纹",
+      "description": "低饱和暗梅紫顺着半高领延伸到衣身，细密纵纹从敞开的夹克间露出。主图补足被夹克遮住的肩袖接合、完整袖形及收口，属于设计推演。",
+      "color_name": "暗梅紫",
+      "color_hex": "#41313D",
+      "design_material": "细密纵向罗纹针织观感",
+      "notes": [
+        "第 6 格打开折页时，领口、胸前罗纹、袖口与平直针织下摆都可对照。"
+      ],
+      "gallery": [
+        {
+          "title": "半高领与胸前罗纹",
+          "caption": "近看短立领弧线及胸前连续的纵向细纹。写真未能辨清的领口接缝、针距及纱线纹理为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-155-piece-02-detail-01-r1",
+            "file": "assets/products/look-155/piece-02-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 286878,
+            "sha256": "2d1860f17132d3044100fb73cd3f992185c921c8bc534347f758f05e4d32bf15",
+            "visibility": "public"
+          }
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-155-piece-02-r1",
+        "file": "assets/products/look-155/piece-02-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 119700,
+        "sha256": "1de018f8b7f7a2eaa374b1b9f73562e802d54058f5f18a382f260043bd4e41d9",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 155,
+          "piece_index": 2,
+          "reference_asset_id": "look-155-male-01-v2-r1",
+          "shot_index": 6
+        }
+      ]
+    },
+    {
+      "product_id": "look-155-piece-03",
+      "name": "浅松露灰直筒长裤",
+      "category": "下装",
+      "subtitle": "前中线与平口裤脚",
+      "description": "偏暖的松露灰从裤腰落到平口裤脚，裤腿沿前中线轻收。第 5 格可见站立时的正面比例与裤脚落点。主图中的完整腰头、裤袢、门襟和侧袋开口处理属于设计推演。",
+      "color_name": "浅松露灰",
+      "color_hex": "#8B8277",
+      "design_material": "低反光细密布面观感",
+      "notes": [
+        "第 5 格可核对两条裤腿正面中线、裤脚长度及其与鞋面的间距。"
+      ],
+      "gallery": [
+        {
+          "title": "裤脚与中线",
+          "caption": "近看前中线延伸到平口裤脚的走向。写真中可见平口轮廓，具体针脚为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-155-piece-03-detail-01-r1",
+            "file": "assets/products/look-155/piece-03-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 158822,
+            "sha256": "9eca75daec7986cdebd3267c49a3bd3a3d113b5c21c783eaf7109c26a33c8a32",
+            "visibility": "public"
+          }
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-155-piece-03-r1",
+        "file": "assets/products/look-155/piece-03-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 105442,
+        "sha256": "05837106abd6abf7e134bbf0ebd2d82939129c8d85b0f5847caa0cd6e0cc6046",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 155,
+          "piece_index": 3,
+          "reference_asset_id": "look-155-male-01-v2-r1",
+          "shot_index": 5
+        }
+      ]
+    },
+    {
+      "product_id": "look-155-piece-04",
+      "name": "石墨黑厚底圆头德比鞋",
+      "category": "鞋履",
+      "subtitle": "圆头系带鞋面与齿纹厚底",
+      "description": "石墨黑圆鞋头接同色系带，外底侧缘可见齿块。第 1 格的迈步镜头展开了鞋尖和鞋底侧边。主图对裤脚遮住的鞋口、鞋眼布局和鞋底侧缘齿块的具体分布做了设计推演。",
+      "color_name": "石墨黑",
+      "color_hex": "#212024",
+      "design_material": "低光泽细纹皮面观感",
+      "notes": [
+        "第 1 格迈步时，可见圆鞋头、系带鞋面与外底侧缘。"
+      ],
+      "gallery": [
+        {
+          "title": "圆头与前掌鞋底侧缘",
+          "caption": "低角度可见圆鞋头、黑色系带与前掌外底的侧缘。鞋眼布局、开襟针脚与齿块分布为设计推演。",
+          "role": "detail",
+          "design_study": true,
+          "asset": {
+            "asset_id": "product-look-155-piece-04-detail-01-r1",
+            "file": "assets/products/look-155/piece-04-detail-01-r1.webp",
+            "mime": "image/webp",
+            "width": 1122,
+            "height": 1402,
+            "bytes": 103270,
+            "sha256": "3976db1abe046ab789bdd1565e2c16794d77376ae1248483fe623dd35993190f",
+            "visibility": "public"
+          }
+        }
+      ],
+      "asset": {
+        "asset_id": "product-look-155-piece-04-r1",
+        "file": "assets/products/look-155/piece-04-r1.webp",
+        "mime": "image/webp",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 43614,
+        "sha256": "f530ae59e87b15d22a27eca95d2ff2750d5765f0cbeb5ac29cb5bdcdad3304f5",
+        "visibility": "public"
+      },
+      "appearances": [
+        {
+          "look_id": 155,
+          "piece_index": 4,
+          "reference_asset_id": "look-155-male-01-v2-r1",
+          "shot_index": 1
+        }
+      ]
     }
   ]
 }
